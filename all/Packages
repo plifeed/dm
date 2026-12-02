@@ -1470,6 +1470,53 @@ HomePage: https://github.com/VicTuS59/GT-IPTV-Player-Pro
 License: GPL-2.0-or-later
 Priority: optional
 
+Package: enigma2-plugin-extensions-hbbtvplayer-dbg
+Version: 2.0-r2
+Section: devel
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6c1bde3146e5e69e2809dbc6e282c6b4
+SHA256sum: ffe7aa234266c3833c8bb5c415f5fb86eb4f5a71a3e1f6d155ef4709309e3e0a
+Size: 646
+Filename: enigma2-plugin-extensions-hbbtvplayer-dbg_2.0-r2_all.ipk
+Source: enigma2-plugin-extensions-hbbtvplayer_2.0.bb
+Description: HbbTV Player for Enigma2 - Debugging files
+OE: enigma2-plugin-extensions-hbbtvplayer
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-hbbtvplayer-dev
+Version: 2.0-r2
+Recommends: enigma2-plugin-extensions-hbbtvplayer (= 2.0-r2)
+Section: devel
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e8e2b298b3929b255a2ee6410374008c
+SHA256sum: 704aefebd817cd875c677f1c9bccb79b9af2009800b08345b54cb89c63093743
+Size: 678
+Filename: enigma2-plugin-extensions-hbbtvplayer-dev_2.0-r2_all.ipk
+Source: enigma2-plugin-extensions-hbbtvplayer_2.0.bb
+Description: HbbTV Player for Enigma2 - Development files
+OE: enigma2-plugin-extensions-hbbtvplayer
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-hbbtvplayer
+Version: 2.0-r2
+Recommends: enigma2, enigma2-plugin-systemplugins-hbbtv2
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 9597224cc6a22560a1dbede27a4a6349
+SHA256sum: 8984d94074450879dd81222247ce54e3c6fc37d7b35ca19276099705497591b6
+Size: 44094
+Filename: enigma2-plugin-extensions-hbbtvplayer_2.0-r2_all.ipk
+Source: enigma2-plugin-extensions-hbbtvplayer_2.0.bb
+Description: HbbTV Player for Enigma2
+OE: enigma2-plugin-extensions-hbbtvplayer
+License: GPL-2.0-or-later
+Priority: optional
+
 Package: enigma2-plugin-extensions-iptv-org-playlists-dbg
 Version: 1.0+git13+87e5d690+87e5d699b9-r0
 Section: devel

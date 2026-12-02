@@ -13719,6 +13719,76 @@ HomePage: https://github.com/Dima73/enigma2-plugin-systemplugins-extrafancontrol
 License: LicenseRef-PD
 Priority: optional
 
+Package: enigma2-plugin-systemplugins-hbbtv2-dbg
+Version: 2.0+git56+55252130+55252138ad-r33
+Recommends: glib-2.0-dbg, glibc-dbg, orb-dbg, wpewebkit-dbg
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6c120976a2321ce6dac146356dd53729
+SHA256sum: 0fe02fe1016d6bc3fe9a20317f31d65b4e8723ffcf3dcbc9b9392a54b30f3055
+Size: 147792
+Filename: enigma2-plugin-systemplugins-hbbtv2-dbg_2.0+git56+55252130+55252138ad-r33_cortexa15hf-neon-vfpv4.ipk
+Source: enigma2-plugin-systemplugins-hbbtv2_git.bb
+Description: HbbTV 2.0 for enigma2 (WPE WebKit + Open Red Button) - Debugging files
+OE: enigma2-plugin-systemplugins-hbbtv2
+HomePage: https://github.com/OpenViX/HbbTv2.0
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-hbbtv2-dev
+Version: 2.0+git56+55252130+55252138ad-r33
+Recommends: enigma2-plugin-systemplugins-hbbtv2 (= 2.0+git56+55252130+55252138ad-r33), glib-2.0-dev, glibc-dev, libsoup-dev, orb-dev, wpewebkit-dev
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 38b7f08bb505b36dd6dbd4c8d7c9c74b
+SHA256sum: 3a33e5ce0ba6c971934ba45676f80c59027e3efee594db3abe937fca1631f12b
+Size: 932
+Filename: enigma2-plugin-systemplugins-hbbtv2-dev_2.0+git56+55252130+55252138ad-r33_cortexa15hf-neon-vfpv4.ipk
+Source: enigma2-plugin-systemplugins-hbbtv2_git.bb
+Description: HbbTV 2.0 for enigma2 (WPE WebKit + Open Red Button) - Development files
+OE: enigma2-plugin-systemplugins-hbbtv2
+HomePage: https://github.com/OpenViX/HbbTv2.0
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-hbbtv2-src
+Version: 2.0+git56+55252130+55252138ad-r33
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: eb71e0d9496e502e6b99d467d0d38e81
+SHA256sum: 3ebe1c8db5f419d9f0b25adeb6372fe7f459bb5ab4580c3e0b843c9369d79a24
+Size: 26988
+Filename: enigma2-plugin-systemplugins-hbbtv2-src_2.0+git56+55252130+55252138ad-r33_cortexa15hf-neon-vfpv4.ipk
+Source: enigma2-plugin-systemplugins-hbbtv2_git.bb
+Description: HbbTV 2.0 for enigma2 (WPE WebKit + Open Red Button) - Source files
+OE: enigma2-plugin-systemplugins-hbbtv2
+HomePage: https://github.com/OpenViX/HbbTv2.0
+License: GPL-3.0-only
+Priority: optional
+
+Package: enigma2-plugin-systemplugins-hbbtv2
+Version: 2.0+git56+55252130+55252138ad-r33
+Depends: libc6 (>= 2.44+git0+f715e9491c), libglib-2.0-0 (>= 2.90.2), libwpewebkit-2.0-1 (>= 2.54.0+git0+797990857e), orb (>= 1.0+git385+8945a130+8945a1301c-r5), orb (>= 1.0+git390+efbca8c0+efbca8c22f)
+Provides: enigma2-plugin-extensions-wpehbbtv
+Replaces: enigma2-plugin-extensions-wpehbbtv
+Conflicts: enigma2-plugin-extensions-wpehbbtv
+Section: base
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 7b5be7a7741b167043018bd2997b821b
+SHA256sum: d0f006d0ecf7f5bb5d68f829fb1edf36453e237d8115497a670fd1ea7685af2b
+Size: 110116
+Filename: enigma2-plugin-systemplugins-hbbtv2_2.0+git56+55252130+55252138ad-r33_cortexa15hf-neon-vfpv4.ipk
+Source: enigma2-plugin-systemplugins-hbbtv2_git.bb
+Description: HbbTV 2.0 for enigma2 (WPE WebKit + Open Red Button)
+OE: enigma2-plugin-systemplugins-hbbtv2
+HomePage: https://github.com/OpenViX/HbbTv2.0
+License: GPL-3.0-only
+Priority: optional
+
 Package: enigma2-plugin-systemplugins-hrtunerproxy-dbg
 Version: 0.0-170-g453186d-r0
 Section: devel
@@ -82675,6 +82745,80 @@ HomePage: https://developers.google.com/speed/webp/
 License: BSD-3-Clause
 Priority: optional
 
+Package: libwpewebkit-2.0-1
+Version: 2.54.0+git0+797990857e-r17
+Depends: gstreamer1.0 (>= 1.28.9), gstreamer1.0-plugins-base-app, gstreamer1.0-plugins-base-audioconvert, gstreamer1.0-plugins-base-audioresample, gstreamer1.0-plugins-base-gio, gstreamer1.0-plugins-base-playback, gstreamer1.0-plugins-base-typefindfunctions, gstreamer1.0-plugins-base-videoconvertscale, gstreamer1.0-plugins-base-volume, gstreamer1.0-plugins-good-audiofx, gstreamer1.0-plugins-good-audioparsers, gstreamer1.0-plugins-good-autodetect, gstreamer1.0-plugins-good-avi, gstreamer1.0-plugins-good-deinterlace, gstreamer1.0-plugins-good-interleave, gstreamer1.0-plugins-good-isomp4, libc6 (>= 2.44+git0+f715e9491c), libepoxy0 (>= 1.5.10), libexpat1 (>= 2.11.0), libfontconfig1 (>= 2.18.3), libfreetype6 (>= 2.15.0), libgcc1 (>= 16.2.0), libgcrypt (>= 1.12.4), libglib-2.0-0 (>= 2.90.2), libgstapp-1.0-0 (>= 1.28.9), libgstaudio-1.0-0 (>= 1.28.9), libgstpbutils-1.0-0 (>= 1.28.9), libgsttag-1.0-0 (>= 1.28.9), libgstvideo-1.0-0 (>= 1.28.9), libharfbuzz-icu0 (>= 15.2.0), libharfbuzz0 (>= 15.2.0), libicui18n79 (>= 79.1), libicuuc79 (>= 79.1), libjpeg62 (>= 3.2.1), libpng16-16 (>= 1.6.59), libsoup (>= 3.8.1), libsqlite3-0 (>= 3.54.1), libstdc++6 (>= 16.2.0), libtasn1-6 (>= 4.21.0), libwebp (>= 1.6.0), libxkbcommon0 (>= 1.13.2), libxml2 (>= 2.15.4), libxslt (>= 1.1.45), libz1 (>= 1.4), woff2 (>= 1.0.2), wpewebkit-web-inspector-plugin
+Provides: wpewebkit
+Recommends: ca-certificates, gstreamer1.0-plugins-bad-meta, gstreamer1.0-plugins-base-meta, gstreamer1.0-plugins-good-meta, ttf-dejavu-sans, ttf-dejavu-sans-mono, ttf-dejavu-serif, wpewebkit-qtwpe-qml-plugin
+Section: base
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3f5bf9c05c6b144570a72688f57aa0ab
+SHA256sum: 6d5e4f7089e83769d0011890ab4d9af05f0eac41a9846ac7aa55d89188e0b3d8
+Size: 21710992
+Filename: libwpewebkit-2.0-1_2.54.0+git0+797990857e-r17_cortexa15hf-neon-vfpv4.ipk
+Source: wpewebkit_2.54.0.bb
+Description: Lightweight WebKit port for embedded devices with OpenGL-ES acceleration
+OE: wpewebkit
+HomePage: https://wpewebkit.org/
+License: BSD-2-Clause AND LGPL-2.0-or-later
+Priority: optional
+
+Package: libwpewebkit-2.0-dbg
+Version: 2.54.0+git0+797990857e-r17
+Provides: wpewebkit-dbg
+Recommends: expat-dbg, fontconfig-dbg, freetype-dbg, glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, harfbuzz-dbg, harfbuzz-icu-dbg, libepoxy-dbg, libgcc-dbg, libgcrypt-dbg, libgstapp-1.0-dbg, libgstaudio-1.0-dbg, libgstpbutils-1.0-dbg, libgsttag-1.0-dbg, libgstvideo-1.0-dbg, libicui18n-dbg, libicuuc-dbg, libjpeg-turbo-dbg, libpng-dbg, libsoup-dbg, libsqlite3-dbg, libstdc++-dbg, libtasn1-dbg, libwebp-dbg, libxkbcommon-dbg, libxml2-dbg, libxslt-dbg, woff2-dbg, zlib-dbg
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 29ab720ba439e0738200bdb9b1eb49d9
+SHA256sum: 26d2d4f6ce159ca2dadb434f7c60303ca070c3f656cf47c8c1389ac766a3c5f4
+Size: 9426338
+Filename: libwpewebkit-2.0-dbg_2.54.0+git0+797990857e-r17_cortexa15hf-neon-vfpv4.ipk
+Source: wpewebkit_2.54.0.bb
+Description: Lightweight WebKit port for embedded devices with OpenGL-ES acceleration - Debugging files
+OE: wpewebkit
+HomePage: https://wpewebkit.org/
+License: BSD-2-Clause AND LGPL-2.0-or-later
+Priority: optional
+
+Package: libwpewebkit-2.0-dev
+Version: 2.54.0+git0+797990857e-r17
+Depends: glib-2.0-dev, libsoup-dev, wpewebkit
+Provides: wpewebkit-dev
+Recommends: expat-dev, fontconfig-dev, freetype-dev, glib-2.0-dev, glibc-dev, gstreamer1.0-dev, gstreamer1.0-plugins-base-app-dev, gstreamer1.0-plugins-base-audioconvert-dev, gstreamer1.0-plugins-base-audioresample-dev, gstreamer1.0-plugins-base-dev, gstreamer1.0-plugins-base-gio-dev, gstreamer1.0-plugins-base-playback-dev, gstreamer1.0-plugins-base-typefindfunctions-dev, gstreamer1.0-plugins-base-videoconvertscale-dev, gstreamer1.0-plugins-base-volume-dev, gstreamer1.0-plugins-good-audiofx-dev, gstreamer1.0-plugins-good-audioparsers-dev, gstreamer1.0-plugins-good-autodetect-dev, gstreamer1.0-plugins-good-avi-dev, gstreamer1.0-plugins-good-deinterlace-dev, gstreamer1.0-plugins-good-dev, gstreamer1.0-plugins-good-interleave-dev, gstreamer1.0-plugins-good-isomp4-dev, harfbuzz-dev, harfbuzz-icu-dev, icu-dev, jpeg-dev, libepoxy-dev, libgcc-dev, libgcrypt-dev, libgstapp-1.0-dev, libgstaudio-1.0-dev, libgstpbutils-1.0-dev, libgsttag-1.0-dev, libgstvideo-1.0-dev, libicui18n-dev, libicuuc-dev, libjpeg-turbo-dev, libpng-dev, libsoup-dev, libsqlite3-dev, libstdc++-dev, libtasn1-dev, libwebp-dev, libwpewebkit-2.0-1 (= 2.54.0+git0+797990857e-r17), libxkbcommon-dev, libxml2-dev, libxslt-dev, pcre-dev, shared-mime-info-dev, sqlite3-dev, woff2-dev, wpewebkit-web-inspector-plugin-dev, zlib-dev
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 908c2e05cba383af29b9f5f44de23a0f
+SHA256sum: d7a6f15c6d042b90f8026a0d32f08eda49be4c42292f17a3d58d290dfa050b43
+Size: 107286
+Filename: libwpewebkit-2.0-dev_2.54.0+git0+797990857e-r17_cortexa15hf-neon-vfpv4.ipk
+Source: wpewebkit_2.54.0.bb
+Description: Lightweight WebKit port for embedded devices with OpenGL-ES acceleration - Development files
+OE: wpewebkit
+HomePage: https://wpewebkit.org/
+License: BSD-2-Clause AND LGPL-2.0-or-later
+Priority: optional
+
+Package: libwpewebkit-2.0-web-inspector-plugin
+Version: 2.54.0+git0+797990857e-r17
+Depends: shared-mime-info
+Provides: wpewebkit-web-inspector-plugin
+Section: base
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 284c7025fd87240ca7a858506a3b9247
+SHA256sum: 304c098f60ec7e532e9362b93cde23ad09419f234a6487473f7e8cd16cd0dce5
+Size: 1386160
+Filename: libwpewebkit-2.0-web-inspector-plugin_2.54.0+git0+797990857e-r17_cortexa15hf-neon-vfpv4.ipk
+Source: wpewebkit_2.54.0.bb
+Description: Lightweight WebKit port for embedded devices with OpenGL-ES acceleration
+OE: wpewebkit
+HomePage: https://wpewebkit.org/
+License: BSD-2-Clause AND LGPL-2.0-or-later
+Priority: optional
+
 Package: libx11-6
 Version: 1:1.8.14-r0
 Depends: libc6 (>= 2.44+git0+f715e9491c), libxcb1 (>= 1.17.0)
@@ -100376,6 +100520,58 @@ Description: Open Package Manager
 OE: opkg
 HomePage: https://git.yoctoproject.org/opkg/
 License: GPL-2.0-or-later
+Priority: optional
+
+Package: orb-dbg
+Version: 1.0+git390+efbca8c0+efbca8c22f-r7
+Recommends: glib-2.0-dbg, glibc-dbg, libcurl-dbg, libgcc-dbg, libstdc++-dbg, libxml2-dbg, util-linux-libuuid-dbg, wpewebkit-dbg
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: d537463b2fcb919541a4515407988a34
+SHA256sum: 44975b0db2f227b06081c91834a3208bd5314febf5ece1e12269d3403ebd6e9f
+Size: 5579480
+Filename: orb-dbg_1.0+git390+efbca8c0+efbca8c22f-r7_cortexa15hf-neon-vfpv4.ipk
+Source: orb_git.bb
+Description: Open Red Button (ORB) HbbTV 2.0 engine with a WPE WebKit host - Debugging files
+OE: orb
+HomePage: https://github.com/OpenRedButtonProject/orb
+License: Apache-2.0
+Priority: optional
+
+Package: orb-dev
+Version: 1.0+git390+efbca8c0+efbca8c22f-r7
+Depends: orb
+Recommends: curl-dev, glib-2.0-dev, glibc-dev, libcurl-dev, libgcc-dev, libsoup-dev, libstdc++-dev, libxml2-dev, orb (= 1.0+git390+efbca8c0+efbca8c22f-r7), util-linux-libuuid-dev, wpewebkit-dev
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 33957c1bc141c800bc1a9ed467303cc5
+SHA256sum: 8745a18cb1afb019a184c8f47033b279cdfc5c4ff7091935d3cc6f5cdeabc956
+Size: 4088
+Filename: orb-dev_1.0+git390+efbca8c0+efbca8c22f-r7_cortexa15hf-neon-vfpv4.ipk
+Source: orb_git.bb
+Description: Open Red Button (ORB) HbbTV 2.0 engine with a WPE WebKit host - Development files
+OE: orb
+HomePage: https://github.com/OpenRedButtonProject/orb
+License: Apache-2.0
+Priority: optional
+
+Package: orb
+Version: 1.0+git390+efbca8c0+efbca8c22f-r7
+Depends: libc6 (>= 2.44+git0+f715e9491c), libcurl4 (>= 8.23.0), libgcc1 (>= 16.2.0), libglib-2.0-0 (>= 2.90.2), libstdc++6 (>= 16.2.0), libuuid1 (>= 2.42.4), libwpewebkit-2.0-1 (>= 2.54.0+git0+797990857e), libxml2 (>= 2.15.4)
+Section: base
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8cf1fea609dd50eb7a104fa6270ba7c0
+SHA256sum: 4df9e89da386b59f0f42858b998976129379cf601a7636e431420b176bd067d5
+Size: 537400
+Filename: orb_1.0+git390+efbca8c0+efbca8c22f-r7_cortexa15hf-neon-vfpv4.ipk
+Source: orb_git.bb
+Description: Open Red Button (ORB) HbbTV 2.0 engine with a WPE WebKit host
+OE: orb
+HomePage: https://github.com/OpenRedButtonProject/orb
+License: Apache-2.0
 Priority: optional
 
 Package: orc-dbg
@@ -137276,14 +137472,14 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp-dbg
-Version: 2026.11.23-git24096+c94b12c0+c94b12cfca-r4
+Version: 2026.11.23-git24098+971d8790+971d8790d0-r4
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f344a15ff3e71654a9473230134ee07d
-SHA256sum: fadcf910d199369936ee41c00224352096a7226d9e711acf132e495c048a3398
+MD5Sum: 7cb83960892bd4478fe65b6e0fd29b9b
+SHA256sum: 85577fcfe3c666e6e20558c506efbcbdb794b083d85cb2df032abcd58b9e33e7
 Size: 750
-Filename: python3-yt-dlp-dbg_2026.11.23-git24096+c94b12c0+c94b12cfca-r4_cortexa15hf-neon-vfpv4.ipk
+Filename: python3-yt-dlp-dbg_2026.11.23-git24098+971d8790+971d8790d0-r4_cortexa15hf-neon-vfpv4.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes - Debugging files
 OE: python3-yt-dlp
@@ -137292,15 +137488,15 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp-dev
-Version: 2026.11.23-git24096+c94b12c0+c94b12cfca-r4
-Recommends: bash-completion-dev, libxml2-dev, python3-core-dev, python3-ctypes-dev, python3-dev, python3-email-dev, python3-gdata-python3-dev, python3-html-dev, python3-unixadmin-dev, python3-yt-dlp (= 2026.11.23-git24096+c94b12c0+c94b12cfca-r4), python3-yt-dlp-ejs-dev, quickjs-dev
+Version: 2026.11.23-git24098+971d8790+971d8790d0-r4
+Recommends: bash-completion-dev, libxml2-dev, python3-core-dev, python3-ctypes-dev, python3-dev, python3-email-dev, python3-gdata-python3-dev, python3-html-dev, python3-unixadmin-dev, python3-yt-dlp (= 2026.11.23-git24098+971d8790+971d8790d0-r4), python3-yt-dlp-ejs-dev, quickjs-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: adf20d67bf029a7d3d9902f47d5a6064
-SHA256sum: cb0b3414ab1e953bbdd64a184ff198be77642b1055a15094b505a4398bae7122
-Size: 852
-Filename: python3-yt-dlp-dev_2026.11.23-git24096+c94b12c0+c94b12cfca-r4_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 7b07088b9f5ad55c0822c5cff4f9c2c8
+SHA256sum: 96b2a18f14d6c7d9f2ff2907a1fc5ab765e3dc0061d3f9052a2f42e394b8e5cb
+Size: 856
+Filename: python3-yt-dlp-dev_2026.11.23-git24098+971d8790+971d8790d0-r4_cortexa15hf-neon-vfpv4.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes - Development files
 OE: python3-yt-dlp
@@ -137309,15 +137505,15 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp
-Version: 2026.11.23-git24096+c94b12c0+c94b12cfca-r4
+Version: 2026.11.23-git24098+971d8790+971d8790d0-r4
 Depends: python3-core, python3-ctypes, python3-email, python3-gdata-python3, python3-html, python3-unixadmin, python3-yt-dlp-ejs, quickjs
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 469029b8b9a02fa91fb645a9522c002f
-SHA256sum: 3e6f2c669104d906f02db0d268fe737c5fefc117ba415d73f3e03f3bfee296df
-Size: 6989790
-Filename: python3-yt-dlp_2026.11.23-git24096+c94b12c0+c94b12cfca-r4_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 3d72d6009df462bfb8e197dc87a7dd8e
+SHA256sum: 13a18b6d405a207596bc7402daae02e7085c53a161def5f1dd23b1778d34701e
+Size: 6990310
+Filename: python3-yt-dlp_2026.11.23-git24098+971d8790+971d8790d0-r4_cortexa15hf-neon-vfpv4.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes
 OE: python3-yt-dlp
