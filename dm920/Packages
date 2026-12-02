@@ -202,48 +202,48 @@ License: MIT
 Priority: optional
 
 Package: dmxcsa-dbg
-Version: 2.0-preview2-r0
+Version: 2.0-preview3-r0
 Section: devel
 Architecture: dm920
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 55268ec06f6d471855306f3c8687df1e
-SHA256sum: 70c3d21aac477b2d7c44106b5da6eb8cc5d8697135c951e552b60fc23d9d4cc0
+MD5Sum: dcd975377f8cf424db2fd24212048ff1
+SHA256sum: 6a1c1ca5265550db95c455776b1de324eb6738cb995971334fb0b01ed89c108f
 Size: 664
-Filename: dmxcsa-dbg_2.0-preview2-r0_dm920.ipk
-Source: dmxcsa_2.0-preview2.bb
+Filename: dmxcsa-dbg_2.0-preview3-r0_dm920.ipk
+Source: dmxcsa_2.0-preview3.bb
 Description: dmxcsa - in-kernel CSA-ALT descrambler - Debugging files
 OE: dmxcsa
 License: GPL-2.0-or-later
 Priority: optional
 
 Package: dmxcsa-dev
-Version: 2.0-preview2-r0
-Recommends: dmxcsa (= 2.0-preview2-r0), initscripts-dev, kernel-3.14-1.17-dm920-dev, kernel-module-dmxcsa-3.14-1.17-dm920-dev, update-rc.d-dev
+Version: 2.0-preview3-r0
+Recommends: dmxcsa (= 2.0-preview3-r0), initscripts-dev, kernel-3.14-1.17-dm920-dev, kernel-module-dmxcsa-3.14-1.17-dm920-dev, update-rc.d-dev
 Section: devel
 Architecture: dm920
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 70aa55be661d22b12661325df9a01576
-SHA256sum: 2b552fca2262e65d8437326dca1e3221b8d43fa5cf7bfda575e8e0df9595ed00
+MD5Sum: 2401700bd83081b0e934dc348331cc5a
+SHA256sum: c1c27d3bc50e464b09b0aac2b63cd5b25de698c74db79697e85639da1389f382
 Size: 734
-Filename: dmxcsa-dev_2.0-preview2-r0_dm920.ipk
-Source: dmxcsa_2.0-preview2.bb
+Filename: dmxcsa-dev_2.0-preview3-r0_dm920.ipk
+Source: dmxcsa_2.0-preview3.bb
 Description: dmxcsa - in-kernel CSA-ALT descrambler - Development files
 OE: dmxcsa
 License: GPL-2.0-or-later
 Priority: optional
 
 Package: dmxcsa
-Version: 2.0-preview2-r0
+Version: 2.0-preview3-r0
 Depends: kernel-module-dmxcsa-3.14-1.17-dm920
 Recommends: update-rc.d
 Section: kernel/modules
 Architecture: dm920
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e9298c5308cc6417b4068befb5cc2072
-SHA256sum: b043d6dd13dd4172197a35047dcd2e773e1656e8722dea8703d6ec3b550fc7f3
+MD5Sum: f853b237072efaeef3588ea82704f7b4
+SHA256sum: f53992c1d01279f884a1ab70d8c9c32cd45a9481010a04eac627b9334d32d8b7
 Size: 1220
-Filename: dmxcsa_2.0-preview2-r0_dm920.ipk
-Source: dmxcsa_2.0-preview2.bb
+Filename: dmxcsa_2.0-preview3-r0_dm920.ipk
+Source: dmxcsa_2.0-preview3.bb
 Description: dmxcsa - in-kernel CSA-ALT descrambler
 OE: dmxcsa
 License: GPL-2.0-or-later
@@ -5833,7 +5833,7 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-dmxcsa-3.14-1.17-dm920
-Version: 2.0-preview2-r0
+Version: 2.0-preview3-r0
 Depends: kernel-3.14-1.17-dm920
 Provides: kernel-module-dmxcsa
 Replaces: kernel-module-dmxcsa
@@ -5841,11 +5841,11 @@ Conflicts: kernel-module-dmxcsa
 Section: kernel/modules
 Architecture: dm920
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 827524d8f74677b1588aba55b679d1e8
-SHA256sum: 5e8fc0a22de16ce3769f26b5fec0a87f56b5cb6f323d90bb5faccea227e72d3b
-Size: 55596
-Filename: kernel-module-dmxcsa-3.14-1.17-dm920_2.0-preview2-r0_dm920.ipk
-Source: dmxcsa_2.0-preview2.bb
+MD5Sum: 40dd0e30712a50d2f0e3f3bb370f7736
+SHA256sum: 0ec2229db97accb3dbd779de81f0aca6a09a16429281e30e63537a4e57af7c2d
+Size: 67094
+Filename: kernel-module-dmxcsa-3.14-1.17-dm920_2.0-preview3-r0_dm920.ipk
+Source: dmxcsa_2.0-preview3.bb
 Description: dmxcsa kernel module
 OE: dmxcsa
 License: GPL-2.0-or-later
