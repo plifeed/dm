@@ -569,6 +569,24 @@ OE: enigma2-plugin-extensions-xportal
 License: CLOSED
 Priority: optional
 
+Package: enigma2-plugin-extensions-youtubeplus
+Version: 1.3.2
+Depends: exteplayer3, python3-core, python3-datetime, python3-email, python3-io, python3-json
+Section: multimedia
+Architecture: all
+Maintainer: YouTube Plus
+MD5Sum: 15ad73f438104a853ec19bc71e5d2e49
+SHA256sum: 89264578fc20ba1895c576332768894507e2e4fc4fd960740e44543625a98b02
+Size: 146096
+Filename: enigma2-plugin-extensions-youtubeplus_1.3.2_all.ipk
+Source: enigma2-plugin-extensions-xportal.bb
+Description: YouTube Plus: YouTube with translated subtitles, SponsorBlock, a grid view, and an on-screen keyboard.
+A fork of Taapat’s YouTube plugin (GPLv2) featuring subtitles translated into Italian, sponsor skipping,
+a thumbnail grid, an on-screen keyboard with suggestions, and a companion web page for your phone.
+OE: enigma2-plugin-extensions-xportal
+License: GPLv2
+Priority: optional
+
 Package: enigma2-plugin-extensions-youtube-warder-evolution
 Version: 1.0.11
 Section: extensions
