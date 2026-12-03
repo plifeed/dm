@@ -54986,55 +54986,6 @@ HomePage: http://kernel.org/pub/linux/utils/kernel/kmod/
 License: GPL-2.0-or-later AND LGPL-2.1-or-later
 Priority: optional
 
-Package: kodi-addon-inputstream-adaptive-piers-dbg
-Version: 22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1
-Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg, pugixml-dbg
-Section: devel
-Architecture: cortexa15hf-neon-vfpv4
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3176f3d71a36755c70ff23390af96b3e
-SHA256sum: 867fcf560d2b48bd9b2e87d6bde38c7fa250fd5e4e850b01c5acdf1462706f8c
-Size: 17697742
-Filename: kodi-addon-inputstream-adaptive-piers-dbg_22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1_cortexa15hf-neon-vfpv4.ipk
-Source: kodi-addon-inputstream-adaptive-piers_git.bb
-Description: kodi inputstream addon for several manifest types - Debugging files
-OE: kodi-addon-inputstream-adaptive-piers
-License: GPL-2.0-or-later
-Priority: optional
-
-Package: kodi-addon-inputstream-adaptive-piers-dev
-Version: 22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1
-Recommends: expat-dev, glibc-dev, kodi-addon-inputstream-adaptive-piers (= 22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1), kodi-platform-dev, ldd-dev, libgcc-dev, libkodiplatform-dev, libstdc++-dev, nlohmann-json-dev, nss-dev, p8platform-dev, pugixml-dev
-Section: devel
-Architecture: cortexa15hf-neon-vfpv4
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1e3aaee1a0e140152bc00476c2091b20
-SHA256sum: 6f065ec4b6821b507000cd652e9f9c8a27b62004ccaa6f9a686521e06a009d83
-Size: 756
-Filename: kodi-addon-inputstream-adaptive-piers-dev_22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1_cortexa15hf-neon-vfpv4.ipk
-Source: kodi-addon-inputstream-adaptive-piers_git.bb
-Description: kodi inputstream addon for several manifest types - Development files
-OE: kodi-addon-inputstream-adaptive-piers
-License: GPL-2.0-or-later
-Priority: optional
-
-Package: kodi-addon-inputstream-adaptive-piers
-Version: 22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1
-Depends: ldd, libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, libpugixml1 (>= 1.16), libstdc++6 (>= 16.2.0)
-Recommends: kernel-module-ext2
-Section: base
-Architecture: cortexa15hf-neon-vfpv4
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7451472c42afa11f192e59160c277bcf
-SHA256sum: 0a80e069282e112745ea5a6b0a5fccb9eceeeb23d169e5ef3bba99674ee7d24a
-Size: 60134932
-Filename: kodi-addon-inputstream-adaptive-piers_22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1_cortexa15hf-neon-vfpv4.ipk
-Source: kodi-addon-inputstream-adaptive-piers_git.bb
-Description: kodi inputstream addon for several manifest types
-OE: kodi-addon-inputstream-adaptive-piers
-License: GPL-2.0-or-later
-Priority: optional
-
 Package: kodi-addon-inputstream-rtmp-piers-dbg
 Version: 22.1.3+gitr0+de59f7862f-r0
 Recommends: glibc-dbg, libcrypto-dbg, libgcc-dbg, libssl-dbg, libstdc++-dbg, rtmpdump-dbg, zlib-dbg
@@ -55073,9 +55024,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libcrypto4 (>= 4.1.0), libgcc1 (>= 16.
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8e892c8c7adb81b554aa6a91c2adb532
-SHA256sum: 73b312c0f42a20c67cc2e060b637ba5a991bcd688e88fb15f6d0021faf48a238
-Size: 578314
+MD5Sum: 17cd972dc5f0c02cd9f30faa95eae06e
+SHA256sum: 38f896faa6e874856f876e8091a4cb0f195a842cc42efafaffb11e067202e755
+Size: 578460
 Filename: kodi-addon-inputstream-rtmp-piers_22.1.3+gitr0+de59f7862f-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-inputstream-rtmp-piers_git.bb
 Description: kodi inputstream addon for rtmp
@@ -55123,9 +55074,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b8e6eb7caef4f52c08e8d85d98b98020
-SHA256sum: b04c185425a89ccfff9654c8b20fe0498aed47f0dd8b2e750ce3e1bdd12907c1
-Size: 1404820
+MD5Sum: 21baa087bc4dd5e138b8d807d65a6807
+SHA256sum: f5e951925fccbf1a016f248090a352edf9ca6dab22aac95100e5fe28cf157f1f
+Size: 1404984
 Filename: kodi-addon-visualization-fishbmc_22.1.2+gitr0+ad159c5ad4-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-fishbmc_git.bb
 Description: Kodi visualization.fishbmc music visualization
@@ -55174,9 +55125,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ccda6525d0d294d578abb7c481cb7096
-SHA256sum: aa8e064822118918688b726f067d96794edf6aaa4b50a331514492565a3e8bd1
-Size: 2119520
+MD5Sum: c5454d0e95a77abe2ef49e3d5a35b48a
+SHA256sum: bd1da9f25383b47b562648615206c5e8b429df189256bbccb983379e8299eb7d
+Size: 2119424
 Filename: kodi-addon-visualization-matrix_22.1.1+gitr0+8320deb099-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-matrix_git.bb
 Description: Kodi visualization.matrix music visualization
@@ -55225,9 +55176,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 151e496395143f3088f72201f7246852
-SHA256sum: 1955419991cdb9c81230173a7e22d3856265ebd5697e29233b4ac958ebac0a58
-Size: 1344588
+MD5Sum: 663553c6290a2258bbe93ed9259d4dfe
+SHA256sum: 8b21a9963b8c7e19f8fc8116f1705e3edf7c1fb30cfa69d759fb224c97c6e02b
+Size: 1344356
 Filename: kodi-addon-visualization-pictureit_22.1.1+gitr0+407b20c1ea-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-pictureit_git.bb
 Description: Kodi visualization.pictureit music visualization
@@ -55276,9 +55227,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libjsoncpp27 (>= 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 26eb1b064eb83a9dd924ce6d1bfec662
-SHA256sum: a183aa19d0ce26e628f319af691ac40912c7d7b457a3b534a514ebfb11328624
-Size: 26626968
+MD5Sum: 2108f4212a519ba6317884db09cd241e
+SHA256sum: 3a16505c38cc66503cf81987551a10d4f744cfb1cd7b9e5e1c6844d7011f0e89
+Size: 26627050
 Filename: kodi-addon-visualization-shadertoy_22.1.1+gitr0+034413fa3c-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-shadertoy_git.bb
 Description: Kodi visualization.shadertoy music visualization
@@ -55327,9 +55278,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8c56b9906be5e9f72f2455de1d43c0c9
-SHA256sum: 7c289a9f6bd73ffb4985ec2f6ae8ac4910330bb96395ca818ac56dd3e560434c
-Size: 1421924
+MD5Sum: f022354e232728e834b39bbba0c77276
+SHA256sum: e87c58a78ba3e632d555e7d29c44249c6ad9d36b1013c212ffa35cecf53a93fe
+Size: 1421994
 Filename: kodi-addon-visualization-waveform_22.1.1+gitr0+8e62fef394-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-waveform_git.bb
 Description: Kodi visualization.waveform music visualization
@@ -137892,14 +137843,14 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp-dbg
-Version: 2026.11.23-git24101+74783ff0+74783ff0fa-r4
+Version: 2026.11.23-git24102+6ec0efa0+6ec0efa137-r4
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: cde3626551dcf8a9de678c9cd14777bc
-SHA256sum: bcd6067d638e66de4324d3e8d3fa49248cfa9eb6e4e9a5145158f2d2758a26d5
+MD5Sum: 9b341231890972df26e7b8af407684f9
+SHA256sum: 2cfec075fee02d6dc63dbad2293bd82f6e5e185ede1d1266226e74df7387593f
 Size: 748
-Filename: python3-yt-dlp-dbg_2026.11.23-git24101+74783ff0+74783ff0fa-r4_cortexa15hf-neon-vfpv4.ipk
+Filename: python3-yt-dlp-dbg_2026.11.23-git24102+6ec0efa0+6ec0efa137-r4_cortexa15hf-neon-vfpv4.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes - Debugging files
 OE: python3-yt-dlp
@@ -137908,15 +137859,15 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp-dev
-Version: 2026.11.23-git24101+74783ff0+74783ff0fa-r4
-Recommends: bash-completion-dev, libxml2-dev, python3-core-dev, python3-ctypes-dev, python3-dev, python3-email-dev, python3-gdata-python3-dev, python3-html-dev, python3-unixadmin-dev, python3-yt-dlp (= 2026.11.23-git24101+74783ff0+74783ff0fa-r4), python3-yt-dlp-ejs-dev, quickjs-dev
+Version: 2026.11.23-git24102+6ec0efa0+6ec0efa137-r4
+Recommends: bash-completion-dev, libxml2-dev, python3-core-dev, python3-ctypes-dev, python3-dev, python3-email-dev, python3-gdata-python3-dev, python3-html-dev, python3-unixadmin-dev, python3-yt-dlp (= 2026.11.23-git24102+6ec0efa0+6ec0efa137-r4), python3-yt-dlp-ejs-dev, quickjs-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9d5e12990db9a98254f2101b836f87f3
-SHA256sum: ccf8099c83deb2f192e924dd0a2f51a1ebf276ec58179acee20e570703cd5d5a
-Size: 854
-Filename: python3-yt-dlp-dev_2026.11.23-git24101+74783ff0+74783ff0fa-r4_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 7620ebed60e4a9e47760b50b878cc4d4
+SHA256sum: 414e93f25ce73193657b9ad1391f5fa5d99ddb20d41a7c6985b38e19f02a9e1c
+Size: 852
+Filename: python3-yt-dlp-dev_2026.11.23-git24102+6ec0efa0+6ec0efa137-r4_cortexa15hf-neon-vfpv4.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes - Development files
 OE: python3-yt-dlp
@@ -137925,15 +137876,15 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp
-Version: 2026.11.23-git24101+74783ff0+74783ff0fa-r4
+Version: 2026.11.23-git24102+6ec0efa0+6ec0efa137-r4
 Depends: python3-core, python3-ctypes, python3-email, python3-gdata-python3, python3-html, python3-unixadmin, python3-yt-dlp-ejs, quickjs
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 39b58c831d060b1cd4228070537017fe
-SHA256sum: 2e1fcc9dd25f4a9599b47ec5eddec7e165117cb530bdcd4e8502836be0864a67
-Size: 6990376
-Filename: python3-yt-dlp_2026.11.23-git24101+74783ff0+74783ff0fa-r4_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 9ab4af36e2bcbe1cba9c5e490016c71d
+SHA256sum: 4cbd8c83fb372a32a332316854fbcefc9552dba61a3da7e954773d4953d7f0c8
+Size: 6991746
+Filename: python3-yt-dlp_2026.11.23-git24102+6ec0efa0+6ec0efa137-r4_cortexa15hf-neon-vfpv4.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes
 OE: python3-yt-dlp
