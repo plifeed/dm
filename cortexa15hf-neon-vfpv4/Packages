@@ -54986,6 +54986,55 @@ HomePage: http://kernel.org/pub/linux/utils/kernel/kmod/
 License: GPL-2.0-or-later AND LGPL-2.1-or-later
 Priority: optional
 
+Package: kodi-addon-inputstream-adaptive-piers-dbg
+Version: 22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg, pugixml-dbg
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3176f3d71a36755c70ff23390af96b3e
+SHA256sum: 867fcf560d2b48bd9b2e87d6bde38c7fa250fd5e4e850b01c5acdf1462706f8c
+Size: 17697742
+Filename: kodi-addon-inputstream-adaptive-piers-dbg_22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1_cortexa15hf-neon-vfpv4.ipk
+Source: kodi-addon-inputstream-adaptive-piers_git.bb
+Description: kodi inputstream addon for several manifest types - Debugging files
+OE: kodi-addon-inputstream-adaptive-piers
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: kodi-addon-inputstream-adaptive-piers-dev
+Version: 22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1
+Recommends: expat-dev, glibc-dev, kodi-addon-inputstream-adaptive-piers (= 22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1), kodi-platform-dev, ldd-dev, libgcc-dev, libkodiplatform-dev, libstdc++-dev, nlohmann-json-dev, nss-dev, p8platform-dev, pugixml-dev
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1e3aaee1a0e140152bc00476c2091b20
+SHA256sum: 6f065ec4b6821b507000cd652e9f9c8a27b62004ccaa6f9a686521e06a009d83
+Size: 756
+Filename: kodi-addon-inputstream-adaptive-piers-dev_22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1_cortexa15hf-neon-vfpv4.ipk
+Source: kodi-addon-inputstream-adaptive-piers_git.bb
+Description: kodi inputstream addon for several manifest types - Development files
+OE: kodi-addon-inputstream-adaptive-piers
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: kodi-addon-inputstream-adaptive-piers
+Version: 22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1
+Depends: ldd, libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, libpugixml1 (>= 1.16), libstdc++6 (>= 16.2.0)
+Recommends: kernel-module-ext2
+Section: base
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fa12ed8eca365f7f4d01da8445f42607
+SHA256sum: c1971d6e7822efd4111cdea00b0aca37995d7b2a58ef652308fd0678bd91a1f5
+Size: 60135048
+Filename: kodi-addon-inputstream-adaptive-piers_22.3.24+gitr0+4bbfbc67f9_a4a4172467-r1_cortexa15hf-neon-vfpv4.ipk
+Source: kodi-addon-inputstream-adaptive-piers_git.bb
+Description: kodi inputstream addon for several manifest types
+OE: kodi-addon-inputstream-adaptive-piers
+License: GPL-2.0-or-later
+Priority: optional
+
 Package: kodi-addon-inputstream-rtmp-piers-dbg
 Version: 22.1.3+gitr0+de59f7862f-r0
 Recommends: glibc-dbg, libcrypto-dbg, libgcc-dbg, libssl-dbg, libstdc++-dbg, rtmpdump-dbg, zlib-dbg
@@ -55024,9 +55073,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libcrypto4 (>= 4.1.0), libgcc1 (>= 16.
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 17cd972dc5f0c02cd9f30faa95eae06e
-SHA256sum: 38f896faa6e874856f876e8091a4cb0f195a842cc42efafaffb11e067202e755
-Size: 578460
+MD5Sum: bcb27c7c1a648ee949cce270d7621773
+SHA256sum: 3cc15adeae514b297e716eef955808fa6cbb404af50ad619906cdcae39620b67
+Size: 578374
 Filename: kodi-addon-inputstream-rtmp-piers_22.1.3+gitr0+de59f7862f-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-inputstream-rtmp-piers_git.bb
 Description: kodi inputstream addon for rtmp
@@ -55074,9 +55123,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 21baa087bc4dd5e138b8d807d65a6807
-SHA256sum: f5e951925fccbf1a016f248090a352edf9ca6dab22aac95100e5fe28cf157f1f
-Size: 1404984
+MD5Sum: 3a48c57050b0ee45a4971aa6adde8615
+SHA256sum: 81973fce306885f52d80b810894e910f960bd5ab5748675b0f54caf0eb646711
+Size: 1405084
 Filename: kodi-addon-visualization-fishbmc_22.1.2+gitr0+ad159c5ad4-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-fishbmc_git.bb
 Description: Kodi visualization.fishbmc music visualization
@@ -55125,9 +55174,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c5454d0e95a77abe2ef49e3d5a35b48a
-SHA256sum: bd1da9f25383b47b562648615206c5e8b429df189256bbccb983379e8299eb7d
-Size: 2119424
+MD5Sum: 1affff27e6a0e78ae6c3ea1efffd7f60
+SHA256sum: 6d0751543732586dc0b4c5d6f8007033940dcfb43b2281b9430a5d111c26d0ad
+Size: 2119688
 Filename: kodi-addon-visualization-matrix_22.1.1+gitr0+8320deb099-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-matrix_git.bb
 Description: Kodi visualization.matrix music visualization
@@ -55176,9 +55225,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 663553c6290a2258bbe93ed9259d4dfe
-SHA256sum: 8b21a9963b8c7e19f8fc8116f1705e3edf7c1fb30cfa69d759fb224c97c6e02b
-Size: 1344356
+MD5Sum: 588cc3c464733427ff987ed5781b4a13
+SHA256sum: aaa7d50e81b5f7a5e49599d2bf13278a11701bb2e63d52b58d0289d2fcfc61f9
+Size: 1344746
 Filename: kodi-addon-visualization-pictureit_22.1.1+gitr0+407b20c1ea-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-pictureit_git.bb
 Description: Kodi visualization.pictureit music visualization
@@ -55227,9 +55276,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libjsoncpp27 (>= 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2108f4212a519ba6317884db09cd241e
-SHA256sum: 3a16505c38cc66503cf81987551a10d4f744cfb1cd7b9e5e1c6844d7011f0e89
-Size: 26627050
+MD5Sum: 3ee74f020919f0580f8080744b587333
+SHA256sum: 96346c4e1ad8b6db1ac5bfc040bce89c58e3db6dd026ce00bc178bd999519125
+Size: 26627020
 Filename: kodi-addon-visualization-shadertoy_22.1.1+gitr0+034413fa3c-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-shadertoy_git.bb
 Description: Kodi visualization.shadertoy music visualization
@@ -55278,9 +55327,9 @@ Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f022354e232728e834b39bbba0c77276
-SHA256sum: e87c58a78ba3e632d555e7d29c44249c6ad9d36b1013c212ffa35cecf53a93fe
-Size: 1421994
+MD5Sum: 7cde4c49c5ca5a077b6c410267ec49cf
+SHA256sum: 23068a649036527c57c46e13cfdcb9fafabf88c5efc42a4a778d883784ebe555
+Size: 1422162
 Filename: kodi-addon-visualization-waveform_22.1.1+gitr0+8e62fef394-r0_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-waveform_git.bb
 Description: Kodi visualization.waveform music visualization
