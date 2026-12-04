@@ -6255,16 +6255,16 @@ License: curl
 Priority: optional
 
 Package: curl-impersonate-dbg
-Version: 2.2.3-r0
+Version: 2.3.3-r0
 Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: bde0369401f7ce5c45dad53619261bf7
-SHA256sum: cc62da345a70d248113c580dfe5be7011cf9a8eb07df4d3ea57cfbe3ecbbb76d
-Size: 26807816
-Filename: curl-impersonate-dbg_2.2.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: curl-impersonate_2.2.3.bb
+MD5Sum: 63af1231eb1e333cccb6e6e66345fc5d
+SHA256sum: 60e4f07916db250313556c28510682f9be2037d33d71f07e5397c51a10bb36ff
+Size: 27518348
+Filename: curl-impersonate-dbg_2.3.3-r0_cortexa15hf-neon-vfpv4.ipk
+Source: curl-impersonate_2.3.3.bb
 Description: libcurl with browser TLS and HTTP fingerprint impersonation - Debugging files
 OE: curl-impersonate
 HomePage: https://github.com/lexiforest/curl-impersonate
@@ -6272,17 +6272,17 @@ License: Apache-2.0 AND BSD-3-Clause AND ISC AND MIT AND Zlib AND curl
 Priority: optional
 
 Package: curl-impersonate-dev
-Version: 2.2.3-r0
+Version: 2.3.3-r0
 Depends: curl-impersonate
-Recommends: bash-dev, curl-impersonate (= 2.2.3-r0), glibc-dev, libgcc-dev, libstdc++-dev
+Recommends: curl-impersonate (= 2.3.3-r0), glibc-dev, libgcc-dev, libstdc++-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a0d50ff73f85cb32ac91bded483bf41b
-SHA256sum: 1413dd9d75c68c22e570e07ba76aab05b5980c8885d2b0e9dcaf6ae7fe7a176d
-Size: 60160
-Filename: curl-impersonate-dev_2.2.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: curl-impersonate_2.2.3.bb
+MD5Sum: 7443e09379cbd03a0110daf63b2d07ba
+SHA256sum: cf0ea0607ef2b53cf8ae2f51065e69c5d6a99b6d8adbb279aa941e1cd12d177a
+Size: 63938
+Filename: curl-impersonate-dev_2.3.3-r0_cortexa15hf-neon-vfpv4.ipk
+Source: curl-impersonate_2.3.3.bb
 Description: libcurl with browser TLS and HTTP fingerprint impersonation - Development files
 OE: curl-impersonate
 HomePage: https://github.com/lexiforest/curl-impersonate
@@ -6290,16 +6290,16 @@ License: Apache-2.0 AND BSD-3-Clause AND ISC AND MIT AND Zlib AND curl
 Priority: optional
 
 Package: curl-impersonate-staticdev
-Version: 2.2.3-r0
-Depends: curl-impersonate-dev (= 2.2.3-r0)
+Version: 2.3.3-r0
+Depends: curl-impersonate-dev (= 2.3.3-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: aacf6414b69268dc463070747e70cbc5
-SHA256sum: e14fca0486c4e34bd8899417f397ae75f84f77061a16fb7c035ac55d079e0cbb
-Size: 3570772
-Filename: curl-impersonate-staticdev_2.2.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: curl-impersonate_2.2.3.bb
+MD5Sum: 347551ba87b2b7de11eeb6ae21509276
+SHA256sum: 7ecc490f00b1c9fc9d2973ad38fde00b9f12b68c53d70d4f1015b0b10c6a3fc4
+Size: 22067860
+Filename: curl-impersonate-staticdev_2.3.3-r0_cortexa15hf-neon-vfpv4.ipk
+Source: curl-impersonate_2.3.3.bb
 Description: libcurl with browser TLS and HTTP fingerprint impersonation - Development files (Static Libraries)
 OE: curl-impersonate
 HomePage: https://github.com/lexiforest/curl-impersonate
@@ -6307,17 +6307,17 @@ License: Apache-2.0 AND BSD-3-Clause AND ISC AND MIT AND Zlib AND curl
 Priority: optional
 
 Package: curl-impersonate
-Version: 2.2.3-r0
-Depends: bash, libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0)
+Version: 2.3.3-r0
+Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0)
 Recommends: ca-certificates
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 899ce1fde4135202296d73ee0a2d12b2
-SHA256sum: 86b22fa41c8905fcecdad5eeb81e6f85e082f58c8b0056db60e6fafa2bbfafd4
-Size: 2967796
-Filename: curl-impersonate_2.2.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: curl-impersonate_2.2.3.bb
+MD5Sum: 1118e772c84edf94a9738429ea9a1434
+SHA256sum: 11198a6483039262a84b1ea6baebad4e27257c057af086d0f9c8581d444110ec
+Size: 2980476
+Filename: curl-impersonate_2.3.3-r0_cortexa15hf-neon-vfpv4.ipk
+Source: curl-impersonate_2.3.3.bb
 Description: libcurl with browser TLS and HTTP fingerprint impersonation
 OE: curl-impersonate
 HomePage: https://github.com/lexiforest/curl-impersonate
@@ -9838,9 +9838,9 @@ Recommends: glibc-dbg, libavcodec-dbg, libavformat-dbg, libavutil-dbg, libcrypto
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: openATV team
-MD5Sum: 58e48d068fc2f3adf88344ce634743de
-SHA256sum: 6389a7d91cc0efce3f36c183814763d94ad16e62672406bcbbad508f776bf738
-Size: 59492
+MD5Sum: 67880df1dcaa35c9fe117a2e32e983ea
+SHA256sum: 83ecde7496a6403e64dda06683fc27cb5c9d639e3a32270ad7767ea3bfe96cf8
+Size: 59496
 Filename: enigma2-plugin-extensions-e2iplayer-deps-dbg_1.0+git55+d0aae160+d0aae161c4-r8_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-e2iplayer-deps.bb
 Description: Native tools and the subtitle parser for E2iPlayer - Debugging files
@@ -9855,8 +9855,8 @@ Recommends: curl-dev, enigma2-plugin-extensions-e2iplayer-deps (= 1.0+git55+d0aa
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: openATV team
-MD5Sum: 53c1ea90caeb430bb7ec423e38b85292
-SHA256sum: 25a084582fb0a73edacc3a8774fccd1a628628ad929984eb1784e4a096bc8a34
+MD5Sum: 490340b821f6a0ae89b37e058ef5d82a
+SHA256sum: 9c6a849f2c35beaf05a3c66c1d41515aef2cbf1b08701c696065a842ec7cdaba
 Size: 866
 Filename: enigma2-plugin-extensions-e2iplayer-deps-dev_1.0+git55+d0aae160+d0aae161c4-r8_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-e2iplayer-deps.bb
@@ -9873,9 +9873,9 @@ Recommends: curl-impersonate, duktape, exteplayer3, ffmpeg, gst-ifdsrc, gstplaye
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: openATV team
-MD5Sum: 75bc98f629fa8b54a5340b6d551f98f4
-SHA256sum: 300c9ebc6c87ba2236890ff69cf7659ede011d8bd6383f9c3e52a3f3b8997bd6
-Size: 245922
+MD5Sum: 63de7e81ea71b4f867e0b5ec38df12c0
+SHA256sum: 1330f5d0ebd8b3a4f2d6769d32f27b5a9190a0e3cb80fbb1d8f3648cba1f6e4b
+Size: 245920
 Filename: enigma2-plugin-extensions-e2iplayer-deps_1.0+git55+d0aae160+d0aae161c4-r8_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-e2iplayer-deps.bb
 Description: Native tools and the subtitle parser for E2iPlayer
@@ -13027,14 +13027,14 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-webradiofs-dbg
-Version: V26.12-git24+69cad420+69cad425fd-r0
+Version: V26.12-git27+7f40a7d0+7f40a7df56-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 76e3dee5bf31ed20d73d54cf8349315c
-SHA256sum: e4aaad39b195b2904f233a45cf1d4e1ebad4259cfb0fe62c007518ba39fe3656
-Size: 626
-Filename: enigma2-plugin-extensions-webradiofs-dbg_V26.12-git24+69cad420+69cad425fd-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 2f31e79c26376fe8082b90614b37f6bd
+SHA256sum: 12c5dbe2e096566a46b27ba14cda52a7eb822957617a948a71589c2becdfa025
+Size: 624
+Filename: enigma2-plugin-extensions-webradiofs-dbg_V26.12-git27+7f40a7d0+7f40a7df56-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-webradiofs.bb
 Description: webradioFS for Enigma2 - Debugging files
 OE: enigma2-plugin-extensions-webradiofs
@@ -13042,15 +13042,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-webradiofs-dev
-Version: V26.12-git24+69cad420+69cad425fd-r0
-Recommends: enigma2-plugin-extensions-webradiofs (= V26.12-git24+69cad420+69cad425fd-r0), python3-core-dev, python3-dev, python3-sqlite3-dev, python3-twisted-web-dev
+Version: V26.12-git27+7f40a7d0+7f40a7df56-r0
+Recommends: enigma2-plugin-extensions-webradiofs (= V26.12-git27+7f40a7d0+7f40a7df56-r0), python3-core-dev, python3-dev, python3-sqlite3-dev, python3-twisted-web-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9e04c6517287159d1ad220b6f1a2e123
-SHA256sum: 661c9e9c40123c247f766b98713c3797a45c61c2710d604517b43355ad1df56a
+MD5Sum: 95b51b59066a72658f83f27494c69ecd
+SHA256sum: 8506e6f9bc0e971924dea2a41e1614226f86a0195955626e69eafa30554ced6e
 Size: 690
-Filename: enigma2-plugin-extensions-webradiofs-dev_V26.12-git24+69cad420+69cad425fd-r0_cortexa15hf-neon-vfpv4.ipk
+Filename: enigma2-plugin-extensions-webradiofs-dev_V26.12-git27+7f40a7d0+7f40a7df56-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-webradiofs.bb
 Description: webradioFS for Enigma2 - Development files
 OE: enigma2-plugin-extensions-webradiofs
@@ -13058,14 +13058,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-webradiofs-src
-Version: V26.12-git24+69cad420+69cad425fd-r0
+Version: V26.12-git27+7f40a7d0+7f40a7df56-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 18cbba319adba3829d4824dc7b8d8f25
-SHA256sum: 240229f640fd4ecbb8e5a8c67b5b8e0b281b6887fb6a2aa71bd9e9a1ac8440c4
-Size: 115952
-Filename: enigma2-plugin-extensions-webradiofs-src_V26.12-git24+69cad420+69cad425fd-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 9badcca9c5a640ee3016f581a2945bbb
+SHA256sum: b909f6470ccf3c38370a14bd7b6ec09cdaec4b39cd5c44cbbee6188ecbe7f6c1
+Size: 115700
+Filename: enigma2-plugin-extensions-webradiofs-src_V26.12-git27+7f40a7d0+7f40a7df56-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-webradiofs.bb
 Description: webradioFS for Enigma2 - Source files
 OE: enigma2-plugin-extensions-webradiofs
@@ -13073,15 +13073,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-webradiofs
-Version: V26.12-git24+69cad420+69cad425fd-r0
+Version: V26.12-git27+7f40a7d0+7f40a7df56-r0
 Depends: python3-core, python3-sqlite3, python3-twisted-web
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7048bacff7d456f8a68883f1f7cf5a15
-SHA256sum: 8750b629170d9e9c7caf6d06afc59c8db62b07c48339c8e3ba1bcb04a11424b5
-Size: 588836
-Filename: enigma2-plugin-extensions-webradiofs_V26.12-git24+69cad420+69cad425fd-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: e3721323b971a244bcf711ae525922c9
+SHA256sum: 8d23497de379681ad989a926d4592659d06fcf683d48de1ebe30a4834523d6bb
+Size: 588598
+Filename: enigma2-plugin-extensions-webradiofs_V26.12-git27+7f40a7d0+7f40a7df56-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-webradiofs.bb
 Description: webradioFS for Enigma2
 OE: enigma2-plugin-extensions-webradiofs
@@ -13093,8 +13093,8 @@ Version: V8.1-git585+f6723210+f672321c6b-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: lululla
-MD5Sum: 9d7408689a9bf9ff02acc588965ab2bc
-SHA256sum: ff2cff11adc88977b40b995412a429f92ae0e589e989fa8c2acc4daa0a69f29d
+MD5Sum: 8c744f805adc6ec1d11e7d26e6cec65d
+SHA256sum: d665dfb6c8d179bf27119e2e07a770767a49fc57bb7ecdc5138d9b1d65ca9a5c
 Size: 652
 Filename: enigma2-plugin-extensions-worldcam-dbg_V8.1-git585+f6723210+f672321c6b-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-worldcam.bb
@@ -13110,8 +13110,8 @@ Recommends: enigma2-plugin-extensions-worldcam (= V8.1-git585+f6723210+f672321c6
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: lululla
-MD5Sum: ebdc372433995091aaed6617e47e68a7
-SHA256sum: 9171d3b37924e7bf9fa59a9c343fd10ac0ec687fd5dcc0e51d854c485a0c68fb
+MD5Sum: 4ac371d48f4077469b67cb07e5abf18a
+SHA256sum: d9e345b1d4920d296531dc4b10e93011afc5227d21e9d349198cf9fd424c8b7a
 Size: 784
 Filename: enigma2-plugin-extensions-worldcam-dev_V8.1-git585+f6723210+f672321c6b-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-worldcam.bb
@@ -13126,9 +13126,9 @@ Version: V8.1-git585+f6723210+f672321c6b-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: lululla
-MD5Sum: 80707f13d05fa83b893447c6a48a3132
-SHA256sum: 34d033021864a6a86ac347a6bf7e9cde0c17d10ec76c3936886b4e8d98d4552c
-Size: 49862
+MD5Sum: b785ce3317ace64d65cfa973e18bf69d
+SHA256sum: a198662b4a7ff881d3afe2639dd03ecc7ec59fc033342b422f599fc192c28ee6
+Size: 49866
 Filename: enigma2-plugin-extensions-worldcam-src_V8.1-git585+f6723210+f672321c6b-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-worldcam.bb
 Description: Enigma2 Plugin You WorldCam from site and youtube playlists - Source files
@@ -13143,9 +13143,9 @@ Depends: enigma2-plugin-systemplugins-serviceapp, exteplayer3, ffmpeg, gstplayer
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: lululla
-MD5Sum: 5b9422e60978eccbd4dfce3becddb93b
-SHA256sum: cbd5cd98f7be2503035e097aac5392b92a3bc30ce48989819a3df2bfedffb6a4
-Size: 6577360
+MD5Sum: 53d459bd422ef9477bfbcd1e06cc097d
+SHA256sum: b9fd29d3249e8d4db9a618d9a66529a6c30fba9fd8bc9a802b5ec467fa5314c1
+Size: 6577422
 Filename: enigma2-plugin-extensions-worldcam_V8.1-git585+f6723210+f672321c6b-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-worldcam.bb
 Description: Enigma2 Plugin You WorldCam from site and youtube playlists
@@ -14945,15 +14945,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: exteplayer3-dbg
-Version: 188+gitr603+3d2918e0+3d2918e1e6-r0
+Version: 188+gitr608+21bcccd0+21bcccd8c7-r0
 Recommends: glibc-dbg, libavcodec-dbg, libavformat-dbg, libavutil-dbg, libswresample-dbg, libswscale-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f44c6a77f7d776982fe3534c8c1a2c55
-SHA256sum: 7d64350c6ed90d9469f96f20325e80ac798705a83bb87b5c24d8d7070a3428d6
-Size: 30718
-Filename: exteplayer3-dbg_188+gitr603+3d2918e0+3d2918e1e6-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: bf75935bb2eda9e4f64b32226145a232
+SHA256sum: a018e6f81fb9fc59306e8b84dc2f759c18c8259bd2cac325a31ca08fa3cf9d8d
+Size: 30704
+Filename: exteplayer3-dbg_188+gitr608+21bcccd0+21bcccd8c7-r0_cortexa15hf-neon-vfpv4.ipk
 Source: exteplayer3_git.bb
 Description: exteplayer3 - media player for E2 - Debugging files
 OE: exteplayer3
@@ -14961,15 +14961,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: exteplayer3-dev
-Version: 188+gitr603+3d2918e0+3d2918e1e6-r0
-Recommends: exteplayer3 (= 188+gitr603+3d2918e0+3d2918e1e6-r0), ffmpeg-dev, glibc-dev, libatomic-dev, libavcodec-dev, libavformat-dev, libavutil-dev, libswresample-dev, libswscale-dev
+Version: 188+gitr608+21bcccd0+21bcccd8c7-r0
+Recommends: exteplayer3 (= 188+gitr608+21bcccd0+21bcccd8c7-r0), ffmpeg-dev, glibc-dev, libatomic-dev, libavcodec-dev, libavformat-dev, libavutil-dev, libswresample-dev, libswscale-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 23ef58d25242f763fcf3849f06858087
-SHA256sum: 3549a0be2057da7f227896e69998aa8d43731dfcaaa09901692f770b0489191c
-Size: 732
-Filename: exteplayer3-dev_188+gitr603+3d2918e0+3d2918e1e6-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 293b1ec5e661908e1d2fccf97224e92b
+SHA256sum: 3aa03c1f88d5220fb8425c85f541318e5e7879b5cf14baea90e1770ee758ccda
+Size: 730
+Filename: exteplayer3-dev_188+gitr608+21bcccd0+21bcccd8c7-r0_cortexa15hf-neon-vfpv4.ipk
 Source: exteplayer3_git.bb
 Description: exteplayer3 - media player for E2 - Development files
 OE: exteplayer3
@@ -14977,15 +14977,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: exteplayer3
-Version: 188+gitr603+3d2918e0+3d2918e1e6-r0
+Version: 188+gitr608+21bcccd0+21bcccd8c7-r0
 Depends: ffmpeg, libatomic, libavcodec63 (>= 9.1), libavformat63 (>= 9.1), libavutil61 (>= 9.1), libc6 (>= 2.44+git0+f715e9491c), libswresample7 (>= 9.1), libswscale10 (>= 9.1)
 Section: multimedia
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5c69ed1fe5929d9ec6a400315d6f3c25
-SHA256sum: 36a06fe7138d57136e9ba31501b5d3d45b87429c05cabdc08981f8685877608c
-Size: 199660
-Filename: exteplayer3_188+gitr603+3d2918e0+3d2918e1e6-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 3426c2d6a06b72b651859fec26cb4501
+SHA256sum: 86e56f3e804f095320d4f94ab039f9b36f8546ce4fb2f2cf8b7b4e10840578fa
+Size: 209780
+Filename: exteplayer3_188+gitr608+21bcccd0+21bcccd8c7-r0_cortexa15hf-neon-vfpv4.ipk
 Source: exteplayer3_git.bb
 Description: exteplayer3 - media player for E2
 OE: exteplayer3
@@ -122749,16 +122749,16 @@ License: PSF-2.0
 Priority: optional
 
 Package: python3-curl-cffi-cli
-Version: 0.16.3-r0
+Version: 0.17.0-r0
 Depends: python3-curl-cffi, python3-rich
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 93f2539814a09f184de51211332cd811
-SHA256sum: ce1fdccb2ceeb46b5a76c61f55ba6b0e323582dc6fa6f312707d8504e9dd1760
-Size: 32314
-Filename: python3-curl-cffi-cli_0.16.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-curl-cffi_0.16.3.bb
+MD5Sum: 7d4bd0a908ad1ec8cd17c83a0465fa9a
+SHA256sum: 85a2f479e5bbebd0a3998fb6decb6d5f2385640a6c3f83c9ff203425269de557
+Size: 32318
+Filename: python3-curl-cffi-cli_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-curl-cffi_0.17.0.bb
 Description: Python libcurl bindings with browser impersonation support
 OE: python3-curl-cffi
 HomePage: https://github.com/lexiforest/curl_cffi
@@ -122766,16 +122766,16 @@ License: MIT
 Priority: optional
 
 Package: python3-curl-cffi-dbg
-Version: 0.16.3-r0
+Version: 0.17.0-r0
 Recommends: curl-impersonate-dbg, glibc-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b2a22a3e6dd10ea8abdd2eb734022efd
-SHA256sum: c5567e093277b6d4ed373b6ae045fc7f8cfa164ef52016a020771edab7d5ad6b
-Size: 105942
-Filename: python3-curl-cffi-dbg_0.16.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-curl-cffi_0.16.3.bb
+MD5Sum: 1a0a974990d98e00891839db1c8be498
+SHA256sum: cfd5d1b2fbe74d3408777fd7807af3c32dd2e8d4934577f2a93a3db435557b1d
+Size: 109296
+Filename: python3-curl-cffi-dbg_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-curl-cffi_0.17.0.bb
 Description: Python libcurl bindings with browser impersonation support - Debugging files
 OE: python3-curl-cffi
 HomePage: https://github.com/lexiforest/curl_cffi
@@ -122783,16 +122783,16 @@ License: MIT
 Priority: optional
 
 Package: python3-curl-cffi-dev
-Version: 0.16.3-r0
-Recommends: curl-impersonate-dev, glibc-dev, python3-asyncio-dev, python3-certifi-dev, python3-cffi-dev, python3-compression-dev, python3-core-dev, python3-curl-cffi (= 0.16.3-r0), python3-dev, python3-email-dev, python3-json-dev, python3-logging-dev, python3-netclient-dev, python3-numbers-dev, python3-rich-dev, python3-threading-dev
+Version: 0.17.0-r0
+Recommends: curl-impersonate-dev, glibc-dev, python3-asyncio-dev, python3-certifi-dev, python3-cffi-dev, python3-compression-dev, python3-core-dev, python3-curl-cffi (= 0.17.0-r0), python3-dev, python3-email-dev, python3-json-dev, python3-logging-dev, python3-netclient-dev, python3-numbers-dev, python3-rich-dev, python3-threading-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3ea03c65fc6a3a1e389153c1413ae333
-SHA256sum: 3add7dbe4c713f2765cbc8ac304b841cff16c667dadfb4efaf47fbec58828f43
-Size: 776
-Filename: python3-curl-cffi-dev_0.16.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-curl-cffi_0.16.3.bb
+MD5Sum: 8f513f11cb2b0390bb6981f7392674ba
+SHA256sum: bc9afeed3db158a0b2c4aa135593d1a4652e683d887ae3b2d946507663f9ab9e
+Size: 778
+Filename: python3-curl-cffi-dev_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-curl-cffi_0.17.0.bb
 Description: Python libcurl bindings with browser impersonation support - Development files
 OE: python3-curl-cffi
 HomePage: https://github.com/lexiforest/curl_cffi
@@ -122800,15 +122800,15 @@ License: MIT
 Priority: optional
 
 Package: python3-curl-cffi-doc
-Version: 0.16.3-r0
+Version: 0.17.0-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7fab4bd20597a1ac0f8e3e69026815d0
-SHA256sum: 0b2183f30d794d95cbfca4ad181ee67f42530505e7158d981138fbd108fa0ee7
+MD5Sum: b226e3518b5add940addfb85055fe547
+SHA256sum: a29409a3162c8a1104e9c19797bd7e5f47849bb6b124c494a895570dae25cfe5
 Size: 876
-Filename: python3-curl-cffi-doc_0.16.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-curl-cffi_0.16.3.bb
+Filename: python3-curl-cffi-doc_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-curl-cffi_0.17.0.bb
 Description: Python libcurl bindings with browser impersonation support - Documentation files
 OE: python3-curl-cffi
 HomePage: https://github.com/lexiforest/curl_cffi
@@ -122816,16 +122816,16 @@ License: MIT
 Priority: optional
 
 Package: python3-curl-cffi
-Version: 0.16.3-r0
-Depends: curl-impersonate (>= 2.2.3), libc6 (>= 2.44+git0+f715e9491c), python3-asyncio, python3-certifi, python3-cffi, python3-compression, python3-core, python3-email, python3-json, python3-logging, python3-netclient, python3-numbers, python3-threading
+Version: 0.17.0-r0
+Depends: curl-impersonate (>= 2.3.3), libc6 (>= 2.44+git0+f715e9491c), python3-asyncio, python3-certifi, python3-cffi, python3-compression, python3-core, python3-email, python3-json, python3-logging, python3-netclient, python3-numbers, python3-threading
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d157c4a9c5689dd5459bf1875fd84748
-SHA256sum: 4a4e05a47554f04f5c8772acf043391c345f5b8f488e8a69a895e5f1e2e30f19
-Size: 285818
-Filename: python3-curl-cffi_0.16.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-curl-cffi_0.16.3.bb
+MD5Sum: 48cf966bd84c3f2c9175b93aced12f95
+SHA256sum: e7fadfd5b3eb98167c315bb5479a83db748fc32fb4445e6aada12b06d9a515ee
+Size: 323346
+Filename: python3-curl-cffi_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-curl-cffi_0.17.0.bb
 Description: Python libcurl bindings with browser impersonation support
 OE: python3-curl-cffi
 HomePage: https://github.com/lexiforest/curl_cffi
@@ -137939,14 +137939,14 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp-dbg
-Version: 2026.11.23-git24103+2cae1660+2cae166fe4-r4
+Version: 2026.11.23-git24105+6f132dc0+6f132dc1ce-r4
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ac50a3bedefc9e9b83e8b83f2e46a1f1
-SHA256sum: d6cdd7dbdbc979fbc1105f946ffce6a3c31e913de94d27b79182aa01e785ba38
+MD5Sum: 223a9edcfe6efeb18f7f45c52db499f9
+SHA256sum: 6b81bdcb4c8528d42cfd5b8b290dafd4ec5cb44364b1c9c2d4cfaf300728bdd4
 Size: 748
-Filename: python3-yt-dlp-dbg_2026.11.23-git24103+2cae1660+2cae166fe4-r4_cortexa15hf-neon-vfpv4.ipk
+Filename: python3-yt-dlp-dbg_2026.11.23-git24105+6f132dc0+6f132dc1ce-r4_cortexa15hf-neon-vfpv4.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes - Debugging files
 OE: python3-yt-dlp
@@ -137955,15 +137955,15 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp-dev
-Version: 2026.11.23-git24103+2cae1660+2cae166fe4-r4
-Recommends: bash-completion-dev, libxml2-dev, python3-core-dev, python3-ctypes-dev, python3-dev, python3-email-dev, python3-gdata-python3-dev, python3-html-dev, python3-unixadmin-dev, python3-yt-dlp (= 2026.11.23-git24103+2cae1660+2cae166fe4-r4), python3-yt-dlp-ejs-dev, quickjs-dev
+Version: 2026.11.23-git24105+6f132dc0+6f132dc1ce-r4
+Recommends: bash-completion-dev, libxml2-dev, python3-core-dev, python3-ctypes-dev, python3-dev, python3-email-dev, python3-gdata-python3-dev, python3-html-dev, python3-unixadmin-dev, python3-yt-dlp (= 2026.11.23-git24105+6f132dc0+6f132dc1ce-r4), python3-yt-dlp-ejs-dev, quickjs-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 19b819251662ddbe484e52f52a4c9fc2
-SHA256sum: 4df02c16d07f5f1acb713635a7da53ba307fc1694793af38e88a18c52a1be96e
+MD5Sum: d10cd2be5ef2144db713e495a3197fb2
+SHA256sum: 61d5547469c618ff00045fa4dacdc5a1860917577f421c0481061f7f83be3076
 Size: 854
-Filename: python3-yt-dlp-dev_2026.11.23-git24103+2cae1660+2cae166fe4-r4_cortexa15hf-neon-vfpv4.ipk
+Filename: python3-yt-dlp-dev_2026.11.23-git24105+6f132dc0+6f132dc1ce-r4_cortexa15hf-neon-vfpv4.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes - Development files
 OE: python3-yt-dlp
@@ -137972,15 +137972,15 @@ License: Unlicense
 Priority: optional
 
 Package: python3-yt-dlp
-Version: 2026.11.23-git24103+2cae1660+2cae166fe4-r4
+Version: 2026.11.23-git24105+6f132dc0+6f132dc1ce-r4
 Depends: python3-core, python3-ctypes, python3-email, python3-gdata-python3, python3-html, python3-unixadmin, python3-yt-dlp-ejs, quickjs
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b61521afafbb3cd20194845662638cae
-SHA256sum: 5c0c37f78686c8a5102528c3b59d3f73cd518d1982daaba5683963f499607b78
-Size: 6991666
-Filename: python3-yt-dlp_2026.11.23-git24103+2cae1660+2cae166fe4-r4_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 370bfa9f5c4e395a44e5df86692a4061
+SHA256sum: 6b9c9c5627bc1010739adbe40b1f1e01d6d6b365af28e75446beb35e262a19d6
+Size: 6992810
+Filename: python3-yt-dlp_2026.11.23-git24105+6f132dc0+6f132dc1ce-r4_cortexa15hf-neon-vfpv4.ipk
 Source: python3-yt-dlp.bb
 Description: A youtube-dl fork with additional features and fixes
 OE: python3-yt-dlp
@@ -138366,16 +138366,16 @@ License: MIT
 Priority: optional
 
 Package: quickjs-compiler
-Version: 0.17.0-r0
+Version: 0.18.0-r0
 Depends: libc6 (>= 2.44+git0+f715e9491c)
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1239a5af323c2c8da1bf384033e4e2b5
-SHA256sum: 0853095b2c849c2368fb87ff359484a8c9636bb5bcda72a634eaa3a72cf6ab6c
-Size: 357624
-Filename: quickjs-compiler_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: quickjs_0.17.0.bb
+MD5Sum: 8be82b6a5f4b7ff9d508e2ae55c863e0
+SHA256sum: 362099775d7031be6532d7d45293eae647db3f0956bd772ae1d6251b8119720d
+Size: 358204
+Filename: quickjs-compiler_0.18.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: quickjs_0.18.0.bb
 Description: QuickJS-ng, a small embeddable Javascript engine
 OE: quickjs
 HomePage: https://github.com/quickjs-ng/quickjs
@@ -138383,16 +138383,16 @@ License: MIT
 Priority: optional
 
 Package: quickjs-dbg
-Version: 0.17.0-r0
+Version: 0.18.0-r0
 Recommends: glibc-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9a978c6eb374bd3128472c37f252a596
-SHA256sum: 2fbe7abf63522df6b45cd0967f8c053cde42abf6417fe55c59614622848bec35
-Size: 2910906
-Filename: quickjs-dbg_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: quickjs_0.17.0.bb
+MD5Sum: 83e47fb5c69db1972774bdd9a8bc07f6
+SHA256sum: 9deb3b0ab31671b32a394f2aa231d61ead29ec0f855006b174a2b1a5938ab0b8
+Size: 2915182
+Filename: quickjs-dbg_0.18.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: quickjs_0.18.0.bb
 Description: QuickJS-ng, a small embeddable Javascript engine - Debugging files
 OE: quickjs
 HomePage: https://github.com/quickjs-ng/quickjs
@@ -138400,16 +138400,16 @@ License: MIT
 Priority: optional
 
 Package: quickjs-dev
-Version: 0.17.0-r0
-Recommends: glibc-dev, quickjs (= 0.17.0-r0)
+Version: 0.18.0-r0
+Recommends: glibc-dev, quickjs (= 0.18.0-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 33d07a8ee8cf2b4f4c00222a133de91b
-SHA256sum: 9a054cfb5e9c62169ceffad0743b94b8150151318c8f8917a7e36edbdb4e7874
-Size: 18938
-Filename: quickjs-dev_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: quickjs_0.17.0.bb
+MD5Sum: 9b4507c9dded2f68f45fa85142e409ad
+SHA256sum: df06a618d1a1c497f77faa55471caeb87a1b7661200c13e47b5ee2420088ef0b
+Size: 19694
+Filename: quickjs-dev_0.18.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: quickjs_0.18.0.bb
 Description: QuickJS-ng, a small embeddable Javascript engine - Development files
 OE: quickjs
 HomePage: https://github.com/quickjs-ng/quickjs
@@ -138417,15 +138417,15 @@ License: MIT
 Priority: optional
 
 Package: quickjs-doc
-Version: 0.17.0-r0
+Version: 0.18.0-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3027eb979cde4477f555a6a07daffe42
-SHA256sum: ec8e76d1c7d30c3fb324fedaf227fd5cc78592e15791ee0408319f4cae5f7fab
-Size: 6682
-Filename: quickjs-doc_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: quickjs_0.17.0.bb
+MD5Sum: c485bc3ab63d656771001b7884e8251d
+SHA256sum: e35a91f6d83e50db666e4a9296bc05a78aeea7e63a4b08005208f0e000198540
+Size: 6684
+Filename: quickjs-doc_0.18.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: quickjs_0.18.0.bb
 Description: QuickJS-ng, a small embeddable Javascript engine - Documentation files
 OE: quickjs
 HomePage: https://github.com/quickjs-ng/quickjs
@@ -138433,16 +138433,16 @@ License: MIT
 Priority: optional
 
 Package: quickjs-staticdev
-Version: 0.17.0-r0
-Depends: quickjs-dev (= 0.17.0-r0)
+Version: 0.18.0-r0
+Depends: quickjs-dev (= 0.18.0-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 25eac589cbcb138f51563c0cfc376199
-SHA256sum: 1e34d8986b8c5178945dbb90f36b53f20a307bfbcb6c2b05513f520c82a67e88
-Size: 1524420
-Filename: quickjs-staticdev_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: quickjs_0.17.0.bb
+MD5Sum: 66bd9deb188caaf9db69427e2ef2ff99
+SHA256sum: 7c0026c18b3e71f97b9d80af9058c23c1e03669ee04f246cf994b22a846a47d7
+Size: 1526620
+Filename: quickjs-staticdev_0.18.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: quickjs_0.18.0.bb
 Description: QuickJS-ng, a small embeddable Javascript engine - Development files (Static Libraries)
 OE: quickjs
 HomePage: https://github.com/quickjs-ng/quickjs
@@ -138450,16 +138450,16 @@ License: MIT
 Priority: optional
 
 Package: quickjs
-Version: 0.17.0-r0
+Version: 0.18.0-r0
 Depends: libc6 (>= 2.44+git0+f715e9491c)
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3e9a9075cb095f09c98989a7e90fd765
-SHA256sum: 4c8a51fb7cedc64bf88caade11916185abed6260f50c41e24c0d28a6afd86ee8
-Size: 373620
-Filename: quickjs_0.17.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: quickjs_0.17.0.bb
+MD5Sum: da0e252b6ae6cce61012c876e5fdb5d7
+SHA256sum: 43f61b167cd578aedf23af91b2739045092e4e753952c122115a392638a0627b
+Size: 375674
+Filename: quickjs_0.18.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: quickjs_0.18.0.bb
 Description: QuickJS-ng, a small embeddable Javascript engine
 OE: quickjs
 HomePage: https://github.com/quickjs-ng/quickjs
@@ -141847,15 +141847,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: shellinabox-dbg
-Version: V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r1
+Version: V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r2
 Recommends: glibc-dbg, libcrypto-dbg, libpam-dbg, libssl-dbg, zlib-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 87d89e0b83eb07bc14630f3e239d39ac
-SHA256sum: f2a21c9c464048de5b82bd2ce5a89fea9b32fc84135a9c2ddaf65ef323ea1b35
-Size: 406818
-Filename: shellinabox-dbg_V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r1_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 877d61e1e9fb0214727ef986db8eb1c6
+SHA256sum: 6c54f622a3072baafcbd168f3c7d017566958e505024e9dbc41f672709207e32
+Size: 406372
+Filename: shellinabox-dbg_V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r2_cortexa15hf-neon-vfpv4.ipk
 Source: shellinabox.bb
 Description: publish command line shell through AJAX interface - Debugging files
 OE: shellinabox
@@ -141864,15 +141864,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: shellinabox-dev
-Version: V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r1
-Recommends: glibc-dev, initscripts-dev, libcrypto-dev, libpam-dev, libssl-dev, openssl-dev, shellinabox (= V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r1), update-rc.d-dev, zlib-dev
+Version: V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r2
+Recommends: glibc-dev, initscripts-dev, libcrypto-dev, libpam-dev, libssl-dev, openssl-dev, shellinabox (= V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r2), update-rc.d-dev, zlib-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 973f5e29efd8cb7a11e90fc2c4be1fbf
-SHA256sum: 97d8c2b1e1fa0585ddf91969b631f04e03bbc50d7712f3e0891965a0dac3777b
+MD5Sum: 905f6caff3034c7ea5357845e5efe7db
+SHA256sum: 373f91c85e1195bf9ce6b336b198f8225545d47da45e3066f56c89fd0bdfe053
 Size: 876
-Filename: shellinabox-dev_V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r1_cortexa15hf-neon-vfpv4.ipk
+Filename: shellinabox-dev_V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r2_cortexa15hf-neon-vfpv4.ipk
 Source: shellinabox.bb
 Description: publish command line shell through AJAX interface - Development files
 OE: shellinabox
@@ -141881,14 +141881,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: shellinabox-doc
-Version: V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r1
+Version: V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r2
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 420b32057122159ee8cdcdae0dfb97cb
-SHA256sum: deda0851ee591040d4e9807aa9c5fbe22c48a0590638e91096c08d1060364fa4
+MD5Sum: 3e622cb46ffeb1955a75dbcfa78faa32
+SHA256sum: 02f98057512c243dd2825f1dd9263ecf4d84e2e59ca4738ca8f9d7c625a83e8a
 Size: 17234
-Filename: shellinabox-doc_V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r1_cortexa15hf-neon-vfpv4.ipk
+Filename: shellinabox-doc_V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r2_cortexa15hf-neon-vfpv4.ipk
 Source: shellinabox.bb
 Description: publish command line shell through AJAX interface - Documentation files
 OE: shellinabox
@@ -141897,16 +141897,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: shellinabox
-Version: V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r1
+Version: V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r2
 Depends: libc6 (>= 2.44+git0+f715e9491c), libcrypto4 (>= 4.1.0), libpam (>= 1.7.3), libssl4 (>= 4.1.0), libz1 (>= 1.4)
 Recommends: update-rc.d
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 322867c7d5f4ac19e6f95fd8c8047264
-SHA256sum: f0c3ae6d0c4378a32f92827a4fe601d8b49b91a8d5c15cb952d444c52568540e
-Size: 123304
-Filename: shellinabox_V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r1_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 283c6c6949e6263d4b2ee07eb88a9f6d
+SHA256sum: e125f2749fbed1c80f5da48b01c5d3525416697bb931fea65a8ab1c07fcb381e
+Size: 123080
+Filename: shellinabox_V2.21.0.r3+git437+a70d4f70+a70d4f7c4b-r2_cortexa15hf-neon-vfpv4.ipk
 Source: shellinabox.bb
 Description: publish command line shell through AJAX interface
 OE: shellinabox
