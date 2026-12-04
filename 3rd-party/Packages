@@ -665,23 +665,6 @@ OE: enigma2-plugin-skins-madmax-impossible
 License: open
 Priority: optional
 
-Package: enigma2-plugin-skins-maxypro
-Version: 1.4
-Depends: enigma2-plugin-extensions-bitrate, python3-pillow, gettext
-Recommends: enigma2-plugin-extensions-oaweather
-Section: skins
-Architecture: all
-Maintainer: mnasr
-MD5Sum: 18af5c0e3c4f3253dfbc72c787f17b00
-SHA256sum: a6396412888eed94081aa0293498993a7e48f4406263e992021fe0f7122fcf78
-Size: 5655174
-Filename: enigma2-plugin-skins-maxypro_1.4_all.ipk
-Source: enigma2-plugin-skins-maxypro.bb
-Description: Skin - Maxy Pro FHD
-OE: enigma2-plugin-skins-maxypro
-License: GPLv2+
-Priority: required
-
 Package: enigma2-plugin-skins-luka-fhd
 Version: 2.0-r1
 Depends: enigma2-plugin-extensions-bitrate, python3-pillow, gettext
@@ -713,6 +696,23 @@ Filename: maxypli.ipk
 Source: enigma2-plugin-skins-maxi-fhd-pli.bb
 Description: Skin - Maxi FHD
 OE: enigma2-plugin-skins-maxi-fhd-pli
+License: GPLv2+
+Priority: required
+
+Package: enigma2-plugin-skins-maxypro
+Version: 1.4.1
+Depends: enigma2-plugin-extensions-bitrate, python3-pillow, gettext
+Recommends: enigma2-plugin-extensions-oaweather
+Section: skins
+Architecture: all
+Maintainer: mnasr
+MD5Sum: 7da3a3210eb497359932a9a82351e3cd
+SHA256sum: 3b9fadb6c30c421b0901c445e18fef4ef9f0e7a363c2a56b5b3c1fcd8cd5c18f
+Size: 6036138
+Filename: enigma2-plugin-skins-maxypro_1.4.1_all.ipk
+Source: enigma2-plugin-skins-maxypro.bb
+Description: Skin - Maxy Pro FHD
+OE: enigma2-plugin-skins-maxypro
 License: GPLv2+
 Priority: required
 
