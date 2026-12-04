@@ -44,16 +44,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-e2games
-Version: 0.5.000
+Version: 0.6.000
 Section: extra
 Architecture: all
 Maintainer: E2games
-MD5Sum: 5d19923aec45568e9bf62a4d5dea21cd
-SHA256sum: 55e7ae2312d723ab869c7d9c16f7366e4cca148e4f1efb2e97437e40a36ee8d8
-Size: 2470422
-Filename: enigma2-plugin-extensions-e2games_0.5.000_all.ipk
+MD5Sum: 24f927b1dc41bc6332918c0208baf863
+SHA256sum: f58f40ee2dfae84ec0317a388b629ad5e4d0bd9534b13dee158b80346a2cbb39
+Size: 8065230
+Filename: enigma2-plugin-extensions-e2games_0.6.000_all.ipk
 Source: enigma2-plugin-extensions-e2games.bb
-Description: E2games - Pinball, Solitaire, Bubble Shooter, Sudoku, Blocks, 2048, Diamond Mine, LCD Runner
+Description: E2games - Pinball, Solitaire, Bubble Shooter, Sudoku, Blocks, 2048, Diamond Mine, LCD Runner, Snake, Four in a row, Mouse Maze, Star Defense, Chess, Backgammon, Bowling, Billiards
 OE: enigma2-plugin-extensions-e2games
 License: GPL-2.0
 Priority: optional
@@ -538,21 +538,6 @@ OE: enigma2-plugin-extensions-wireguard-vpn
 License: open
 Priority: optional
 
-Package: enigma2-plugin-extensions-xcdiamond
-Version: 1.0
-Section: extra
-Architecture: all
-Maintainer: Lululla
-MD5Sum: 53093a70e05849cd7e6858db2efcf471
-SHA256sum: aa24395bc638b2e6410acde72ac2ba73046f10b1efc1b135acbacb956aad961c
-Size: 2165798
-Filename: enigma2-plugin-extensions-xcdiamond_1.0_all.ipk
-Source: enigma2-plugin-extensions-xcdiamond.bb
-Description: Xtream Codes client with TMDB details for Enigma2
-OE: enigma2-plugin-extensions-xcdiamond
-License: GPL-2.0-or-later
-Priority: optional
-
 Package: enigma2-plugin-extensions-xportal
 Version: 4.1
 Depends: python3-requests, python3-twisted, enigma2-plugin-systemplugins-serviceapp, exteplayer3
@@ -679,6 +664,23 @@ Description: Skin - MadMax Impossible FHD
 OE: enigma2-plugin-skins-madmax-impossible
 License: open
 Priority: optional
+
+Package: enigma2-plugin-skins-maxypro
+Version: 1.4
+Depends: enigma2-plugin-extensions-bitrate, python3-pillow, gettext
+Recommends: enigma2-plugin-extensions-oaweather
+Section: skins
+Architecture: all
+Maintainer: mnasr
+MD5Sum: 18af5c0e3c4f3253dfbc72c787f17b00
+SHA256sum: a6396412888eed94081aa0293498993a7e48f4406263e992021fe0f7122fcf78
+Size: 5655174
+Filename: enigma2-plugin-skins-maxypro_1.4_all.ipk
+Source: enigma2-plugin-skins-maxypro.bb
+Description: Skin - Maxy Pro FHD
+OE: enigma2-plugin-skins-maxypro
+License: GPLv2+
+Priority: required
 
 Package: enigma2-plugin-skins-luka-fhd
 Version: 2.0-r1
