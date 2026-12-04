@@ -2563,14 +2563,14 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-vavoo-dbg
-Version: 1.94-git1370+144b1ad0+144b1adb56-r0
+Version: 1.94-git1373+df2f0170+df2f0175db-r0
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 8ba497c65155ae151b6b994ec29610b2
-SHA256sum: 31fa05d23511610d1a541c5d1518817b84bc4d037957a9ba14ab5724c6dcad84
-Size: 584
-Filename: enigma2-plugin-extensions-vavoo-dbg_1.94-git1370+144b1ad0+144b1adb56-r0_all.ipk
+MD5Sum: 3d9157e1f8f7632eb861f8ee1d28f45c
+SHA256sum: 760f5d2bd0169653745c4b29845acd336ef1f23b3cbc7332ab8eedb2a656c5bf
+Size: 586
+Filename: enigma2-plugin-extensions-vavoo-dbg_1.94-git1373+df2f0170+df2f0175db-r0_all.ipk
 Source: enigma2-plugin-extensions-vavoo.bb
 Description: Vavoo Stream Live Enigma2 Plugin - Debugging files
 OE: enigma2-plugin-extensions-vavoo
@@ -2578,15 +2578,15 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-vavoo-dev
-Version: 1.94-git1370+144b1ad0+144b1adb56-r0
-Recommends: enigma2-plugin-extensions-vavoo (= 1.94-git1370+144b1ad0+144b1adb56-r0), enigma2-plugin-systemplugins-serviceapp-dev, exteplayer3-dev, ffmpeg-dev, gstplayer-dev
+Version: 1.94-git1373+df2f0170+df2f0175db-r0
+Recommends: enigma2-plugin-extensions-vavoo (= 1.94-git1373+df2f0170+df2f0175db-r0), enigma2-plugin-systemplugins-serviceapp-dev, exteplayer3-dev, ffmpeg-dev, gstplayer-dev
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: e41dbd8c4dde61fcec3909bb26b38487
-SHA256sum: 4862b4078e2b64d8a716d82c96239dc6420da7176a310944accf924032d39643
-Size: 660
-Filename: enigma2-plugin-extensions-vavoo-dev_1.94-git1370+144b1ad0+144b1adb56-r0_all.ipk
+MD5Sum: 00df7ebbb7d590a851dedf82a8a44f60
+SHA256sum: 2157986e98bd5120060e47be0139de023e068a3ccb36cd6f634873f941beb62c
+Size: 662
+Filename: enigma2-plugin-extensions-vavoo-dev_1.94-git1373+df2f0170+df2f0175db-r0_all.ipk
 Source: enigma2-plugin-extensions-vavoo.bb
 Description: Vavoo Stream Live Enigma2 Plugin - Development files
 OE: enigma2-plugin-extensions-vavoo
@@ -2594,15 +2594,15 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-vavoo
-Version: 1.94-git1370+144b1ad0+144b1adb56-r0
+Version: 1.94-git1373+df2f0170+df2f0175db-r0
 Depends: enigma2-plugin-systemplugins-serviceapp, exteplayer3, ffmpeg, gstplayer
 Section: base
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 869c9ecd95699cfae2ca13be72df0751
-SHA256sum: 95f67cae2b3b6627e1141e2801d1dc4fbecf9a1ef12ef9bfdcaa5eb5ab152e5a
-Size: 10465618
-Filename: enigma2-plugin-extensions-vavoo_1.94-git1370+144b1ad0+144b1adb56-r0_all.ipk
+MD5Sum: 9d31d28b97fe0bdd93ca33166bbbfb54
+SHA256sum: 1f1df69985e22c623c70686d1b1175603a388d0ad6c0f389a8f56305701c666b
+Size: 10462100
+Filename: enigma2-plugin-extensions-vavoo_1.94-git1373+df2f0170+df2f0175db-r0_all.ipk
 Source: enigma2-plugin-extensions-vavoo.bb
 Description: Vavoo Stream Live Enigma2 Plugin
 OE: enigma2-plugin-extensions-vavoo
@@ -2749,6 +2749,53 @@ Filename: enigma2-plugin-extensions-wifi-manager_1.5-git101+b64bcbb0+b64bcbb891-
 Source: enigma2-plugin-extensions-wifi-manager.bb
 Description: WiFi-Manager Enigma2 Plugin
 OE: enigma2-plugin-extensions-wifi-manager
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-extensions-xcdiamond-dbg
+Version: 1.1-git26+51195310+511953127e-r0
+Section: devel
+Architecture: all
+Maintainer: Lululla
+MD5Sum: 224eb81aa1f3783469c56589bf4840fe
+SHA256sum: 880e3aea53fbd906bc1e2cf15ac03d9fae2eab5934ac48d01d6334c84f9e840d
+Size: 582
+Filename: enigma2-plugin-extensions-xcdiamond-dbg_1.1-git26+51195310+511953127e-r0_all.ipk
+Source: enigma2-plugin-extensions-xcdiamond.bb
+Description: XC Diamond Enigma2 Plugin - Debugging files
+OE: enigma2-plugin-extensions-xcdiamond
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-extensions-xcdiamond-dev
+Version: 1.1-git26+51195310+511953127e-r0
+Recommends: curl-dev, enigma2-dev, enigma2-plugin-extensions-xcdiamond (= 1.1-git26+51195310+511953127e-r0), python3-core-dev, wget-dev
+Section: devel
+Architecture: all
+Maintainer: Lululla
+MD5Sum: ec96191eba353ab9b71ebb68b9d81587
+SHA256sum: 8d814ba9b7f9be0803a0ab6768a3a6547ab95b97834f1723c4bed4ff8e1485b7
+Size: 646
+Filename: enigma2-plugin-extensions-xcdiamond-dev_1.1-git26+51195310+511953127e-r0_all.ipk
+Source: enigma2-plugin-extensions-xcdiamond.bb
+Description: XC Diamond Enigma2 Plugin - Development files
+OE: enigma2-plugin-extensions-xcdiamond
+License: GPL-2.0-or-later
+Priority: required
+
+Package: enigma2-plugin-extensions-xcdiamond
+Version: 1.1-git26+51195310+511953127e-r0
+Depends: curl, enigma2, python3-core, wget
+Section: base
+Architecture: all
+Maintainer: Lululla
+MD5Sum: aab076e2876c8046b3a3cf65c6cc7b00
+SHA256sum: ef1c2832380e8b31e782fd2120a4a11fa00835a2a9491661f4c451c6ddb4b1c0
+Size: 2030636
+Filename: enigma2-plugin-extensions-xcdiamond_1.1-git26+51195310+511953127e-r0_all.ipk
+Source: enigma2-plugin-extensions-xcdiamond.bb
+Description: XC Diamond Enigma2 Plugin
+OE: enigma2-plugin-extensions-xcdiamond
 License: GPL-2.0-or-later
 Priority: required
 
