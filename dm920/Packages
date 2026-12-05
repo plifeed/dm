@@ -22004,6 +22004,59 @@ OE: linux-dreambox
 License: GPL-2.0-only
 Priority: optional
 
+Package: kodi-platform-dbg
+Version: 22.0.0-r0
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg, libtinyxml-dbg
+Section: devel
+Architecture: dm920
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 0b4ee44a1ad18cf08a5bd311458a03f1
+SHA256sum: 42faf5a44212ab31585b024eeb6bd5439a5398c0bf85ce2ad454bc234452a27e
+Size: 138058
+Filename: kodi-platform-dbg_22.0.0-r0_dm920.ipk
+Source: kodi-platform_22.0.0.bb
+Description: Platform support library used by libCEC and binary add-ons for Kodi - Debugging files
+OE: kodi-platform
+HomePage: http://libcec.pulse-eight.com/
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: kodi-platform-dev
+Version: 22.0.0-r0
+Depends: libkodiplatform
+Recommends: glibc-dev, kodi-platform (= 22.0.0-r0), libgcc-dev, libkodiplatform-dev, libstdc++-dev, libtinyxml-dev
+Section: devel
+Architecture: dm920
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 46a04fd35c72c3b067238494db00ba44
+SHA256sum: c5301973e3d81296b25391712b174be624f0f0d0e5ebffee2c6dc3ce5a3a8a90
+Size: 2748
+Filename: kodi-platform-dev_22.0.0-r0_dm920.ipk
+Source: kodi-platform_22.0.0.bb
+Description: Platform support library used by libCEC and binary add-ons for Kodi - Development files
+OE: kodi-platform
+HomePage: http://libcec.pulse-eight.com/
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: libkodiplatform22
+Version: 22.0.0-r0
+Depends: libc6 (>= 2.44+git0+f715e9491c), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), libtinyxml2.6.2 (>= 2.6.2)
+Provides: libkodiplatform
+Section: base
+Architecture: dm920
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1b2212a0f3486e48a56362dbc172375b
+SHA256sum: d3fd037164d9a91b92eeddc3035a7abf319202d666e4665792db6b531b2dc6b7
+Size: 19658
+Filename: libkodiplatform22_22.0.0-r0_dm920.ipk
+Source: kodi-platform_22.0.0.bb
+Description: Platform support library used by libCEC and binary add-ons for Kodi
+OE: kodi-platform
+HomePage: http://libcec.pulse-eight.com/
+License: GPL-2.0-or-later
+Priority: optional
+
 Package: libstbplayer-backend-bcm-dvb
 Version: 0.1.0-r75
 Depends: libc6 (>= 2.44+git0+f715e9491c), libstbplayer
@@ -23269,6 +23322,71 @@ Source: shadow-securetty_4.6.bb
 Description: Provider of the machine specific securetty file
 OE: shadow-securetty
 License: MIT
+Priority: optional
+
+Package: stb-kodi-dm920-dbg
+Version: 1:22.0+git74039+04f6b7b0+04f6b7b008-r132
+Recommends: alsa-lib-dbg, bluez5-dbg, dbus-lib-dbg, exiv2-dbg, fmt-dbg, freetype-dbg, fribidi-dbg, fstrcmp-dbg, glibc-dbg, harfbuzz-dbg, lcms-dbg, libass-dbg, libavahi-client-dbg, libavahi-common-dbg, libavcodec-dbg, libavfilter-dbg, libavformat-dbg, libavutil-dbg, libbluray-dbg, libcap-dbg, libcdio-dbg, libcec-dbg, libcrypto-dbg, libcurl-dbg, libgcc-dbg, libinput-dbg, libiso9660-dbg, libmicrohttpd-dbg, libnfs-dbg, libpcre2-dbg, libplist-dbg, libpulse-dbg, libpulse-simple-dbg, libpython3-dbg, libsmbclient-dbg, libsqlite3-dbg, libstbplayer-dbg, libstdc++-dbg, libswresample-dbg, libswscale-dbg, libtinyxml-dbg, libtinyxml2-dbg, libudev-dbg, libudfread-dbg, libvc5dream-dbg, libxkbcommon-dbg, libxml2-dbg, libxslt-dbg, lzo-dbg, spdlog-dbg, taglib-dbg, util-linux-libuuid-dbg, zlib-dbg
+Section: devel
+Architecture: dm920
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6f06e6abb134671ca0046ae43a8cd3c4
+SHA256sum: dfe3abe821f1e9e7331937fc5f63482573885a8f6157110bd1fd4dbdbfb0eade
+Size: 259081968
+Filename: stb-kodi-dm920-dbg_22.0+git74039+04f6b7b0+04f6b7b008-r132_dm920.ipk
+Source: stb-kodi-dm920_22.bb
+Description: Kodi Media Center - Debugging files
+OE: stb-kodi-dm920
+License: GPL-2.0-only
+Priority: optional
+
+Package: stb-kodi-dm920-dev
+Version: 1:22.0+git74039+04f6b7b0+04f6b7b008-r132
+Recommends: alsa-lib-dev, avahi-dev, bluez5-dev, bzip2-dev, crossguid-dev, curl-dev, dbus-lib-dev, exiv2-dev, faad2-dev, ffmpeg-dev, flatbuffers-dev, fmt-dev, fontconfig-dev, freetype-dev, fribidi-dev, fstrcmp-dev, giflib-dev, glib-2.0-dev, glibc-dev, glibc-gconv-unicode-dev, glibc-gconv-utf-32-dev, harfbuzz-dev, kodi-addon-script-xbmc-lcdproc-dev, lcms-dev, libass-dev, libavahi-client-dev, libavahi-common-dev, libavcodec-dev, libavfilter-dev, libavformat-dev, libavutil-dev, libbluray-dev, libcap-dev, libcdio-dev, libcec-dev, libcrypto-dev, libcurl-dev, libdcadec-dev, libgcc-dev, libinput-dev, libiso9660-dev, libmicrohttpd-dev, libnfs-dev, libpcre-dev, libpcre2-dev, libplist-dev, libpulse-dev, libpulse-simple-dev, libpython3-dev, libsmbclient-dev, libsqlite3-dev, libsquish-dev, libssh-dev, libstbplayer-backend-bcm-dvb-dev, libstbplayer-dev, libstdc++-dev, libswresample-dev, libswscale-dev, libtinyxml-dev, libtinyxml2-dev, libudev-dev, libudfread-dev, libvc5dream-dev, libxkbcommon-dev, libxml2-dev, libxslt-dev, lzo-dev, nlohmann-json-dev, openssl-dev, pcre2-dev, pulseaudio-dev, python3-dev, rapidjson-dev, samba-dev, spdlog-dev, sqlite3-dev, stb-kodi-dm920 (= 1:22.0+git74039+04f6b7b0+04f6b7b008-r132), stb-lcdd-dev, taglib-dev, util-linux-libuuid-dev, wavpack-dev, xkeyboard-config-dev, zlib-dev
+Section: devel
+Architecture: dm920
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 26b970881529504b0297452c038e7126
+SHA256sum: 09d977bd80a55dca9bb5a01691ff77401c0fb62f56cf94f9cf11e0381e67deb2
+Size: 310970
+Filename: stb-kodi-dm920-dev_22.0+git74039+04f6b7b0+04f6b7b008-r132_dm920.ipk
+Source: stb-kodi-dm920_22.bb
+Description: Kodi Media Center - Development files
+OE: stb-kodi-dm920
+License: GPL-2.0-only
+Priority: optional
+
+Package: stb-kodi-dm920-doc
+Version: 1:22.0+git74039+04f6b7b0+04f6b7b008-r132
+Section: doc
+Architecture: dm920
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 817bea7ea9ef77f62f6b37c348758f4f
+SHA256sum: 5592c5894f35c34e4b0d3fd376f5c3f85f5e04be15785f4dcd44e1d208d5c7a3
+Size: 7126
+Filename: stb-kodi-dm920-doc_22.0+git74039+04f6b7b0+04f6b7b008-r132_dm920.ipk
+Source: stb-kodi-dm920_22.bb
+Description: Kodi Media Center - Documentation files
+OE: stb-kodi-dm920
+License: GPL-2.0-only
+Priority: optional
+
+Package: stb-kodi-dm920
+Version: 1:22.0+git74039+04f6b7b0+04f6b7b008-r132
+Depends: bluez5 (>= 5.88), exiv2 (>= 0.28.9), fstrcmp (>= 0.7), glibc-gconv-unicode, glibc-gconv-utf-32, kodi-addon-script-xbmc-lcdproc, libasound2 (>= 1.2.16.1), libass9 (>= 0.17.5), libavahi-client3 (>= 0.9~rc5), libavahi-common3 (>= 0.9~rc5), libavcodec63 (>= 9.1), libavfilter12 (>= 9.1), libavformat63 (>= 9.1), libavutil61 (>= 9.1), libbluray (>= v1.4.0+git3077+7121a000+7121a00c53), libc6 (>= 2.44+git0+f715e9491c), libcap (>= 2.78), libcdio21 (>= 2.4.0), libcec8 (>= 8.1.7), libcrypto4 (>= 4.1.0), libcurl4 (>= 8.23.0), libdbus-1-3 (>= 1.16.4), libfmt12 (>= 12.2.1), libfreetype6 (>= 2.15.0), libfribidi0 (>= 1.0.17), libgcc1 (>= 16.2.0), libharfbuzz0 (>= 15.2.0), libinput10 (>= 1.32.0), libiso9660-13 (>= 2.4.0), liblcms2-2 (>= 2.20), liblzo2-2 (>= 2.10), libmicrohttpd12 (>= 1.0.10), libnfs16.2.0 (>= 16.2.0+git0+20971deebd), libpcre2 (>= 10.49), libplist-2.0-12 (>= 2.8.1), libpulse-simple0 (>= 17.0), libpulse0 (>= 17.0), libpython3.14-1.0 (>= 3.14.10), libsmbclient0 (>= 4.25.1), libspdlog1.17 (>= 1.17.0), libsqlite3-0 (>= 3.54.1), libstbplayer (>= 0.1.0), libstbplayer-backend-bcm-dvb, libstdc++6 (>= 16.2.0), libswresample7 (>= 9.1), libswscale10 (>= 9.1), libtag2 (>= 2.3.2), libtinyxml2-11 (>= 11.0.0), libtinyxml2.6.2 (>= 2.6.2), libudev1 (>= 3.3.0), libudfread3 (>= 1.2.0), libuuid1 (>= 2.42.4), libvc5dream (>= 1.0.5), libxkbcommon0 (>= 1.13.2), libxml2 (>= 2.15.4), libxslt (>= 1.1.45), libz1 (>= 1.4), stb-lcdd, xkeyboard-config
+Provides: kodi, virtual-kodi
+Recommends: alsa-plugins, glibc-charmap-ibm437, glibc-charmap-ibm850, glibc-charmap-utf-8, glibc-gconv-ibm437, glibc-gconv-ibm850, glibc-localedata-en-us, kodi-addon-inputstream-adaptive-piers, kodi-addon-inputstream-rtmp-piers, kodi-addon-repository-kodinerds, kodi-addon-repository-kus-allinone, kodi-addon-visualization-fishbmc, kodi-addon-visualization-matrix, kodi-addon-visualization-pictureit, kodi-addon-visualization-shadertoy, kodi-addon-visualization-waveform, libcec, libcurl, libnfs, nss, os-release, python3, python3-compression, python3-ctypes, python3-difflib, python3-html, python3-json, python3-mechanize, python3-netclient, python3-profile, python3-pycryptodomex, python3-shell, python3-sqlite3, python3-xmlrpc, tzdata-africa, tzdata-americas, tzdata-antarctica, tzdata-arctic, tzdata-asia, tzdata-atlantic, tzdata-australia, tzdata-europe, tzdata-pacific
+Section: base
+Architecture: dm920
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 015e069f3d1929d75ead85505c28e8d9
+SHA256sum: adac319c17abdff66983c74309fcaea964c71bc50397f80ff8596e2a8529d202
+Size: 31061462
+Filename: stb-kodi-dm920_22.0+git74039+04f6b7b0+04f6b7b008-r132_dm920.ipk
+Source: stb-kodi-dm920_22.bb
+Description: Kodi Media Center
+OE: stb-kodi-dm920
+License: GPL-2.0-only
 Priority: optional
 
 Package: stb-lcdd-dbg
