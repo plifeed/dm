@@ -738,9 +738,9 @@ Version: 1.82-20261108-git234+cad9baa0+cad9baaaf6-r0
 Section: devel
 Architecture: all
 Maintainer: kiddac
-MD5Sum: a7e5123e669081c992ee3b3f37101fb9
-SHA256sum: 9f00a1de4ab1308d63b7416c9b8b1da4639b14e1a74c8d5e7ccdde95fe0dbbd9
-Size: 66874
+MD5Sum: 9be9523b4d7f80b72a681d842d31cc03
+SHA256sum: 5c1bd6ef4a4cebe156c3b897f62cdbfee027120ebbfa64eaaa6ed8c673c29b68
+Size: 67162
 Filename: enigma2-plugin-extensions-bouquetmakerxtream-src_1.82-20261108-git234+cad9baa0+cad9baaaf6-r0_all.ipk
 Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
 Description: IPTV bouquet maker - Source files
@@ -754,9 +754,9 @@ Version: 1.82-20261108-git234+cad9baa0+cad9baaaf6-r0
 Section: base
 Architecture: all
 Maintainer: kiddac
-MD5Sum: 06fdfd43a1552180cc5c184a78098893
-SHA256sum: 9e6ba7b1921e64200a9e362e7b7efee1f151afa10728ec287a16bb7f23e32f46
-Size: 4240588
+MD5Sum: 750866f3fca62ac473850e4c357d77bf
+SHA256sum: 4ddf113751df142dee708b655678bd05a2e4693c629d8c602f71689eabb8c9e4
+Size: 4240752
 Filename: enigma2-plugin-extensions-bouquetmakerxtream_1.82-20261108-git234+cad9baa0+cad9baaaf6-r0_all.ipk
 Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
 Description: IPTV bouquet maker
@@ -958,8 +958,8 @@ Version: git32+351ce010+351ce01f7e-r0
 Section: devel
 Architecture: all
 Maintainer: ciefp
-MD5Sum: 261adbae32714365a7e4d040b4c2ab91
-SHA256sum: 70a7f629488f9d7849603e5dd5426a4dce2da3cbecb93b2d9901a9f1444cd0df
+MD5Sum: ad481d539befc176069f391f9aa4ecba
+SHA256sum: 8c45bd609edfa3f6f761546e6108cbdc2aefa099a973f28e74728ff59bf3dde6
 Size: 578
 Filename: enigma2-plugin-extensions-ciefpyoutube-dbg_git32+351ce010+351ce01f7e-r0_all.ipk
 Source: enigma2-plugin-extensions-ciefpyoutube.bb
@@ -974,8 +974,8 @@ Recommends: enigma2-dev, enigma2-plugin-extensions-ciefpyoutube (= git32+351ce01
 Section: devel
 Architecture: all
 Maintainer: ciefp
-MD5Sum: d81f0931c1b76493e7b94f94fc2ee42e
-SHA256sum: d8606a8bc1c93bc64d79b6a2ea6755d9c3e557fb5ed8a53925065a1e1a1657b5
+MD5Sum: 968d9a575e312dfa405d777667c69b0f
+SHA256sum: 8ea1a33f4d9f24992b57c5fae80d0bf8bc9d19c144b71a1c7bff85e4d649802f
 Size: 670
 Filename: enigma2-plugin-extensions-ciefpyoutube-dev_git32+351ce010+351ce01f7e-r0_all.ipk
 Source: enigma2-plugin-extensions-ciefpyoutube.bb
@@ -990,9 +990,9 @@ Depends: enigma2, enigma2-plugin-systemplugins-serviceapp, exteplayer3, python3-
 Section: base
 Architecture: all
 Maintainer: ciefp
-MD5Sum: 62ebd46f2bb7115d67d985813eaa9e26
-SHA256sum: 5cc6623781658299ec6b33b3c99d9747fd812672908e7743f32243a3d2cf3022
-Size: 963502
+MD5Sum: cbdeaa2d746d5f037b49aa56dd7e47fa
+SHA256sum: 40cbe521140e69480e08b097c3ae45ac76fb7f0b693d4227170ff1f39c5fa1b7
+Size: 963504
 Filename: enigma2-plugin-extensions-ciefpyoutube_git32+351ce010+351ce01f7e-r0_all.ipk
 Source: enigma2-plugin-extensions-ciefpyoutube.bb
 Description: CiefpYouTube Enigma2 Plugin
@@ -1996,14 +1996,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-plutotvcockpit-dbg
-Version: 0.38.3-git32+14097df0+14097dfb48-r0
+Version: 0.38.4-git33+ac5d0270+ac5d027886-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1c83c01d2135c804a96ea57ec42bb07e
-SHA256sum: 9244ddca958da5a6ca7b74c655b2d030dddccd0cd3282c331d359370d93a602a
+MD5Sum: 5083aea1601c8a5f134e2fb7190c5f6e
+SHA256sum: 390856728d978b248e1dd316333e8b6b5b51ab2976897fbcaaf3bf20d8146085
 Size: 644
-Filename: enigma2-plugin-extensions-plutotvcockpit-dbg_0.38.3-git32+14097df0+14097dfb48-r0_all.ipk
+Filename: enigma2-plugin-extensions-plutotvcockpit-dbg_0.38.4-git33+ac5d0270+ac5d027886-r0_all.ipk
 Source: enigma2-plugin-extensions-plutotvcockpit.bb
 Description: PlutoTVCockpit plugin for enigma2 - Debugging files
 OE: enigma2-plugin-extensions-plutotvcockpit
@@ -2011,15 +2011,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-plutotvcockpit-dev
-Version: 0.38.3-git32+14097df0+14097dfb48-r0
-Recommends: enigma2-plugin-extensions-epgimport-dev, enigma2-plugin-extensions-plutotvcockpit (= 0.38.3-git32+14097df0+14097dfb48-r0), enigma2-plugin-skincomponents-componentscockpit-dev, enigma2-plugin-systemplugins-fontscockpit-dev, enigma2-plugin-systemplugins-streamproxycockpit-dev
+Version: 0.38.4-git33+ac5d0270+ac5d027886-r0
+Recommends: enigma2-plugin-extensions-epgimport-dev, enigma2-plugin-extensions-plutotvcockpit (= 0.38.4-git33+ac5d0270+ac5d027886-r0), enigma2-plugin-skincomponents-componentscockpit-dev, enigma2-plugin-systemplugins-fontscockpit-dev, enigma2-plugin-systemplugins-streamproxycockpit-dev
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 414a52de71cb99070937fcc62f77bbb2
-SHA256sum: c9bac2284f43f57c3b8715059bd6e3d5cda002e0228798b2abd96eefa8104f87
-Size: 730
-Filename: enigma2-plugin-extensions-plutotvcockpit-dev_0.38.3-git32+14097df0+14097dfb48-r0_all.ipk
+MD5Sum: 8919240364fe491252a224f01dcc5a9a
+SHA256sum: bc961334000d7146be78e295512b9c5817654b02eb59c6930f5f155389ffec26
+Size: 728
+Filename: enigma2-plugin-extensions-plutotvcockpit-dev_0.38.4-git33+ac5d0270+ac5d027886-r0_all.ipk
 Source: enigma2-plugin-extensions-plutotvcockpit.bb
 Description: PlutoTVCockpit plugin for enigma2 - Development files
 OE: enigma2-plugin-extensions-plutotvcockpit
@@ -2027,14 +2027,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-plutotvcockpit-src
-Version: 0.38.3-git32+14097df0+14097dfb48-r0
+Version: 0.38.4-git33+ac5d0270+ac5d027886-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f6adbacdcc13d3022c4f1b8985f6a1e5
-SHA256sum: dbd09f7978e95c3e6d84ca6b9224821ddcb30c6b0ef14b43183715247db8ab1f
-Size: 90548
-Filename: enigma2-plugin-extensions-plutotvcockpit-src_0.38.3-git32+14097df0+14097dfb48-r0_all.ipk
+MD5Sum: a55cb9009139de59df034842388efcf3
+SHA256sum: 91ee1c53b5e72109ec43b8035ba1c7f2b4018dde7748e3aa0041f39157232cf1
+Size: 90650
+Filename: enigma2-plugin-extensions-plutotvcockpit-src_0.38.4-git33+ac5d0270+ac5d027886-r0_all.ipk
 Source: enigma2-plugin-extensions-plutotvcockpit.bb
 Description: PlutoTVCockpit plugin for enigma2 - Source files
 OE: enigma2-plugin-extensions-plutotvcockpit
@@ -2042,16 +2042,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-plutotvcockpit
-Version: 0.38.3-git32+14097df0+14097dfb48-r0
+Version: 0.38.4-git33+ac5d0270+ac5d027886-r0
 Depends: enigma2-plugin-extensions-epgimport, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-fontscockpit, enigma2-plugin-systemplugins-streamproxycockpit
 Recommends: enigma2-plugin-systemplugins-jobcockpit
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3e791ff3d996d24cb779f37a1ea175a3
-SHA256sum: 744989e8412cd9af5b8c703e40f19de10eef06e8431a6ef1e908b08c2fbd6b22
-Size: 510828
-Filename: enigma2-plugin-extensions-plutotvcockpit_0.38.3-git32+14097df0+14097dfb48-r0_all.ipk
+MD5Sum: dfe69c51957811186de6758f0744c3d2
+SHA256sum: 0f765f890d873eeac9973ab2146db78ea5f1d9feb42fab2bd0ec6cb1871805ba
+Size: 511276
+Filename: enigma2-plugin-extensions-plutotvcockpit_0.38.4-git33+ac5d0270+ac5d027886-r0_all.ipk
 Source: enigma2-plugin-extensions-plutotvcockpit.bb
 Description: PlutoTVCockpit plugin for enigma2
 OE: enigma2-plugin-extensions-plutotvcockpit
@@ -2106,14 +2106,14 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-rakutentvcockpit-dbg
-Version: 0.29.5-git30+65915670+6591567702-r0
+Version: 0.29.6-git31+dc4008f0+dc4008fa4f-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8ccd78cfae692e2d29009e443285a4cc
-SHA256sum: 5800687c5a8455659a09d47cbe40b5f82fa319f787435d2cbc87aec204e5f315
+MD5Sum: b82441a3b859c1cf2b69d7161d3f0391
+SHA256sum: 56a6fe622351144ce44458faa3b30f3228628e8abe3bdf6cadf954c456c4fc2b
 Size: 646
-Filename: enigma2-plugin-extensions-rakutentvcockpit-dbg_0.29.5-git30+65915670+6591567702-r0_all.ipk
+Filename: enigma2-plugin-extensions-rakutentvcockpit-dbg_0.29.6-git31+dc4008f0+dc4008fa4f-r0_all.ipk
 Source: enigma2-plugin-extensions-rakutentvcockpit.bb
 Description: RakutenTVCockpit plugin for enigma2 - Debugging files
 OE: enigma2-plugin-extensions-rakutentvcockpit
@@ -2121,15 +2121,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-rakutentvcockpit-dev
-Version: 0.29.5-git30+65915670+6591567702-r0
-Recommends: enigma2-plugin-extensions-epgimport-dev, enigma2-plugin-extensions-rakutentvcockpit (= 0.29.5-git30+65915670+6591567702-r0), enigma2-plugin-skincomponents-componentscockpit-dev, enigma2-plugin-systemplugins-fontscockpit-dev, enigma2-plugin-systemplugins-streamproxycockpit-dev
+Version: 0.29.6-git31+dc4008f0+dc4008fa4f-r0
+Recommends: enigma2-plugin-extensions-epgimport-dev, enigma2-plugin-extensions-rakutentvcockpit (= 0.29.6-git31+dc4008f0+dc4008fa4f-r0), enigma2-plugin-skincomponents-componentscockpit-dev, enigma2-plugin-systemplugins-fontscockpit-dev, enigma2-plugin-systemplugins-streamproxycockpit-dev
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3b409f0a02d1f959ddafcc43b7d8104c
-SHA256sum: 4c17f779a436ab780c1808107472800e9950f3169bc690a2a5bb5fbccbbf0261
+MD5Sum: 24d39a3fc402c5361338d2548ffc3303
+SHA256sum: c04a4262fccbc4b176271760da13d5ece09fd11958b5b736d07a6b11f091ce4d
 Size: 730
-Filename: enigma2-plugin-extensions-rakutentvcockpit-dev_0.29.5-git30+65915670+6591567702-r0_all.ipk
+Filename: enigma2-plugin-extensions-rakutentvcockpit-dev_0.29.6-git31+dc4008f0+dc4008fa4f-r0_all.ipk
 Source: enigma2-plugin-extensions-rakutentvcockpit.bb
 Description: RakutenTVCockpit plugin for enigma2 - Development files
 OE: enigma2-plugin-extensions-rakutentvcockpit
@@ -2137,14 +2137,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-rakutentvcockpit-src
-Version: 0.29.5-git30+65915670+6591567702-r0
+Version: 0.29.6-git31+dc4008f0+dc4008fa4f-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: fe15751228e61d187f49567732926dee
-SHA256sum: 0d47075c1e13283ad4c554503c577275dcf1a017414b3150a1278fb9bbc78137
-Size: 67206
-Filename: enigma2-plugin-extensions-rakutentvcockpit-src_0.29.5-git30+65915670+6591567702-r0_all.ipk
+MD5Sum: 7f13eb936afb3cc389023a924253c6a9
+SHA256sum: 8a13a8f61c3499c2cb9dd17035120ede456ad721ec7dda8843f2a72cfaa6e6b2
+Size: 67294
+Filename: enigma2-plugin-extensions-rakutentvcockpit-src_0.29.6-git31+dc4008f0+dc4008fa4f-r0_all.ipk
 Source: enigma2-plugin-extensions-rakutentvcockpit.bb
 Description: RakutenTVCockpit plugin for enigma2 - Source files
 OE: enigma2-plugin-extensions-rakutentvcockpit
@@ -2152,16 +2152,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-rakutentvcockpit
-Version: 0.29.5-git30+65915670+6591567702-r0
+Version: 0.29.6-git31+dc4008f0+dc4008fa4f-r0
 Depends: enigma2-plugin-extensions-epgimport, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-fontscockpit, enigma2-plugin-systemplugins-streamproxycockpit
 Recommends: enigma2-plugin-systemplugins-jobcockpit
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f66d30a71862d3c84e9c2a3342ee657a
-SHA256sum: 006c8a41fdcf4ebb0abad1e01d9c0d6a59be73f8b3583416ea785cb995ed59dd
-Size: 380514
-Filename: enigma2-plugin-extensions-rakutentvcockpit_0.29.5-git30+65915670+6591567702-r0_all.ipk
+MD5Sum: f651e58a71cc8eb0d563e06ea39e84ea
+SHA256sum: 42e2303971172dadd7724a25b2e31616b2b695b58c1bb5fb93c4489e2c27bbed
+Size: 380664
+Filename: enigma2-plugin-extensions-rakutentvcockpit_0.29.6-git31+dc4008f0+dc4008fa4f-r0_all.ipk
 Source: enigma2-plugin-extensions-rakutentvcockpit.bb
 Description: RakutenTVCockpit plugin for enigma2
 OE: enigma2-plugin-extensions-rakutentvcockpit
@@ -2169,14 +2169,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-samsungtvcockpit-dbg
-Version: 1.28.3-git29+c4f65ca0+c4f65ca6f3-r0
+Version: 1.28.4-git30+b07dc530+b07dc53fb3-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a6af4bb7d4ec2573056d85cdf8204a66
-SHA256sum: 500e2407ab82bdbc60be56c77db2eac72d96cd97f27c1fe2554116f7f1c684ec
+MD5Sum: 79552640da813a30cef2503e04922e9f
+SHA256sum: 2967fa451ac9a6da8ccd1a1d73200386d8be05faebf58872bab10c78b5299463
 Size: 648
-Filename: enigma2-plugin-extensions-samsungtvcockpit-dbg_1.28.3-git29+c4f65ca0+c4f65ca6f3-r0_all.ipk
+Filename: enigma2-plugin-extensions-samsungtvcockpit-dbg_1.28.4-git30+b07dc530+b07dc53fb3-r0_all.ipk
 Source: enigma2-plugin-extensions-samsungtvcockpit.bb
 Description: SamsungTVCockpit plugin for enigma2 - Debugging files
 OE: enigma2-plugin-extensions-samsungtvcockpit
@@ -2184,15 +2184,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-samsungtvcockpit-dev
-Version: 1.28.3-git29+c4f65ca0+c4f65ca6f3-r0
-Recommends: enigma2-plugin-extensions-epgimport-dev, enigma2-plugin-extensions-samsungtvcockpit (= 1.28.3-git29+c4f65ca0+c4f65ca6f3-r0), enigma2-plugin-skincomponents-componentscockpit-dev, enigma2-plugin-systemplugins-fontscockpit-dev, enigma2-plugin-systemplugins-streamproxycockpit-dev
+Version: 1.28.4-git30+b07dc530+b07dc53fb3-r0
+Recommends: enigma2-plugin-extensions-epgimport-dev, enigma2-plugin-extensions-samsungtvcockpit (= 1.28.4-git30+b07dc530+b07dc53fb3-r0), enigma2-plugin-skincomponents-componentscockpit-dev, enigma2-plugin-systemplugins-fontscockpit-dev, enigma2-plugin-systemplugins-streamproxycockpit-dev
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: af8071f92064173d005f272592f08706
-SHA256sum: 2573362cedccd7776f27af806205d22982b954b24b7ddfabc9437fcb1101207b
-Size: 734
-Filename: enigma2-plugin-extensions-samsungtvcockpit-dev_1.28.3-git29+c4f65ca0+c4f65ca6f3-r0_all.ipk
+MD5Sum: 6a81a0efe2c8734e0c3bfef7b34fb38b
+SHA256sum: 34e52024bdd9c25d57746f90adda3ba164eef528ae75827fc53668b7daed0a06
+Size: 732
+Filename: enigma2-plugin-extensions-samsungtvcockpit-dev_1.28.4-git30+b07dc530+b07dc53fb3-r0_all.ipk
 Source: enigma2-plugin-extensions-samsungtvcockpit.bb
 Description: SamsungTVCockpit plugin for enigma2 - Development files
 OE: enigma2-plugin-extensions-samsungtvcockpit
@@ -2200,14 +2200,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-samsungtvcockpit-src
-Version: 1.28.3-git29+c4f65ca0+c4f65ca6f3-r0
+Version: 1.28.4-git30+b07dc530+b07dc53fb3-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2649daf7b9c106c4cd3e565e8efa6c0f
-SHA256sum: 5de119a1d22794a3fbddd9d6d2112734580b135082ebd162246c0aeef70b1523
-Size: 68782
-Filename: enigma2-plugin-extensions-samsungtvcockpit-src_1.28.3-git29+c4f65ca0+c4f65ca6f3-r0_all.ipk
+MD5Sum: df80a2143d196e588a4dd5a7c1cdeada
+SHA256sum: da110ab8fa9cc763e1c5fe7903956c4f2fa2533111a1a57bca0d6232e4ff73c5
+Size: 68882
+Filename: enigma2-plugin-extensions-samsungtvcockpit-src_1.28.4-git30+b07dc530+b07dc53fb3-r0_all.ipk
 Source: enigma2-plugin-extensions-samsungtvcockpit.bb
 Description: SamsungTVCockpit plugin for enigma2 - Source files
 OE: enigma2-plugin-extensions-samsungtvcockpit
@@ -2215,16 +2215,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-samsungtvcockpit
-Version: 1.28.3-git29+c4f65ca0+c4f65ca6f3-r0
+Version: 1.28.4-git30+b07dc530+b07dc53fb3-r0
 Depends: enigma2-plugin-extensions-epgimport, enigma2-plugin-skincomponents-componentscockpit, enigma2-plugin-systemplugins-fontscockpit, enigma2-plugin-systemplugins-streamproxycockpit
 Recommends: enigma2-plugin-systemplugins-jobcockpit
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3e3e632f2163c6268281388101095472
-SHA256sum: c40d29a8a3acead2f2baf89620874e593e013b4ff946490603d2af4e534def1b
-Size: 467942
-Filename: enigma2-plugin-extensions-samsungtvcockpit_1.28.3-git29+c4f65ca0+c4f65ca6f3-r0_all.ipk
+MD5Sum: c8faaebe1534056bf27a818c6b49e95e
+SHA256sum: 78b477f888d7400dfd4f961a67cefcd1aa791d543b028ba4f2e846bc6acba778
+Size: 467628
+Filename: enigma2-plugin-extensions-samsungtvcockpit_1.28.4-git30+b07dc530+b07dc53fb3-r0_all.ipk
 Source: enigma2-plugin-extensions-samsungtvcockpit.bb
 Description: SamsungTVCockpit plugin for enigma2
 OE: enigma2-plugin-extensions-samsungtvcockpit
