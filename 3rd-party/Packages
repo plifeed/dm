@@ -330,6 +330,21 @@ OE: enigma2-plugin-extensions-myhybridiptv
 License: CLOSED
 Priority: optional
 
+Package: enigma2-plugin-extensions-mystreamer
+Version: 1.0.6
+Depends: enigma2, python3-core, python3-json, python3-crypt, python3-beautifulsoup4, python3-requests, python3-html, ffmpeg, enigma2-plugin-systemplugins-serviceapp, exteplayer3
+Section: extra
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: MNASR
+MD5Sum: 1a20164d20b942781bb0dc0c9d9cb9c3
+SHA256sum: 447b7fe8cd44c8d8507b82e57ec38840f5f8d73f231ab2784bb47a1d1fab5a98
+Size: 9046330
+Filename: enigma2-plugin-extensions-mystreamer_1.0.6_cortexa15hf-neon-vfpv4_py3.14.ipk
+Source: enigma2-plugin-extensions-mystreamer.bb
+Description: MyStreamer Plugin by MNASR
+License: GPL-2.0
+Priority: optional
+
 Package: enigma2-plugin-extensions-ngsetting-fhd
 Version: 2.9
 Section: extra
