@@ -216,6 +216,22 @@ OE: enigma2-plugin-extensions-ipstreamer
 License: GPL-2.0
 Priority: optional
 
+Package: enigma2-plugin-extensions-iptvdream
+Version: 9.0.0
+Depends: enigma2-plugin-systemplugins-serviceapp, exteplayer3, ffmpeg, gstplayer
+Section: extensions
+Architecture: all
+Maintainer: Pawel Pawelek
+MD5Sum: 6427b7494a6df0fcf75f9ba165f2a015
+SHA256sum: 49e8c4a7281c623fbbf98b9d7bf8dd16b2dd39e41145240f26a9fc02a6c6cfa0
+Size: 1565388
+Filename: enigma2-plugin-extensions-iptvdream_9.0.0_all.ipk
+Source: enigma2-plugin-extensions-iptvdream.bb
+Description: Manage IPTV sources, multimedia playback, bouquet generation, EPG and picons directly on Enigma2 receivers.
+OE: enigma2-plugin-extensions-iptvdream
+License: GPL-2.0-or-later
+Priority: optional
+
 Package: enigma2-plugin-extensions-iptvplayer-pro
 Version: 1.0
 Depends: enigma2-plugin-systemplugins-serviceapp, exteplayer3, ffmpeg, gstplayer
@@ -972,15 +988,15 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-jobcockpit
-Version: 0.20.1
+Version: 0.20.2
 Depends: enigma2-plugin-systemplugins-fontscockpit
 Section: extra
 Architecture: all
 Maintainer: xcentaurix
-MD5Sum: 421d2a5fa175d10663ef574ec1d96bee
-SHA256sum: f560a38499a19713e7d78863082370faff678184d023971b6a87dc556bc315fb
-Size: 49438
-Filename: enigma2-plugin-systemplugins-jobcockpit_0.20.1_all.ipk
+MD5Sum: 5c963014352cd8bc910e8340f71439f1
+SHA256sum: b49eb17bf77fb2ef11638269ab0fe228a3902db8f4062945c3fb69062775aa90
+Size: 49458
+Filename: enigma2-plugin-systemplugins-jobcockpit_0.20.2_all.ipk
 Source: https://github.com/OpenCockpit
 Description: JobCockpit
 OE: enigma2-plugin-systemplugins-jobcockpit
