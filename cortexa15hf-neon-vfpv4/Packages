@@ -1406,54 +1406,54 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: autofs-dbg
-Version: 5.2.0-r0
+Version: 5.2.1-r0
 Recommends: glibc-dbg, libnsl2-dbg, libtirpc-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: fb29ca31362d30c7c927e13ec1868166
-SHA256sum: 93389ee514e682f3733cb5745d5defb4722a81fa9f0c7e8a1d614cb237b8f619
-Size: 895792
-Filename: autofs-dbg_5.2.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: autofs_5.2.0.bb
+MD5Sum: 90051fe6241e958c784f1fe0393e7a6d
+SHA256sum: 46e56431a750b73b669ec46a9400605fe0f641ae71dcae62037885632509ce88
+Size: 895580
+Filename: autofs-dbg_5.2.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: autofs_5.2.1.bb
 Description: Kernel based automounter for linux - Debugging files
 OE: autofs
 License: GPL-2.0-only
 Priority: optional
 
 Package: autofs-dev
-Version: 5.2.0-r0
-Recommends: autofs (= 5.2.0-r0), e2fsprogs-dev, glibc-dev, initscripts-dev, libnsl2-dev, libtirpc-dev, openssl-dev, update-rc.d-dev, util-linux-dev
+Version: 5.2.1-r0
+Recommends: autofs (= 5.2.1-r0), e2fsprogs-dev, glibc-dev, initscripts-dev, libnsl2-dev, libtirpc-dev, openssl-dev, update-rc.d-dev, util-linux-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 40612b73979770c80e544c11a8aa71a4
-SHA256sum: 735a18e9b2a050e030874d906bf69f62ca07b7ec33d90068ca72cb22c846bdbf
-Size: 688
-Filename: autofs-dev_5.2.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: autofs_5.2.0.bb
+MD5Sum: 0f274d82a9e9500cabb9aec1c0646cf2
+SHA256sum: 792c2be829f49ede91ae75c7c6ab13d57a08c50c0e36e64dc7a57f3093ecc917
+Size: 686
+Filename: autofs-dev_5.2.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: autofs_5.2.1.bb
 Description: Kernel based automounter for linux - Development files
 OE: autofs
 License: GPL-2.0-only
 Priority: optional
 
 Package: autofs-doc
-Version: 5.2.0-r0
+Version: 5.2.1-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0db0da2c861be63b80854e91d8c31ba9
-SHA256sum: 2e95813a4adfce0dd7af3ac634d9251ea231da7e2a7fc3a8139230c3957b6090
-Size: 24646
-Filename: autofs-doc_5.2.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: autofs_5.2.0.bb
+MD5Sum: 55c48de865ff9a4fdbe2788351ca5df3
+SHA256sum: 971b14123419ac679714ca4c71fb98af0d63c5911841f5f2435684a09b319c68
+Size: 24644
+Filename: autofs-doc_5.2.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: autofs_5.2.1.bb
 Description: Kernel based automounter for linux - Documentation files
 OE: autofs
 License: GPL-2.0-only
 Priority: optional
 
 Package: autofs
-Version: 5.2.0-r0
+Version: 5.2.1-r0
 Depends: libc6 (>= 2.44+git0+a19add984c), libnsl3 (>= 2.0.1), libtirpc3 (>= 1.3.8)
 Provides: autofs-systemd
 Replaces: autofs-systemd
@@ -1462,11 +1462,11 @@ Recommends: update-rc.d
 Section: utils
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1f8b10bff8aa530f25f9163810037ab8
-SHA256sum: 695638d766e1794f69fb00eb61c967da1e2cbf94956008e7221ba7b23cb5d843
-Size: 236616
-Filename: autofs_5.2.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: autofs_5.2.0.bb
+MD5Sum: bf26426b56eefcdb53a2e8ed4c15fd40
+SHA256sum: e00784f87f0916a777150b0d0baa1aee2db31aede0bacdc155bdbaacd0fe1116
+Size: 236736
+Filename: autofs_5.2.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: autofs_5.2.1.bb
 Description: Kernel based automounter for linux
 OE: autofs
 License: GPL-2.0-only
@@ -6146,12 +6146,12 @@ Priority: optional
 
 Package: ctdb
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libctdb-event-client-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libjansson4 (>= 2.15.1), libpopt0 (>= 1.19), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc-report-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2)
+Depends: libc6 (>= 2.44+git0+a19add984c), libctdb-event-client-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libjansson4 (>= 2.15.1), libpopt0 (>= 1.19), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc-report-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2)
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ecbe8b976ab946d0159ee34f4f8b1d10
-SHA256sum: df9851ea8ecbf9f35254abbfbdc0e7878a99a8680dc4404507dcc221491d8117
+MD5Sum: da6ab37965231fc9d2e9c7729d045e85
+SHA256sum: 2631fd5e8b3be54c9ab7dddd9a0a18e2bb7d91b892379fb038185087d7926c50
 Size: 794798
 Filename: ctdb_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -7177,8 +7177,8 @@ Recommends: freetype-dbg, glibc-dbg, libgcc-dbg, libjpeg-turbo-dbg, libpng-dbg, 
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2a2f8c15ada417ac1deed96a8b08dcae
-SHA256sum: 02ec40ab124fc8cd372bbfce29ee80e1a6c4fef4f396b67c4dda7b2075ff51f4
+MD5Sum: 8b82dc402e014509245ea4308345d126
+SHA256sum: 5e5d7096fd7d8fcc7ff496d64d1c9dfb444332a46aeb45987c6d16d2d20b1db0
 Size: 5842106
 Filename: directfb-dbg_1.7.7-r0_cortexa15hf-neon-vfpv4.ipk
 Source: directfb_1.7.7.bb
@@ -7228,9 +7228,9 @@ Depends: libc6 (>= 2.44+git0+a19add984c), libfreetype6 (>= 2.15.0), libgcc1 (>= 
 Section: libs
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 91d030ea6fff30e45354feb8c9f36610
-SHA256sum: 3bf5875b7c54fec1f5f04ca9128ab56f946d5946512d4b5e80aa9299fe4bd20d
-Size: 1019722
+MD5Sum: e377c437566d3398234974cc20368336
+SHA256sum: 6428b694d2e85b18aec6ec0dd3498705499fb0a6e973610e47acccb7a96e7589
+Size: 1019720
 Filename: directfb_1.7.7-r0_cortexa15hf-neon-vfpv4.ipk
 Source: directfb_1.7.7.bb
 Description: Graphics abstraction library for the Linux Framebuffer Device
@@ -55136,9 +55136,9 @@ Recommends: kernel-module-ext2
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7677aea87593a6ec163733e2574873f2
-SHA256sum: 7f30d39eb567b2a34147f1420a779f2fd7022b6e880d5d43c8b22102c9eb1a2f
-Size: 60156784
+MD5Sum: 8eba7943e17cc5536752533bc8375faa
+SHA256sum: 42f87003b35d5b0f4f5c52dfa4918b08d8fbfe80d6ac1fd68f8bfa43691b7040
+Size: 60156786
 Filename: kodi-addon-inputstream-adaptive-piers_22.3.24+gitr0+ba7c48115c_a4a4172467-r2_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-inputstream-adaptive-piers_git.bb
 Description: kodi inputstream addon for several manifest types
@@ -55184,9 +55184,9 @@ Depends: libc6 (>= 2.44+git0+a19add984c), libcrypto4 (>= 4.1.1), libgcc1 (>= 16.
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ccce9806938c1617531b502cc1d400b4
-SHA256sum: 58f386bee9230570cd933996371318f7cd7baaa68869e9182ac4cebf5a002d29
-Size: 578474
+MD5Sum: 5f7d798e043b2a0318e6ca3cb62d5d3a
+SHA256sum: e8d143b659258b868e9f13b78bfa7392011afa5ef164ddc9ad10d5a69d8685dd
+Size: 578766
 Filename: kodi-addon-inputstream-rtmp-piers_22.1.3+gitr0+328959f1c4-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-inputstream-rtmp-piers_git.bb
 Description: kodi inputstream addon for rtmp
@@ -55234,9 +55234,9 @@ Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 14a25142e4a4d99f445d4ba9d55a04df
-SHA256sum: 5a607fcf8817f4324f9c5a37185129b6939e04dd06f1765b0f8f89668d7720bd
-Size: 1405086
+MD5Sum: b59ae2568d9a15a6459abde0a6651b97
+SHA256sum: 6ba1873f6fa779a6af0ab21991fe5c510cf266d42a62762bb806774dbe44f334
+Size: 1405560
 Filename: kodi-addon-visualization-fishbmc_22.1.2+gitr0+b48a1740e7-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-fishbmc_git.bb
 Description: Kodi visualization.fishbmc music visualization
@@ -55285,9 +55285,9 @@ Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 01fc1422c19d1197b3acbe105dbffb22
-SHA256sum: 231373646ef5bfb38705efc928fd4d081a67f39f3a42289aca383bff9aea3f68
-Size: 2119500
+MD5Sum: f285cd09de9c975d7a3725444083573a
+SHA256sum: 12add856d73438992967628e4f3ec652d537992297c9b6c6788d6539aaf3e943
+Size: 2119490
 Filename: kodi-addon-visualization-matrix_22.1.1+gitr0+e28964f8dd-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-matrix_git.bb
 Description: Kodi visualization.matrix music visualization
@@ -55336,9 +55336,9 @@ Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 40af32fb9be5b9945dd79f49dc631c76
-SHA256sum: 02db5a7047e0a5a6987eca4d77f127c9f386090fd10240048b29e1fb03b838a8
-Size: 1344870
+MD5Sum: 6673d4dd4a160dd30736b4895c6c3dfd
+SHA256sum: c9dbb06ade6e2fc8ea4b760de8a5ee640b614f67157c392a7a25771427b170e2
+Size: 1344722
 Filename: kodi-addon-visualization-pictureit_22.1.1+gitr0+a97f32e2f9-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-pictureit_git.bb
 Description: Kodi visualization.pictureit music visualization
@@ -55387,9 +55387,9 @@ Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libjsoncpp27 (>= 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9e9b9848957118d60a47d8426a6947e6
-SHA256sum: b8cee0fab7f804b263469bd8f8fe080fc6c41652bafdc8893f262dfb3b48a385
-Size: 26625630
+MD5Sum: b8cadbb1bcbd53f4351a3e60e93df9d2
+SHA256sum: ed09df20699108d89432d2946ab8253a9be9c39ce9efab201e3d4b18919ae749
+Size: 26625568
 Filename: kodi-addon-visualization-shadertoy_22.1.1+gitr0+3d2b458886-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-shadertoy_git.bb
 Description: Kodi visualization.shadertoy music visualization
@@ -55438,9 +55438,9 @@ Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: eb56240e347a09a9c2b2bc2b8fa13675
-SHA256sum: 5ee934e3f052a5341f67b4adbaae5a11d72e5bb3fa58bba2f1df590ff0f906ac
-Size: 1421922
+MD5Sum: 807ac2854fa266f0eec9348c8608e320
+SHA256sum: e436997861f4732479ddc4ddafea916d7c4ac4cae45924c1272a956f88cf29b3
+Size: 1422344
 Filename: kodi-addon-visualization-waveform_22.1.1+gitr0+024541cfd3-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-waveform_git.bb
 Description: Kodi visualization.waveform music visualization
@@ -58578,13 +58578,13 @@ Priority: optional
 
 Package: libauth-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libcliauth-private-samba (>= 4.25.2), libcommon-auth-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgse-private-samba (>= 4.25.2), liblibcli-lsa3-private-samba (>= 4.25.2), liblibcli-netlogon3-private-samba (>= 4.25.2), libmessaging-private-samba (>= 4.25.2), libndr-krb5pac0 (>= 4.25.2), libndr6 (>= 4.25.2), libpam (>= 1.7.3), libreplace-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-modules-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsamdb-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libcliauth-private-samba (>= 4.25.2), libcommon-auth-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgse-private-samba (>= 4.25.2), liblibcli-lsa3-private-samba (>= 4.25.2), liblibcli-netlogon3-private-samba (>= 4.25.2), libmessaging-private-samba (>= 4.25.2), libndr-krb5pac0 (>= 4.25.2), libndr6 (>= 4.25.2), libpam (>= 1.7.3), libreplace-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-modules-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsamdb-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0791ccf1f8ba7923b0a3ab50c2c9f138
-SHA256sum: 4ee60c64fa1d9ea5d9a7eea299aba225d25de4f3c57228dcd13f99968329600c
-Size: 62822
+MD5Sum: 0d7860de1b57bb5ff82ccdc9d286217a
+SHA256sum: b8cc341fb7b6d801321a3d98704fa943276a4235d8758f51a775ff81c24766bf
+Size: 62824
 Filename: libauth-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
 Description: Samba auth-private-samba library
@@ -60481,12 +60481,12 @@ Priority: optional
 
 Package: libcliauth-private-samba
 Version: 4.25.2-r1
-Depends: libasn1util-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libndr-samba-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libutil-tdb-private-samba (>= 4.25.2), samba-common
+Depends: libasn1util-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libndr-samba-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libutil-tdb-private-samba (>= 4.25.2), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5a818c83cb58c3be4fef6d3b3cbc57ad
-SHA256sum: ef7ea31a963ce4d1e2587d04951fe5e969032ef277b7c173c31e1e980e48ca77
+MD5Sum: 7db0b9670e1d173bfba414f1635f889f
+SHA256sum: d340b3599930ebf8cfb01ce39c37e31799034dfc1e718fe4cf967bf31592b187
 Size: 36486
 Filename: libcliauth-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -60565,73 +60565,73 @@ License: GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-3.0-or-later
 Priority: optional
 
 Package: libcmocka-dbg
-Version: 2.0.4-r0
+Version: 2.0.5-r0
 Provides: cmocka-dbg
 Recommends: glibc-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: dc3b8419c45e71a92c3a0a9a7c963e3f
-SHA256sum: fc5db58e23799e24b6b64ed99e2b1a1ee21248157d0f1a0c396274e18113babc
-Size: 194444
-Filename: libcmocka-dbg_2.0.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: cmocka_2.0.4.bb
-Description: cmocka version 2.0.4-r0 - Debugging files
+MD5Sum: 7f0856b79bfb0dea093aeccd8b99229c
+SHA256sum: 0f41d86af3bbf308a8010cf3114f0868fed23507325f5c413f0c3049b48c5e35
+Size: 194992
+Filename: libcmocka-dbg_2.0.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: cmocka_2.0.5.bb
+Description: cmocka version 2.0.5-r0 - Debugging files
 OE: cmocka
 HomePage: https://cmocka.org/
 License: Apache-2.0
 Priority: optional
 
 Package: libcmocka-dev
-Version: 2.0.4-r0
+Version: 2.0.5-r0
 Depends: cmocka
 Provides: cmocka-dev
-Recommends: glibc-dev, libcmocka0 (= 2.0.4-r0)
+Recommends: glibc-dev, libcmocka0 (= 2.0.5-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 285e83614a17f27d57341f0df8b68782
-SHA256sum: 66a9032e2e98d3430cb72560f6866e86e303e8afb388a0a82b54b85266d5d2e9
-Size: 38878
-Filename: libcmocka-dev_2.0.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: cmocka_2.0.4.bb
-Description: cmocka version 2.0.4-r0 - Development files
+MD5Sum: 06844974dcbb74a5a3d18b1a87ca6096
+SHA256sum: d5d2d7b773e8c5f8e38999443ecc42a31ec600a2ce693e82cf053e2322e90aed
+Size: 39710
+Filename: libcmocka-dev_2.0.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: cmocka_2.0.5.bb
+Description: cmocka version 2.0.5-r0 - Development files
 OE: cmocka
 HomePage: https://cmocka.org/
 License: Apache-2.0
 Priority: optional
 
 Package: libcmocka-examples
-Version: 2.0.4-r0
-Depends: libc6 (>= 2.44+git0+a19add984c), libcmocka0 (>= 2.0.4)
+Version: 2.0.5-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libcmocka0 (>= 2.0.5)
 Provides: cmocka-examples
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4cd3df9ade41b0c54da27f84c18445f5
-SHA256sum: 8fe3952787a3ff54eb4b20a1665e8bea3657a57c31747b06b81fe1f49f2e3602
-Size: 20690
-Filename: libcmocka-examples_2.0.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: cmocka_2.0.4.bb
-Description: cmocka version 2.0.4-r0
+MD5Sum: a3b0a1923e14a0c30ff0d2daec0c48ec
+SHA256sum: 457d4186f411876a134768ef674c21a177b06fb74a16e9aadaf3df3fd44dd35a
+Size: 20692
+Filename: libcmocka-examples_2.0.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: cmocka_2.0.5.bb
+Description: cmocka version 2.0.5-r0
 OE: cmocka
 HomePage: https://cmocka.org/
 License: Apache-2.0
 Priority: optional
 
 Package: libcmocka0
-Version: 2.0.4-r0
+Version: 2.0.5-r0
 Depends: libc6 (>= 2.44+git0+a19add984c)
 Provides: cmocka
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 005acf86a19fa16ce4666af216bbe027
-SHA256sum: c5533b5aa56cca310b72c8a5aa03637a442a9a5df108b1be9643dcf6e303ca37
+MD5Sum: 6fac5f32f43da5eaa75e9f63c5b9d95a
+SHA256sum: f1a690d387ce2dfba1a4722fc4d39af85c5e5380da3af48a0afce8193e8ba611
 Size: 22064
-Filename: libcmocka0_2.0.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: cmocka_2.0.4.bb
-Description: cmocka version 2.0.4-r0
+Filename: libcmocka0_2.0.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: cmocka_2.0.5.bb
+Description: cmocka version 2.0.5-r0
 OE: cmocka
 HomePage: https://cmocka.org/
 License: Apache-2.0
@@ -60765,12 +60765,12 @@ Priority: optional
 
 Package: libctdb-event-client-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libpopt0 (>= 1.19), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libpopt0 (>= 1.19), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b241d0ffb313ec0bbfc5ab5a5bdc8200
-SHA256sum: 27a4dd06f4d05fb81d826a37e1ec1f2aecc02234ca31b7d54c2b456d2cbea81a
+MD5Sum: 83fcf984772cf4eed805a3e84688f470
+SHA256sum: 9ee76587e27f8dc35e5b3db7c27af47aa9563d097f7d460f4aef213950452199
 Size: 48314
 Filename: libctdb-event-client-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -60925,12 +60925,12 @@ Priority: optional
 
 Package: libdbwrap-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libgenrand-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libutil-tdb-private-samba (>= 4.25.2), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libgenrand-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libutil-tdb-private-samba (>= 4.25.2), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: bf61e7416763f1148ddb793c743fc007
-SHA256sum: 5a25a7058462909819145164c99551121b32881ee1ad32c1bf3d48e7db486946
+MD5Sum: 4ac4ac30a7f670b587420845de0ab8b9
+SHA256sum: b96b99e7aa80cba187b26d692ec2216c0a3b361f868e510e1eabe2e52c3ee4eb
 Size: 20526
 Filename: libdbwrap-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -72397,12 +72397,12 @@ Priority: optional
 
 Package: libldb-key-value-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libldb-private-samba (>= 4.25.2), libldb-tdb-err-map-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libtevent0 (>= 0.17.4), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libldb-private-samba (>= 4.25.2), libldb-tdb-err-map-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libtevent0 (>= 0.17.4), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4aa166d1885ed2306a8dfd5a86eb348b
-SHA256sum: 3d01479398dd4edf284f9b21acc6e774ec52c3b3b96faf46c5f36017158f7a89
+MD5Sum: 8a1831923b419d70640fe3c57e1f6bab
+SHA256sum: 17a5b8712e36cd356343c849a471b583e9f2766151000fb487a33cba3b8bc089
 Size: 33880
 Filename: libldb-key-value-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -72448,12 +72448,12 @@ Priority: optional
 
 Package: libldb-tdb-int-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libldb-key-value-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libldb-tdb-err-map-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libldb-key-value-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libldb-tdb-err-map-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9058d5245c4ded9494b604ea7a5dcb4e
-SHA256sum: 91e24deffe707d1d57b1723a7c76f9707a1e2e6520b706a712439e255b6d27e0
+MD5Sum: d1d1a6094e8bac3f230b6a58cfcd784a
+SHA256sum: 64d150cb59c7af2c763bfc3e1bb784b7766b06fcc7b58f631919a6ee860b199b
 Size: 6202
 Filename: libldb-tdb-int-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -72465,12 +72465,12 @@ Priority: optional
 
 Package: libldbsamba-private-samba
 Version: 4.25.2-r1
-Depends: libasn1util-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libgenrand-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libndr-nbt0 (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamdb-common-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), samba-common
+Depends: libasn1util-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libgenrand-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libndr-nbt0 (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamdb-common-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 037e32c80b8435409c340948d834961b
-SHA256sum: f8752d781273dd52e2ec1fa399794bdce6707696f229b45909013c757b5a313a
+MD5Sum: e4976fd90e58133658ac96e939466e97
+SHA256sum: 6ea60c408b8f19a3bd45712adca2bd978cceb56db1aaa4511c2cda55f4353aca
 Size: 63534
 Filename: libldbsamba-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -78123,12 +78123,12 @@ Priority: optional
 
 Package: libposix-eadb-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libsamba-util0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libsamba-util0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 943d9753802ad1d33ee73231ba30e9cc
-SHA256sum: 77752694c532e99b22b75a92affd0aeed0eed464806345889e33499d5fdb5920
+MD5Sum: 9694ee1244c246eda3101b6e2036a226
+SHA256sum: 8f8ecef589836bdb9ee9dde35bf23f3238e1c655bf990b23ba0d75bfa11317c1
 Size: 4408
 Filename: libposix-eadb-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -78755,13 +78755,13 @@ Priority: optional
 
 Package: libreg-full-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libcharset3-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libutil-reg-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libcharset3-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libutil-reg-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ba80f345ddc174dd10e03cdf75c70331
-SHA256sum: d7472a6e7ef61f4adfeb3f4713a8c68093c58d6efc103e9d5d7c33e3143bd5f3
-Size: 17864
+MD5Sum: 23cb8260375fd9106a7682e24a0e3d47
+SHA256sum: 49237f690117a732c6b339151197bf331b7c7f76e52a6d37d4076c716520b354
+Size: 17866
 Filename: libreg-full-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
 Description: Samba reg-full-private-samba library
@@ -78914,12 +78914,12 @@ Priority: optional
 
 Package: libsamba-cluster-support-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libgenrand-private-samba (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libgenrand-private-samba (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4adedea0581a1bbd9001c38855bbbf96
-SHA256sum: b705fb172ed7795a6d5a4c1647486dc5194ccd6ee9c1748429308e04978d97d3
+MD5Sum: 8f5cc96ab6f5e75587269af3812feda3
+SHA256sum: a0b7211e9345f00bb84fba04718cd66c0ef82eb5834c4068d5ce86640853667a
 Size: 91236
 Filename: libsamba-cluster-support-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -78983,12 +78983,12 @@ Priority: optional
 
 Package: libsamba-hostconfig-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libgenrand-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libserver-role-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libgenrand-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libserver-role-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3a3dded6af4155a036b012c7ef1b6566
-SHA256sum: bdc28f97eecc4cb8e7de42b01c5c7f06e163d821f2913d25a278f6ef56879dc3
+MD5Sum: 132f8cf339f251e242299ec97e3eaf94
+SHA256sum: 7c5b4be94b099bb05ea8023b02b8fcc22c72e106830baf737b14372e283b0524
 Size: 56388
 Filename: libsamba-hostconfig-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -79051,14 +79051,14 @@ Priority: optional
 
 Package: libsamba-passdb0
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libcliauth-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-samba4-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-modules-private-samba (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.15), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libcliauth-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-samba4-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-modules-private-samba (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.16), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2), samba-common
 Provides: libsamba-passdb
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6c99063e52e80b2383a2fc9aa18700ac
-SHA256sum: 26a8a71b2f02385b48fdb3f995c0453267070b94a4cda9ae5ca1cd518c5e7cd6
-Size: 73828
+MD5Sum: 491ef087b753c5bb73398a79909639e6
+SHA256sum: 17333d4eb86253ad5af2dcd4fa9fde469a875f1af5b8e798136c2b242379998d
+Size: 73826
 Filename: libsamba-passdb0_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
 Description: Samba samba-passdb library
@@ -79469,12 +79469,12 @@ Priority: optional
 
 Package: libserver-id-db-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libsamba-util0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.15), libutil-tdb-private-samba (>= 4.25.2), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libsamba-util0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.16), libutil-tdb-private-samba (>= 4.25.2), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 91511c6b6d0861153d6ac037b5b7fe3d
-SHA256sum: 5850fd479621cbebc0a4d56a537bf990b7a6f1d2836410c5dbc8f61ead53a29d
+MD5Sum: e5b4197ef80441a43f364a01d4a61719
+SHA256sum: b21dff6de4de89b45c809ac6dc8911111765d2c0ee3df496b77a62375cad39e9
 Size: 5148
 Filename: libserver-id-db-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -79831,13 +79831,13 @@ Priority: optional
 
 Package: libsmbconf0
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libcap (>= 2.78), libcharset3-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libinterfaces-private-samba (>= 4.25.2), libmessages-dgm-private-samba (>= 4.25.2), libmessages-util-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-cluster-support-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libserver-id-db-private-samba (>= 4.25.2), libserver-role-private-samba (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc-report-printf-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libutil-reg-private-samba (>= 4.25.2), libutil-setid-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), libz1 (>= 1.4), openldap (>= 2.7.2), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libcap (>= 2.78), libcharset3-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libinterfaces-private-samba (>= 4.25.2), libmessages-dgm-private-samba (>= 4.25.2), libmessages-util-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-cluster-support-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libserver-id-db-private-samba (>= 4.25.2), libserver-role-private-samba (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc-report-printf-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libutil-reg-private-samba (>= 4.25.2), libutil-setid-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), libz1 (>= 1.4), openldap (>= 2.7.2), samba-common
 Provides: libsmbconf
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f91d5e4ea01bc4b1b4f67d538f142e59
-SHA256sum: 9ff64370ad250446c8567d16255259490eb3833dfdbf5f46a933fea8af6d43a8
+MD5Sum: 36909c347bec049d7f72ce420ad48764
+SHA256sum: 7ef0bb384f652e454b3bf7e323ecfdd5156c95740af0ec5b492650a71b54865a
 Size: 211474
 Filename: libsmbconf0_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -79849,12 +79849,12 @@ Priority: optional
 
 Package: libsmbd-base-private-samba
 Version: 4.25.2-r1
-Depends: libasn1util-private-samba (>= 4.25.2), libauth-private-samba (>= 4.25.2), libauthkrb5-private-samba (>= 4.25.2), libavahi-client3 (>= 0.9~rc5), libavahi-common3 (>= 0.9~rc5), libc6 (>= 2.44+git0+a19add984c), libcharset3-private-samba (>= 4.25.2), libcli-smb-common-private-samba (>= 4.25.2), libcli-spoolss-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libcom-err2 (>= 1.47.4), libcommon-auth-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libdcerpc-samba-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgse-private-samba (>= 4.25.2), libkrb5-3 (>= 1.22.3), libkrb5samba-private-samba (>= 4.25.2), liblibcli-lsa3-private-samba (>= 4.25.2), liblibsmb-private-samba (>= 4.25.2), libmessages-dgm-private-samba (>= 4.25.2), libmessages-util-private-samba (>= 4.25.2), libmsrpc3-private-samba (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-samba4-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-cluster-support-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-modules-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libserver-id-db-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libutil-setid-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), samba-common
+Depends: libasn1util-private-samba (>= 4.25.2), libauth-private-samba (>= 4.25.2), libauthkrb5-private-samba (>= 4.25.2), libavahi-client3 (>= 0.9~rc5), libavahi-common3 (>= 0.9~rc5), libc6 (>= 2.44+git0+a19add984c), libcharset3-private-samba (>= 4.25.2), libcli-smb-common-private-samba (>= 4.25.2), libcli-spoolss-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libcom-err2 (>= 1.47.4), libcommon-auth-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libdcerpc-samba-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgse-private-samba (>= 4.25.2), libkrb5-3 (>= 1.22.3), libkrb5samba-private-samba (>= 4.25.2), liblibcli-lsa3-private-samba (>= 4.25.2), liblibsmb-private-samba (>= 4.25.2), libmessages-dgm-private-samba (>= 4.25.2), libmessages-util-private-samba (>= 4.25.2), libmsrpc3-private-samba (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-samba4-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-cluster-support-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-modules-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libserver-id-db-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libutil-setid-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4414f0dcab5cc91a408d9a976c1ec52f
-SHA256sum: bd26987ace1c74b948d7e96d90366e2476df729fe48d61be312452e5c1360045
+MD5Sum: 4e4b382af4fe5c65ff9732b90aec840e
+SHA256sum: e0152ae35ea5c347b7bb108192336b2ff73a92c73f256866c116cc2f81a60816
 Size: 707994
 Filename: libsmbd-base-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -81185,17 +81185,17 @@ License: BSD-3-Clause AND TCL
 Priority: optional
 
 Package: libtdb-dbg
-Version: 1.4.15-r0
+Version: 1.4.16-r0
 Provides: python3-tdb-dbg
 Recommends: glibc-dbg, libatomic-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7b14f08c02c57b1a12cdfe66fa0787bb
-SHA256sum: a5d43803b8b62a171b7c817ccc18713dd6ac9883367d14c142e8c9b1bd860701
-Size: 273096
-Filename: libtdb-dbg_1.4.15-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libtdb_1.4.15.bb
+MD5Sum: 7365724e037bb249b4fbefea4b42d7e7
+SHA256sum: 7107bfe973d1c8c03d27fc1f2a59977dc65e44e7a44af98f2835982f9b03842f
+Size: 274426
+Filename: libtdb-dbg_1.4.16-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libtdb_1.4.16.bb
 Description: The tdb library - Debugging files
 OE: libtdb
 HomePage: https://tdb.samba.org/
@@ -81203,17 +81203,17 @@ License: GPL-3.0-or-later AND LGPL-3.0-or-later
 Priority: optional
 
 Package: libtdb-dev
-Version: 1.4.15-r0
+Version: 1.4.16-r0
 Depends: libtdb
-Recommends: acl-dev, attr-dev, glibc-dev, libatomic-dev, libtdb1 (= 1.4.15-r0), python3-dev
+Recommends: acl-dev, attr-dev, glibc-dev, libatomic-dev, libtdb1 (= 1.4.16-r0), python3-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 31d79c71a64b923e619d6bacdf617405
-SHA256sum: 263d7d387309053ef1df384eea6f5325d1b5bbbf31143be7dfd385e60fcd6818
-Size: 9664
-Filename: libtdb-dev_1.4.15-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libtdb_1.4.15.bb
+MD5Sum: 7a78530afa7826047fa21c05e566d0c4
+SHA256sum: 2c07553bbe6c28968d6662c09833b90121b8fb17bc77a4d41d9d2b967a7d0851
+Size: 9668
+Filename: libtdb-dev_1.4.16-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libtdb_1.4.16.bb
 Description: The tdb library - Development files
 OE: libtdb
 HomePage: https://tdb.samba.org/
@@ -81221,15 +81221,15 @@ License: GPL-3.0-or-later AND LGPL-3.0-or-later
 Priority: optional
 
 Package: libtdb-doc
-Version: 1.4.15-r0
+Version: 1.4.16-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0778549139258745c54795b64ac1403d
-SHA256sum: ed3efbb0063647b2f4bec2cd32e72e4b264ba547540320c7fe1ea055735354ac
-Size: 3932
-Filename: libtdb-doc_1.4.15-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libtdb_1.4.15.bb
+MD5Sum: 9fcb0d1fe8918451b5501b876edc3a49
+SHA256sum: eb3d18e6292db1fccee208c7a5c2b3d5e9d8615964515733dfaf6dddb8256f94
+Size: 3926
+Filename: libtdb-doc_1.4.16-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libtdb_1.4.16.bb
 Description: The tdb library - Documentation files
 OE: libtdb
 HomePage: https://tdb.samba.org/
@@ -81238,13 +81238,13 @@ Priority: optional
 
 Package: libtdb-wrap-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libsamba-debug-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libsamba-debug-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e69ce56b0afe2e986302a28424ea6fa5
-SHA256sum: ea89f543d0b258dd60ee797a6eb73ffee155aca5850373baf8813431e75ebd66
-Size: 3798
+MD5Sum: 1ef772709fc26d7dbf4dfd346d7b178c
+SHA256sum: be43dc42f78ea2db5bfd8d399cf0de26520203157ed6ea5188b1942dd1eb9338
+Size: 3796
 Filename: libtdb-wrap-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
 Description: Samba tdb-wrap-private-samba library
@@ -81254,17 +81254,17 @@ License: GPL-2.0-or-later AND GPL-3.0-or-later AND LGPL-3.0-or-later
 Priority: optional
 
 Package: libtdb1
-Version: 1.4.15-r0
+Version: 1.4.16-r0
 Depends: libc6 (>= 2.44+git0+a19add984c)
 Provides: libtdb
 Section: libs
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9c67ce944316f66222448bd9e5cf020c
-SHA256sum: 10fbd4a1c1a76265e8b26db695e7aa214c567c498408826b234eed9055a714d3
-Size: 40186
-Filename: libtdb1_1.4.15-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libtdb_1.4.15.bb
+MD5Sum: 2f69314b19c745cc469715a263f07928
+SHA256sum: 9554f9945c3ccaf635fe0bd6eb280017484bbb6b82bfcc4e1bdaa05050ecdf29
+Size: 40306
+Filename: libtdb1_1.4.16-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libtdb_1.4.16.bb
 Description: The tdb library
 OE: libtdb
 HomePage: https://tdb.samba.org/
@@ -82538,12 +82538,12 @@ Priority: optional
 
 Package: libutil-tdb-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 235b6184724e54b79946dbc5aae3604c
-SHA256sum: 878bab862a01d97e1dd1155a441e46bc3e74f15aafbff4a82f76e0b53b9fb404
+MD5Sum: d70595e8a990f7d7d43caa0511224137
+SHA256sum: 8613e326d09aa1b9459be4e3f38bbc6fcddca66f32ec0641d9ac03ff59a30168
 Size: 4798
 Filename: libutil-tdb-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -83411,12 +83411,12 @@ Priority: optional
 
 Package: libxattr-tdb-private-samba
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libdbwrap-private-samba (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libutil-tdb-private-samba (>= 4.25.2), samba-common
+Depends: libc6 (>= 2.44+git0+a19add984c), libdbwrap-private-samba (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr6 (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libutil-tdb-private-samba (>= 4.25.2), samba-common
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0ab31b448fab6c22504862abdf609478
-SHA256sum: da4d9931e65287dfcb189e7d04419acd15e563078fa1cf095a57285a32636db2
+MD5Sum: 0737a8613ccec241c78a86f0984937e1
+SHA256sum: d5c968e493664f481d1c0cc15273e42b7ca61cf61c51603c0e89d00f1bfaca80
 Size: 6252
 Filename: libxattr-tdb-private-samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -126809,15 +126809,15 @@ License: LGPL-3.0-only
 Priority: optional
 
 Package: python3-filelock-dbg
-Version: 4.3.3-r0
+Version: 4.4.1-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: abcb6e83bae330c29f30500b8841c0ec
-SHA256sum: 917c9bb472f9e7f170027c772e2412468b2d3657170ff00bf4c163a2337f442b
+MD5Sum: 215756e85055074baee951061506424b
+SHA256sum: 0198f165eb52dedd24c7868a31586197188f4efcc523f6b70f95913cb53dbc1d
 Size: 696
-Filename: python3-filelock-dbg_4.3.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-filelock_4.3.3.bb
+Filename: python3-filelock-dbg_4.4.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-filelock_4.4.1.bb
 Description: A single module, which implements a platform independent file lock in Python, which provides a simple way of inter-process communication - Debugging files
 OE: python3-filelock
 HomePage: https://py-filelock.readthedocs.io/
@@ -126825,16 +126825,16 @@ License: MIT
 Priority: optional
 
 Package: python3-filelock-dev
-Version: 4.3.3-r0
-Recommends: python3-asyncio-dev, python3-core-dev, python3-crypt-dev, python3-dev, python3-filelock (= 4.3.3-r0), python3-logging-dev
+Version: 4.4.1-r0
+Recommends: python3-asyncio-dev, python3-core-dev, python3-crypt-dev, python3-dev, python3-filelock (= 4.4.1-r0), python3-logging-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 724af4085a1fe0234228507bd89cf2f0
-SHA256sum: 7f4fe537c207cea0556b07c288bd64d9770833488436ea256420ef41addb5348
+MD5Sum: 32d391b06d53af32a8228b2aae73bab8
+SHA256sum: 9a6c97c79117e441af458359ecd183d9c834ec8937bbba445bfcd22b9da95a29
 Size: 756
-Filename: python3-filelock-dev_4.3.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-filelock_4.3.3.bb
+Filename: python3-filelock-dev_4.4.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-filelock_4.4.1.bb
 Description: A single module, which implements a platform independent file lock in Python, which provides a simple way of inter-process communication - Development files
 OE: python3-filelock
 HomePage: https://py-filelock.readthedocs.io/
@@ -126842,16 +126842,16 @@ License: MIT
 Priority: optional
 
 Package: python3-filelock
-Version: 4.3.3-r0
+Version: 4.4.1-r0
 Depends: python3-asyncio, python3-core, python3-crypt, python3-logging
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a5e183f153f1fd512db161c0cee50ef9
-SHA256sum: 63070b22c29037e10f038ab229bcf012069721415f4aa2814c60b7cfd32572e1
-Size: 493636
-Filename: python3-filelock_4.3.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-filelock_4.3.3.bb
+MD5Sum: 159b6092d05bc2ed30013e9c2442aa2b
+SHA256sum: 9e9bec5fc1d27879dc85d04759f414fcac2a5b60613a2c14535b06f65b3e0da8
+Size: 492996
+Filename: python3-filelock_4.4.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-filelock_4.4.1.bb
 Description: A single module, which implements a platform independent file lock in Python, which provides a simple way of inter-process communication
 OE: python3-filelock
 HomePage: https://py-filelock.readthedocs.io/
@@ -127475,33 +127475,33 @@ License: MIT AND Python-2.0
 Priority: optional
 
 Package: python3-google-auth-dbg
-Version: 2.63.3-r0
+Version: 2.63.4-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9389558d6b412aabf5de2a0e17d6305a
-SHA256sum: bbb84efd27967e9689c62aef2debd835059b987b6be00053c4761a59eb41fbf9
+MD5Sum: ea3ce8f0b53d1869cd4b24c32b0f24d4
+SHA256sum: f5ccd0f80bf98cf4b16ff942a8a3e5f45e5b7f7c2b4978add9de5f62bdf0ff1a
 Size: 660
-Filename: python3-google-auth-dbg_2.63.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-google-auth_2.63.3.bb
-Description: python3-google-auth version 2.63.3-r0 - Debugging files
+Filename: python3-google-auth-dbg_2.63.4-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-google-auth_2.63.4.bb
+Description: python3-google-auth version 2.63.4-r0 - Debugging files
 OE: python3-google-auth
 HomePage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 License: Apache-2.0
 Priority: optional
 
 Package: python3-google-auth-dev
-Version: 2.63.3-r0
-Recommends: python3-cachetools-dev, python3-core-dev, python3-dev, python3-google-auth (= 2.63.3-r0), python3-json-dev, python3-pyasn1-modules-dev, python3-rsa-dev
+Version: 2.63.4-r0
+Recommends: python3-cachetools-dev, python3-core-dev, python3-dev, python3-google-auth (= 2.63.4-r0), python3-json-dev, python3-pyasn1-modules-dev, python3-rsa-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a9bb7810304abbe5385e7c3463a3f825
-SHA256sum: 6dae943ac092159d0f7a110e953b39a89fad6b92d015d3797515eac89ccc28a5
-Size: 732
-Filename: python3-google-auth-dev_2.63.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-google-auth_2.63.3.bb
-Description: python3-google-auth version 2.63.3-r0 - Development files
+MD5Sum: 972855639e74a00c1c185f460d63faa9
+SHA256sum: 3f5c29883b2ecb78deb6cf1906f1fde3bc118fde3666ad6e1a49cfd5d1cd7ef2
+Size: 734
+Filename: python3-google-auth-dev_2.63.4-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-google-auth_2.63.4.bb
+Description: python3-google-auth version 2.63.4-r0 - Development files
 OE: python3-google-auth
 HomePage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 License: Apache-2.0
@@ -127512,8 +127512,8 @@ Version: 1.5.0-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b28f5cbb0fedab8b26276387a4e11a0b
-SHA256sum: 6ebe3a5f6cb83898f873fae0b501883cf88e3181f6c2ff00375a7d042ecf5098
+MD5Sum: 34ab7fb749e6a51def4cb95e7e0b2a8d
+SHA256sum: 09ca95225268792a13a2fdccf987f15f88c4472d234d112ad03fadde8f49fa2a
 Size: 670
 Filename: python3-google-auth-oauthlib-dbg_1.5.0-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-google-auth-oauthlib_1.5.0.bb
@@ -127529,8 +127529,8 @@ Recommends: python3-core-dev, python3-dev, python3-google-auth-dev, python3-goog
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 983bf88ecb1f6ce6b36fce0be34f3a0a
-SHA256sum: ac6a32e39256943ea447fe86bf4ce1932bd2f4aaeeb4739ccbd1bfd20362956c
+MD5Sum: 35e900e3306d5f1fceb15a2944a80ee5
+SHA256sum: b9fcb8db2eb1f99e361472a8cb24eb383a2a1804ef56ac66de397957f5794960
 Size: 726
 Filename: python3-google-auth-oauthlib-dev_1.5.0-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-google-auth-oauthlib_1.5.0.bb
@@ -127546,9 +127546,9 @@ Depends: python3-core, python3-google-auth, python3-requests-oauthlib
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7a26e43a06e814c95670f1b9a2ae5a7f
-SHA256sum: f2f3057d3199dab11b322d3fff68b3005916687bfce830532086130108fd785f
-Size: 30772
+MD5Sum: af00741e9d27c8b50fb08400b951b71b
+SHA256sum: ae2ec44fd39099e82f2c05801437a3362b1bad163a1206e2c7e241d8f213b2f6
+Size: 30776
 Filename: python3-google-auth-oauthlib_1.5.0-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-google-auth-oauthlib_1.5.0.bb
 Description: Google Authentication Library
@@ -127558,17 +127558,17 @@ License: Apache-2.0
 Priority: optional
 
 Package: python3-google-auth
-Version: 2.63.3-r0
+Version: 2.63.4-r0
 Depends: python3-cachetools, python3-core, python3-json, python3-pyasn1-modules, python3-rsa
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6e362e266ec71d7cb4cb39d59dd57857
-SHA256sum: ac53fcbc66466b0dfda2cfea22db86e5f3815d553dd5b25a13af82cce7c14a58
-Size: 475686
-Filename: python3-google-auth_2.63.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-google-auth_2.63.3.bb
-Description: python3-google-auth version 2.63.3-r0
+MD5Sum: 6bb7e193c1d8901eee8934b67faa3ca2
+SHA256sum: f4f9fd4aabfbe2f6bd70559ab3445bafdfee4ce251faa2d34c8a006adb33c962
+Size: 486350
+Filename: python3-google-auth_2.63.4-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-google-auth_2.63.4.bb
+Description: python3-google-auth version 2.63.4-r0
 OE: python3-google-auth
 HomePage: https://github.com/googleapis/google-cloud-python/tree/main/packages/google-auth
 License: Apache-2.0
@@ -131751,15 +131751,15 @@ License: PSF-2.0
 Priority: optional
 
 Package: python3-platformdirs-dbg
-Version: 4.14.9-r0
+Version: 4.14.10-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 72a27cbeca04503ca1bcb2b83751947e
-SHA256sum: 6e5b12723efe5c355e36e200207a029a8ab2a81821d93ee0af9ba181ee187e8e
+MD5Sum: c86486961aa8915061bee3d971959cea
+SHA256sum: a691dac67331c69c1fbd12406d460356691457c800a11c0689a38da56a4ad55c
 Size: 650
-Filename: python3-platformdirs-dbg_4.14.9-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-platformdirs_4.14.9.bb
+Filename: python3-platformdirs-dbg_4.14.10-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-platformdirs_4.14.10.bb
 Description: A small Python module for determining appropriate platform-specific dirs - Debugging files
 OE: python3-platformdirs
 HomePage: https://github.com/platformdirs/platformdirs
@@ -131767,16 +131767,16 @@ License: MIT
 Priority: optional
 
 Package: python3-platformdirs-dev
-Version: 4.14.9-r0
-Recommends: python3-core-dev, python3-dev, python3-platformdirs (= 4.14.9-r0)
+Version: 4.14.10-r0
+Recommends: python3-core-dev, python3-dev, python3-platformdirs (= 4.14.10-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9abc5f5919057584cc508d6698f29656
-SHA256sum: 9b692cf402ccb10ca27b43a95ca5b7583024a2008365d88493ea8ecbb302dedb
-Size: 694
-Filename: python3-platformdirs-dev_4.14.9-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-platformdirs_4.14.9.bb
+MD5Sum: b9a014c3f8999e51e113da90512b16a9
+SHA256sum: 4f538e1f5a5100d1d478c837af6c2be31d4ab487b1ab9776fa8a4008ecdcad38
+Size: 698
+Filename: python3-platformdirs-dev_4.14.10-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-platformdirs_4.14.10.bb
 Description: A small Python module for determining appropriate platform-specific dirs - Development files
 OE: python3-platformdirs
 HomePage: https://github.com/platformdirs/platformdirs
@@ -131784,16 +131784,16 @@ License: MIT
 Priority: optional
 
 Package: python3-platformdirs
-Version: 4.14.9-r0
+Version: 4.14.10-r0
 Depends: python3-core
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 56e1ece3f4435343f11f1e4bad81709d
-SHA256sum: 350f561dca4a4615a4a1ab542eb6d0625273b57e51f22efd1be4b92d45bf720f
-Size: 111678
-Filename: python3-platformdirs_4.14.9-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-platformdirs_4.14.9.bb
+MD5Sum: e19efc54c1a497332abbdd2759a8de0a
+SHA256sum: ab578783c74bd5f374fec36dffec050820358456536c1fd438516e3ac495cc0b
+Size: 111802
+Filename: python3-platformdirs_4.14.10-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-platformdirs_4.14.10.bb
 Description: A small Python module for determining appropriate platform-specific dirs
 OE: python3-platformdirs
 HomePage: https://github.com/platformdirs/platformdirs
@@ -133597,15 +133597,15 @@ License: Apache-2.0
 Priority: optional
 
 Package: python3-pypdf-dbg
-Version: 7.3.0-r0
+Version: 7.3.1-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 481d37669dd903b8d64efa6b5b568496
-SHA256sum: 00b9d04af903fdbb3b7e925379542981afd0b108d0ca5e026ffe6d9b1ecf44bc
-Size: 722
-Filename: python3-pypdf-dbg_7.3.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-pypdf_7.3.0.bb
+MD5Sum: 6ac41275bc16a86c59482096adc7d80b
+SHA256sum: 5da65fa6e7c9e32aeb2f3777e4d4c947cbbed4036024650f5192f09ff52c26c6
+Size: 724
+Filename: python3-pypdf-dbg_7.3.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-pypdf_7.3.1.bb
 Description: A pure-python PDF library - Debugging files
 OE: python3-pypdf
 HomePage: https://github.com/py-pdf/pypdf
@@ -133613,16 +133613,16 @@ License: BSD-3-Clause
 Priority: optional
 
 Package: python3-pypdf-dev
-Version: 7.3.0-r0
-Recommends: python3-codecs-dev, python3-compression-dev, python3-core-dev, python3-crypt-dev, python3-datetime-dev, python3-dev, python3-io-dev, python3-json-dev, python3-logging-dev, python3-math-dev, python3-netclient-dev, python3-numbers-dev, python3-pypdf (= 7.3.0-r0), python3-stringold-dev, python3-xml-dev
+Version: 7.3.1-r0
+Recommends: python3-codecs-dev, python3-compression-dev, python3-core-dev, python3-crypt-dev, python3-datetime-dev, python3-dev, python3-io-dev, python3-json-dev, python3-logging-dev, python3-math-dev, python3-netclient-dev, python3-numbers-dev, python3-pypdf (= 7.3.1-r0), python3-stringold-dev, python3-xml-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4b0ca8285235ffe74f8ff1155442cba5
-SHA256sum: ba30c1b55c65064200d21d1c96489fc5b90b41a7b7e4b98c645c413963f27ea6
+MD5Sum: f6cb8ffbd7ce90525ab68a0bbbfd4cd9
+SHA256sum: ded8c5a21cff1c74bfc4ce5bd08ada0ecfb0918c7ccbe779699d78741f139e3d
 Size: 834
-Filename: python3-pypdf-dev_7.3.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-pypdf_7.3.0.bb
+Filename: python3-pypdf-dev_7.3.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-pypdf_7.3.1.bb
 Description: A pure-python PDF library - Development files
 OE: python3-pypdf
 HomePage: https://github.com/py-pdf/pypdf
@@ -133630,16 +133630,16 @@ License: BSD-3-Clause
 Priority: optional
 
 Package: python3-pypdf
-Version: 7.3.0-r0
+Version: 7.3.1-r0
 Depends: python3-codecs, python3-compression, python3-core, python3-crypt, python3-datetime, python3-io, python3-json, python3-logging, python3-math, python3-netclient, python3-numbers, python3-stringold, python3-xml
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5dc734a1d4dfdcd5412aba267aa2aea0
-SHA256sum: 0fc5071fbec0769363d51143d77f5996abced0ba365316f18e71f9320ae2b225
-Size: 1220752
-Filename: python3-pypdf_7.3.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-pypdf_7.3.0.bb
+MD5Sum: d5c3caf85ed29df977fcfb8154687ea1
+SHA256sum: 4353d4cd3f3f5dcf6e8bf92f5287246b54659cddad9cb7382af2eee692128fbc
+Size: 1221530
+Filename: python3-pypdf_7.3.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-pypdf_7.3.1.bb
 Description: A pure-python PDF library
 OE: python3-pypdf
 HomePage: https://github.com/py-pdf/pypdf
@@ -134935,8 +134935,8 @@ Version: 1.3.1-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b77f7c9fd4c066cb55d6c671b6da5b1f
-SHA256sum: 105d5869550d395c8831db073e93d3da0040a7cf1a7721dd0c8d225fb8b80263
+MD5Sum: b27bb44fab6934819be3225121a77ab9
+SHA256sum: 080645429069b0648cbea400d44f0fa8046994dc1860c1a54c35a077e1d27893
 Size: 650
 Filename: python3-requests-cache-dbg_1.3.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-requests-cache_1.3.1.bb
@@ -134952,9 +134952,9 @@ Recommends: python3-appdirs-dev, python3-attrs-dev, python3-cattrs-dev, python3-
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 19ff1ca74cbb435d681b444e740d180f
-SHA256sum: 1c17f92695b7e39cd446e5bc671ad0afd3afcd7bd735fe0e838bbc724a5af66c
-Size: 736
+MD5Sum: cb4fca8fdd0ba509b809694757370c79
+SHA256sum: 0ce0e734ec84386218dd61289b7d0f2e8b5daaf78138a54c7b8099468e8d7d2b
+Size: 738
 Filename: python3-requests-cache-dev_1.3.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-requests-cache_1.3.1.bb
 Description: A transparent persistent cache for the requests library - Development files
@@ -134968,9 +134968,9 @@ Version: 1.3.1-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 531eca807f33c4989691ffc9bdd5335f
-SHA256sum: 0599ab0d3b3c2c51a532a58bf6155f81e953ad4712ff20a37888c42527a3948e
-Size: 5062
+MD5Sum: 96eddf4cd602118c942e97c811eb034e
+SHA256sum: db3d5e4bc72743ebd6b04dbaea3ef920b1c7bf1c1eef4e2399574979a105155a
+Size: 5064
 Filename: python3-requests-cache-doc_1.3.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-requests-cache_1.3.1.bb
 Description: A transparent persistent cache for the requests library - Documentation files
@@ -134985,9 +134985,9 @@ Depends: python3-appdirs, python3-attrs, python3-cattrs, python3-core, python3-p
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 59a0e43abbfad37faf9486d4872c55a5
-SHA256sum: deb3371dc97c07a54c292873868de5022fa2f7103e8f79da8b877348caa47f63
-Size: 154930
+MD5Sum: 3d92c77b34bb621d734ded41431add93
+SHA256sum: ca24e4dd1e729587d3025a09fafe839bda537172da6a9be24e9a1a039a1cb5fa
+Size: 154914
 Filename: python3-requests-cache_1.3.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-requests-cache_1.3.1.bb
 Description: A transparent persistent cache for the requests library
@@ -137031,16 +137031,16 @@ License: MIT
 Priority: optional
 
 Package: python3-tdb
-Version: 1.4.15-r0
-Depends: libatomic1 (>= 16.2.0), libc6 (>= 2.44+git0+a19add984c), libtdb1 (>= 1.4.15), python3
+Version: 1.4.16-r0
+Depends: libatomic1 (>= 16.2.0), libc6 (>= 2.44+git0+a19add984c), libtdb1 (>= 1.4.16), python3
 Section: libs
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b3ed58a7f179da00d033697081eaec5e
-SHA256sum: e2c6dc1b020daf5fc40f236232ffde69589700efeb5155498e6cd71aac55bc30
-Size: 9900
-Filename: python3-tdb_1.4.15-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libtdb_1.4.15.bb
+MD5Sum: fd4cdd0f06ad8f6c137b645508f124d4
+SHA256sum: f93aa62f13dae4448c0bb7161098f3eefc470523d36f5d954bae68f21a92447c
+Size: 9902
+Filename: python3-tdb_1.4.16-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libtdb_1.4.16.bb
 Description: The tdb library
 OE: libtdb
 HomePage: https://tdb.samba.org/
@@ -137564,9 +137564,9 @@ Version: 5.3.1-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 92f23c98f3e219a10b6d7263d7a55149
-SHA256sum: 0c8a88b89078f9130b3e87555cd05d3675c8bfceef03aaf8b532aaec2aca9d89
-Size: 782
+MD5Sum: 015b5df12761b09edc7573515ee48b0a
+SHA256sum: e6cf167d6f8af62c2f8df31241b8c6ec9b85dd393b0ca51fee29c1011a505cef
+Size: 780
 Filename: python3-tldextract-dbg_5.3.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-tldextract_5.3.1.bb
 Description: Accurately separates a URL's subdomain, domain, and public suffix, using the Public Suffix List (PSL). By default, this includes the public ICANN TLDs and their exceptions. You can optionally support the Public Suffix List's private domains as well. - Debugging files
@@ -137581,8 +137581,8 @@ Recommends: python3-core-dev, python3-dev, python3-filelock-dev, python3-idna-de
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d5655ac2fa82a36ac1840212253e2877
-SHA256sum: ff361e9f9ccfe6d8690e10a69c3d6639d43fa4a08d36105a0cb17ad2e3908153
+MD5Sum: d3c6586cb23c723ed71f3590f1ca78cb
+SHA256sum: ad7e2a5e178f77b0ab50ee9aba4e9bc1ce61908c64f726b93c023687d30bffdf
 Size: 844
 Filename: python3-tldextract-dev_5.3.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-tldextract_5.3.1.bb
@@ -137597,8 +137597,8 @@ Version: 5.3.1-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b5c69b505a64062172c9e8eab6aa6454
-SHA256sum: 679737196c92bd9873f6d13582b30011e77c062081250c53174893c141ff8a08
+MD5Sum: 2f842db730f2fcca0c4eec155de02f56
+SHA256sum: 82416b1f5699908754e1774739eb9e98b38fb721c71c1e9961f737572eff4324
 Size: 4854
 Filename: python3-tldextract-doc_5.3.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-tldextract_5.3.1.bb
@@ -137614,8 +137614,8 @@ Depends: python3-core, python3-filelock, python3-idna, python3-requests, python3
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 16b73728e7c39f3f8c3b5964e6a40b3d
-SHA256sum: c65b4949c3acddfd7b4bdf176e7a634475c511647a9204f6005936894a2d0125
+MD5Sum: b3df53091ab25df644e3790796e44818
+SHA256sum: 96ea1e1df803317a0535a31a36ba727c9aecd18e9fff0c3aecf0286f631d5d06
 Size: 125392
 Filename: python3-tldextract_5.3.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-tldextract_5.3.1.bb
@@ -140771,16 +140771,16 @@ License: LGPL-3.0-only
 Priority: optional
 
 Package: python3-zeroconf-dbg
-Version: 0.154.0-r0
+Version: 0.154.1-r0
 Recommends: glibc-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 92dc1d2da51bcc14fc2625698c69a7e4
-SHA256sum: bc84a5eecad96cb57b3e8ee95ef5a30915758d9df61d3486f098efa002c92d72
-Size: 105490
-Filename: python3-zeroconf-dbg_0.154.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-zeroconf_0.154.0.bb
+MD5Sum: 0b087bda68422a887c17e5773ed92dbb
+SHA256sum: 2701daa8f1f2796977001843a61de8d107920ac96ab55b640a1f83b69c8f00c2
+Size: 105756
+Filename: python3-zeroconf-dbg_0.154.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-zeroconf_0.154.1.bb
 Description: Pure Python Multicast DNS Service Discovery Library (Bonjour/Avahi compatible) - Debugging files
 OE: python3-zeroconf
 HomePage: https://github.com/jstasiak/python-zeroconf
@@ -140788,16 +140788,16 @@ License: LGPL-2.1-or-later
 Priority: optional
 
 Package: python3-zeroconf-dev
-Version: 0.154.0-r0
-Recommends: glibc-dev, python3-async-timeout-dev, python3-core-dev, python3-dev, python3-ifaddr-dev, python3-zeroconf (= 0.154.0-r0)
+Version: 0.154.1-r0
+Recommends: glibc-dev, python3-async-timeout-dev, python3-core-dev, python3-dev, python3-ifaddr-dev, python3-zeroconf (= 0.154.1-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6751f5afa22c9ffcbc2acc7f3078e3a8
-SHA256sum: 5fdd70f6b9620535aa6d437c68ea1d4bc73e9eb956e913a207692ccc5c414794
-Size: 750
-Filename: python3-zeroconf-dev_0.154.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-zeroconf_0.154.0.bb
+MD5Sum: cd6bf321a74fb094b0fcc74eedbde455
+SHA256sum: 7b3145b3a18271bbf99dd8563b3fc26a6f3b4e1a5d8f07335bc622ce0d2f7fbb
+Size: 748
+Filename: python3-zeroconf-dev_0.154.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-zeroconf_0.154.1.bb
 Description: Pure Python Multicast DNS Service Discovery Library (Bonjour/Avahi compatible) - Development files
 OE: python3-zeroconf
 HomePage: https://github.com/jstasiak/python-zeroconf
@@ -140805,16 +140805,16 @@ License: LGPL-2.1-or-later
 Priority: optional
 
 Package: python3-zeroconf
-Version: 0.154.0-r0
+Version: 0.154.1-r0
 Depends: libc6 (>= 2.44+git0+a19add984c), python3-async-timeout, python3-core, python3-ifaddr (>= 0.1.7)
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a77573528e359a6690163b4b2b391cf5
-SHA256sum: f0aef89b15004cd7f74a4c5f6eea0cfc1d3d56777fedcf9ef401d63b3f5d5850
-Size: 1228372
-Filename: python3-zeroconf_0.154.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-zeroconf_0.154.0.bb
+MD5Sum: f33993d513817beaaa3d5f1b73f9e456
+SHA256sum: c7388804f41980e377ff7204e6b8293d4251f800f89aff99ba4bdd2b46bf7349
+Size: 1245990
+Filename: python3-zeroconf_0.154.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-zeroconf_0.154.1.bb
 Description: Pure Python Multicast DNS Service Discovery Library (Bonjour/Avahi compatible)
 OE: python3-zeroconf
 HomePage: https://github.com/jstasiak/python-zeroconf
@@ -141183,14 +141183,14 @@ License: MIT
 Priority: optional
 
 Package: rapidfuzz-dbg
-Version: 3.14.6+git1008+da3e6b90+da3e6b932f-r0
+Version: 3.14.6+git1009+2d86f710+2d86f71d23-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f910bedebdaa6f8f4f026a7e2c241abd
-SHA256sum: f188405b54170ab31d674651562f638d9c40aa0dcd6f598268d38cb809d59689
+MD5Sum: 586bbee7a13401a9d63dd4a6f611f9eb
+SHA256sum: 5342724997e72c074c81f52a2cd0c737c17aa714c7a1c67942279d352bbcaae5
 Size: 654
-Filename: rapidfuzz-dbg_3.14.6+git1008+da3e6b90+da3e6b932f-r0_cortexa15hf-neon-vfpv4.ipk
+Filename: rapidfuzz-dbg_3.14.6+git1009+2d86f710+2d86f71d23-r0_cortexa15hf-neon-vfpv4.ipk
 Source: rapidfuzz.bb
 Description: rapidfuzz version 3.14.6.+git-r0 - Debugging files
 OE: rapidfuzz
@@ -141198,15 +141198,15 @@ License: MIT
 Priority: optional
 
 Package: rapidfuzz-dev
-Version: 3.14.6+git1008+da3e6b90+da3e6b932f-r0
-Recommends: python3-core-dev, python3-dev, rapidfuzz (= 3.14.6+git1008+da3e6b90+da3e6b932f-r0)
+Version: 3.14.6+git1009+2d86f710+2d86f71d23-r0
+Recommends: python3-core-dev, python3-dev, rapidfuzz (= 3.14.6+git1009+2d86f710+2d86f71d23-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: aaabe9097e9816cc33f4b9befa0a230f
-SHA256sum: 6f7895b058246e8a10f600c1f9e3b51326d105a1d63a18b2490fd78c87a9108e
+MD5Sum: 8fe9cc06eb75b9bde4c8ff7d06af6016
+SHA256sum: b2b84ff0763577741f9875356e4c53fa09f79f3b0fc3013731e81af2105621b5
 Size: 706
-Filename: rapidfuzz-dev_3.14.6+git1008+da3e6b90+da3e6b932f-r0_cortexa15hf-neon-vfpv4.ipk
+Filename: rapidfuzz-dev_3.14.6+git1009+2d86f710+2d86f71d23-r0_cortexa15hf-neon-vfpv4.ipk
 Source: rapidfuzz.bb
 Description: rapidfuzz version 3.14.6.+git-r0 - Development files
 OE: rapidfuzz
@@ -141214,15 +141214,15 @@ License: MIT
 Priority: optional
 
 Package: rapidfuzz
-Version: 3.14.6+git1008+da3e6b90+da3e6b932f-r0
+Version: 3.14.6+git1009+2d86f710+2d86f71d23-r0
 Depends: python3-core
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c2e04127ce6bda44f13a8b7b01a97cc1
-SHA256sum: a38f2f408cbb713b7999f82e782c52e79a848c23ac380bec0c6c7440cb5666c2
-Size: 111110
-Filename: rapidfuzz_3.14.6+git1008+da3e6b90+da3e6b932f-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 94a2db5d8d3566909e1b5aa2847e35c0
+SHA256sum: beed92061f4b22943dedeb5f372e7b5d2a23ca0bdefb71b5e9a6d6e3e348f621
+Size: 111262
+Filename: rapidfuzz_3.14.6+git1009+2d86f710+2d86f71d23-r0_cortexa15hf-neon-vfpv4.ipk
 Source: rapidfuzz.bb
 Description: rapidfuzz version 3.14.6.+git-r0
 OE: rapidfuzz
@@ -141983,14 +141983,14 @@ Priority: optional
 
 Package: samba-base
 Version: 4.25.2-r1
-Depends: libauth-private-samba (>= 4.25.2), libauthkrb5-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libcharset3-private-samba (>= 4.25.2), libcli-nbt-private-samba (>= 4.25.2), libcli-smb-common-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libcmdline-contexts-private-samba (>= 4.25.2), libcmdline-private-samba (>= 4.25.2), libcommon-auth-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libdcerpc-samba-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgse-private-samba (>= 4.25.2), libldbsamba-private-samba (>= 4.25.2), liblibsmb-private-samba (>= 4.25.2), libmsrpc3-private-samba (>= 4.25.2), libndr-nbt0 (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libpopt0 (>= 1.19), libreg-full-private-samba (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-cluster-support-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libserver-role-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-base-private-samba (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2)
+Depends: libauth-private-samba (>= 4.25.2), libauthkrb5-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libcharset3-private-samba (>= 4.25.2), libcli-nbt-private-samba (>= 4.25.2), libcli-smb-common-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libcmdline-contexts-private-samba (>= 4.25.2), libcmdline-private-samba (>= 4.25.2), libcommon-auth-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libdcerpc-samba-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgse-private-samba (>= 4.25.2), libldbsamba-private-samba (>= 4.25.2), liblibsmb-private-samba (>= 4.25.2), libmsrpc3-private-samba (>= 4.25.2), libndr-nbt0 (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libpopt0 (>= 1.19), libreg-full-private-samba (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-cluster-support-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libserver-role-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-base-private-samba (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2)
 Recommends: pam-pluginsmbpass, samba-auth-unix, samba-pdb-ldapsam, samba-pdb-smbpasswd, samba-pdb-tdbsam, update-rc.d, wsdd
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a1b720ebdcd6206ce684360b5b5a5a8d
-SHA256sum: 16da1639080180396887cbb86d797a0cb339991ebe304fc3dd9f35bcd3d0bc97
-Size: 173948
+MD5Sum: f356ec4d6ba1cbec5176db057991abda
+SHA256sum: 8f4055f09790aaa512477211f7cb8e718821d4a2badd646956d85ace544a82aa
+Size: 173950
 Filename: samba-base_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
 Description: samba version 4.25.2-r1
@@ -142514,12 +142514,12 @@ Priority: optional
 
 Package: samba-pdb-tdbsam
 Version: 4.25.2-r1
-Depends: libc6 (>= 2.44+git0+a19add984c), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libutil-tdb-private-samba (>= 4.25.2)
+Depends: libc6 (>= 2.44+git0+a19add984c), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libreplace-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libutil-tdb-private-samba (>= 4.25.2)
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: dc285f7a05d63b1bbc65f2e78df2a13c
-SHA256sum: 690e67f63486d0da571796cb3722b2855cc89fe0429a52604226b369446d27bd
+MD5Sum: a8eabd867d0467726378ab10a77c5b37
+SHA256sum: eef5a2b8d3e365b5e7cf5d06179749642e94795931dde6647c79017703e538ea
 Size: 13526
 Filename: samba-pdb-tdbsam_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -142600,12 +142600,12 @@ Priority: optional
 
 Package: samba-testsuite
 Version: 4.25.2-r1
-Depends: libads-private-samba (>= 4.25.2), libasn1util-private-samba (>= 4.25.2), libauth-private-samba (>= 4.25.2), libauthkrb5-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libcli-cldap-private-samba (>= 4.25.2), libcli-ldap-common-private-samba (>= 4.25.2), libcli-ldap-private-samba (>= 4.25.2), libcli-nbt-private-samba (>= 4.25.2), libcli-smb-common-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libcluster-private-samba (>= 4.25.2), libcmdline-private-samba (>= 4.25.2), libcom-err2 (>= 1.47.4), libcommon-auth-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libdcerpc-binding0 (>= 4.25.2), libdcerpc-private-samba (>= 4.25.2), libdcerpc-samba-private-samba (>= 4.25.2), libdcerpc-samba4-private-samba (>= 4.25.2), libdcerpc-server-core0 (>= 4.25.2), libdsdb-module-private-samba (>= 4.25.2), libevents-private-samba (>= 4.25.2), libflag-mapping-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgse-private-samba (>= 4.25.2), libidmap-private-samba (>= 4.25.2), libk5crypto3 (>= 1.22.3), libkrb5-3 (>= 1.22.3), libkrb5samba-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libldbsamba-private-samba (>= 4.25.2), liblibcli-lsa3-private-samba (>= 4.25.2), liblibcli-netlogon3-private-samba (>= 4.25.2), liblibsmb-private-samba (>= 4.25.2), liblibwbclient-old-private-samba (>= 4.25.2), libmessaging-private-samba (>= 4.25.2), libmessaging-send-private-samba (>= 4.25.2), libmsrpc3-private-samba (>= 4.25.2), libndr-krb5pac0 (>= 4.25.2), libndr-nbt0 (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-samba4-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libnetapi1 (>= 4.25.2), libnetif-private-samba (>= 4.25.2), libnss-info-private-samba (>= 4.25.2), libpopt0 (>= 1.19), libprinter-driver-private-samba (>= 4.25.2), libreadline8 (>= 8.3), libregistry-private-samba (>= 4.25.2), libreplace-private-samba (>= 4.25.2), librpc-server-loop-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-modules-private-samba (>= 4.25.2), libsamba-net-join-private-samba (>= 4.25.2), libsamba-net-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-security-trusts-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsamdb-common-private-samba (>= 4.25.2), libsamdb-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libserver-id-db-private-samba (>= 4.25.2), libshares-private-samba (>= 4.25.2), libsmbclient-raw-private-samba (>= 4.25.2), libsmbclient0 (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsmbpasswdparser-private-samba (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libtorture-private-samba (>= 4.25.2), libutil-reg-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2)
+Depends: libads-private-samba (>= 4.25.2), libasn1util-private-samba (>= 4.25.2), libauth-private-samba (>= 4.25.2), libauthkrb5-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libcli-cldap-private-samba (>= 4.25.2), libcli-ldap-common-private-samba (>= 4.25.2), libcli-ldap-private-samba (>= 4.25.2), libcli-nbt-private-samba (>= 4.25.2), libcli-smb-common-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libcluster-private-samba (>= 4.25.2), libcmdline-private-samba (>= 4.25.2), libcom-err2 (>= 1.47.4), libcommon-auth-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libdcerpc-binding0 (>= 4.25.2), libdcerpc-private-samba (>= 4.25.2), libdcerpc-samba-private-samba (>= 4.25.2), libdcerpc-samba4-private-samba (>= 4.25.2), libdcerpc-server-core0 (>= 4.25.2), libdsdb-module-private-samba (>= 4.25.2), libevents-private-samba (>= 4.25.2), libflag-mapping-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgse-private-samba (>= 4.25.2), libidmap-private-samba (>= 4.25.2), libk5crypto3 (>= 1.22.3), libkrb5-3 (>= 1.22.3), libkrb5samba-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libldbsamba-private-samba (>= 4.25.2), liblibcli-lsa3-private-samba (>= 4.25.2), liblibcli-netlogon3-private-samba (>= 4.25.2), liblibsmb-private-samba (>= 4.25.2), liblibwbclient-old-private-samba (>= 4.25.2), libmessaging-private-samba (>= 4.25.2), libmessaging-send-private-samba (>= 4.25.2), libmsrpc3-private-samba (>= 4.25.2), libndr-krb5pac0 (>= 4.25.2), libndr-nbt0 (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-samba4-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libnetapi1 (>= 4.25.2), libnetif-private-samba (>= 4.25.2), libnss-info-private-samba (>= 4.25.2), libpopt0 (>= 1.19), libprinter-driver-private-samba (>= 4.25.2), libreadline8 (>= 8.3), libregistry-private-samba (>= 4.25.2), libreplace-private-samba (>= 4.25.2), librpc-server-loop-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-modules-private-samba (>= 4.25.2), libsamba-net-join-private-samba (>= 4.25.2), libsamba-net-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-security-trusts-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsamdb-common-private-samba (>= 4.25.2), libsamdb-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libserver-id-db-private-samba (>= 4.25.2), libshares-private-samba (>= 4.25.2), libsmbclient-raw-private-samba (>= 4.25.2), libsmbclient0 (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsmbpasswdparser-private-samba (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libtorture-private-samba (>= 4.25.2), libutil-reg-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2)
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 27493be43bb01f9c58e9729a88f17028
-SHA256sum: eca86665643eba1f68b093099cb633ba95ecb0a7e441c79fbfc107fce94a283d
+MD5Sum: b03c70e9c1a56a8fd23b2589223190f4
+SHA256sum: 10882ebb97b50ea6fe7488e970f96988a7553ff5d759d5c0fc1f2497f13eb606
 Size: 2890042
 Filename: samba-testsuite_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -142617,14 +142617,14 @@ Priority: optional
 
 Package: samba
 Version: 4.25.2-r1
-Depends: libaddns-private-samba (>= 4.25.2), libads-private-samba (>= 4.25.2), libauth-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libcharset3-private-samba (>= 4.25.2), libcli-ldap-private-samba (>= 4.25.2), libcli-smb-common-private-samba (>= 4.25.2), libcli-spoolss-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libclidns-private-samba (>= 4.25.2), libcmdline-contexts-private-samba (>= 4.25.2), libcmdline-private-samba (>= 4.25.2), libcom-err2 (>= 1.47.4), libcommon-auth-private-samba (>= 4.25.2), libdbus-1-3 (>= 1.16.4), libdbwrap-private-samba (>= 4.25.2), libdcerpc-binding0 (>= 4.25.2), libdcerpc-samba-private-samba (>= 4.25.2), libdcerpc-server-core0 (>= 4.25.2), libflag-mapping-private-samba (>= 4.25.2), libform5 (>= 6.6), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgpo-private-samba (>= 4.25.2), libgse-private-samba (>= 4.25.2), libjansson4 (>= 2.15.1), libkrb5-3 (>= 1.22.3), libkrb5samba-private-samba (>= 4.25.2), libldb-cmdline-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libldbsamba-private-samba (>= 4.25.2), liblibcli-lsa3-private-samba (>= 4.25.2), liblibcli-netlogon3-private-samba (>= 4.25.2), liblibsmb-private-samba (>= 4.25.2), libmessages-dgm-private-samba (>= 4.25.2), libmscat-private-samba (>= 4.25.2), libmsghdr-private-samba (>= 4.25.2), libmsrpc3-private-samba (>= 4.25.2), libncurses5 (>= 6.6), libndr-krb5pac0 (>= 4.25.2), libndr-nbt0 (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-samba4-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libnet-keytab-private-samba (>= 4.25.2), libnetapi1 (>= 4.25.2), libnpa-tstream-private-samba (>= 4.25.2), libpanel5 (>= 6.6), libpopt0 (>= 1.19), libprinting-migrate-private-samba (>= 4.25.2), libreadline8 (>= 8.3), libreg-full-private-samba (>= 4.25.2), libregistry-private-samba (>= 4.25.2), libreplace-private-samba (>= 4.25.2), librpc-server-loop-private-samba (>= 4.25.2), librpc-worker-private-samba (>= 4.25.2), libsamba-cluster-support-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-security-trusts-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsamdb-common-private-samba (>= 4.25.2), libsamdb-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libserver-id-db-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-base-private-samba (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsmbldap2 (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libtinfo5 (>= 6.6), libutil-reg-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2), libxattr-tdb-private-samba (>= 4.25.2), openldap (>= 2.7.2), python3, samba-base, samba-dsdb-modules, samba-python3
+Depends: libaddns-private-samba (>= 4.25.2), libads-private-samba (>= 4.25.2), libauth-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libcharset3-private-samba (>= 4.25.2), libcli-ldap-private-samba (>= 4.25.2), libcli-smb-common-private-samba (>= 4.25.2), libcli-spoolss-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libclidns-private-samba (>= 4.25.2), libcmdline-contexts-private-samba (>= 4.25.2), libcmdline-private-samba (>= 4.25.2), libcom-err2 (>= 1.47.4), libcommon-auth-private-samba (>= 4.25.2), libdbus-1-3 (>= 1.16.4), libdbwrap-private-samba (>= 4.25.2), libdcerpc-binding0 (>= 4.25.2), libdcerpc-samba-private-samba (>= 4.25.2), libdcerpc-server-core0 (>= 4.25.2), libflag-mapping-private-samba (>= 4.25.2), libform5 (>= 6.6), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgpo-private-samba (>= 4.25.2), libgse-private-samba (>= 4.25.2), libjansson4 (>= 2.15.1), libkrb5-3 (>= 1.22.3), libkrb5samba-private-samba (>= 4.25.2), libldb-cmdline-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libldbsamba-private-samba (>= 4.25.2), liblibcli-lsa3-private-samba (>= 4.25.2), liblibcli-netlogon3-private-samba (>= 4.25.2), liblibsmb-private-samba (>= 4.25.2), libmessages-dgm-private-samba (>= 4.25.2), libmscat-private-samba (>= 4.25.2), libmsghdr-private-samba (>= 4.25.2), libmsrpc3-private-samba (>= 4.25.2), libncurses5 (>= 6.6), libndr-krb5pac0 (>= 4.25.2), libndr-nbt0 (>= 4.25.2), libndr-samba-private-samba (>= 4.25.2), libndr-samba4-private-samba (>= 4.25.2), libndr-standard0 (>= 4.25.2), libndr6 (>= 4.25.2), libnet-keytab-private-samba (>= 4.25.2), libnetapi1 (>= 4.25.2), libnpa-tstream-private-samba (>= 4.25.2), libpanel5 (>= 6.6), libpopt0 (>= 1.19), libprinting-migrate-private-samba (>= 4.25.2), libreadline8 (>= 8.3), libreg-full-private-samba (>= 4.25.2), libregistry-private-samba (>= 4.25.2), libreplace-private-samba (>= 4.25.2), librpc-server-loop-private-samba (>= 4.25.2), librpc-worker-private-samba (>= 4.25.2), libsamba-cluster-support-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-security-trusts-private-samba (>= 4.25.2), libsamba-sockets-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsamdb-common-private-samba (>= 4.25.2), libsamdb-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libserver-id-db-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbd-base-private-samba (>= 4.25.2), libsmbd-shim-private-samba (>= 4.25.2), libsmbldap2 (>= 4.25.2), libsocket-blocking-private-samba (>= 4.25.2), libsys-rw-private-samba (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb-wrap-private-samba (>= 4.25.2), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libtime-basic-private-samba (>= 4.25.2), libtinfo5 (>= 6.6), libutil-reg-private-samba (>= 4.25.2), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2), libxattr-tdb-private-samba (>= 4.25.2), openldap (>= 2.7.2), python3, samba-base, samba-dsdb-modules, samba-python3
 Provides: pam-pluginsmbpass
 Conflicts: libldb
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: f14c7126e2fe5eba0cf55f28943405e8
-SHA256sum: 1125accd4d336dc8f661129fa1f6c133fc0bb6ec3359484f64a548912b0828bb
+MD5Sum: 26163221d8158e9234b0c33d6274a00b
+SHA256sum: 646aa77352edb6b17a0e7ea804fd662492a69dc2e3f1c27013c6387beb1fd3e2
 Size: 1759032
 Filename: samba_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
@@ -146354,16 +146354,16 @@ License: BSD-3-Clause
 Priority: optional
 
 Package: tdb-tools
-Version: 1.4.15-r0
-Depends: libc6 (>= 2.44+git0+a19add984c), libtdb1 (>= 1.4.15)
+Version: 1.4.16-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libtdb1 (>= 1.4.16)
 Section: libs
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1641300cdebff844704db0eef3a3c1ff
-SHA256sum: 17f15c804882570e8fda880c36d3463bda09ebf4a3ef868e1053d472b2b9d2e4
-Size: 16578
-Filename: tdb-tools_1.4.15-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libtdb_1.4.15.bb
+MD5Sum: 9e4cd231a38e6b94ac33a0e6d626556e
+SHA256sum: 88f27ad60e6aab2b12b829b86ff8fadcc47fcf9a7d17fef3b80219394d1f42ef
+Size: 16650
+Filename: tdb-tools_1.4.16-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libtdb_1.4.16.bb
 Description: The tdb library
 OE: libtdb
 HomePage: https://tdb.samba.org/
@@ -146438,16 +146438,16 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: tmux-dbg
-Version: 3.8-r0
+Version: 3.8a-r0
 Recommends: glibc-dbg, libevent-core-dbg, ncurses-libtinfo-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: dcdbde7493a1e51a4db2c85fb9108878
-SHA256sum: 0e1a8da9351706fd394ee9d445530dd7ab9beb17d583cdc9aa3ca94862e9aeea
-Size: 2185726
-Filename: tmux-dbg_3.8-r0_cortexa15hf-neon-vfpv4.ipk
-Source: tmux_3.8.bb
+MD5Sum: adc26de9a2c465816110a0674ad38636
+SHA256sum: e80411539c88dad93ce65e66f4b2ad8db1f638fd4bb7424d539c8c80618f2baa
+Size: 2185196
+Filename: tmux-dbg_3.8a-r0_cortexa15hf-neon-vfpv4.ipk
+Source: tmux_3.8a.bb
 Description: Terminal multiplexer - Debugging files
 OE: tmux
 HomePage: https://github.com/tmux/tmux/wiki
@@ -146455,16 +146455,16 @@ License: ISC
 Priority: optional
 
 Package: tmux-dev
-Version: 3.8-r0
-Recommends: glibc-dev, libevent-core-dev, libevent-dev, ncurses-dev, ncurses-libtinfo-dev, tmux (= 3.8-r0)
+Version: 3.8a-r0
+Recommends: glibc-dev, libevent-core-dev, libevent-dev, ncurses-dev, ncurses-libtinfo-dev, tmux (= 3.8a-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: cc9d4d4543153f617a14e6c22488655b
-SHA256sum: f3b44507f41c75e9010362f7545918c9e27afa1e36dceb1d8d2a628892c26bb3
+MD5Sum: df2e8605af729d3e67697c083a308ab5
+SHA256sum: 81b01aebb221f4d22cfb1c4bb3dd60c8b35a374100994a40bd4fde147c2c6b24
 Size: 678
-Filename: tmux-dev_3.8-r0_cortexa15hf-neon-vfpv4.ipk
-Source: tmux_3.8.bb
+Filename: tmux-dev_3.8a-r0_cortexa15hf-neon-vfpv4.ipk
+Source: tmux_3.8a.bb
 Description: Terminal multiplexer - Development files
 OE: tmux
 HomePage: https://github.com/tmux/tmux/wiki
@@ -146472,15 +146472,15 @@ License: ISC
 Priority: optional
 
 Package: tmux-doc
-Version: 3.8-r0
+Version: 3.8a-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 343b06c2f14d3ddc8c2405d4b24be000
-SHA256sum: 7f0f9101a17ef2377d90f24698c9e07708fd895183516c300eac35c6c8c1c8e6
-Size: 64168
-Filename: tmux-doc_3.8-r0_cortexa15hf-neon-vfpv4.ipk
-Source: tmux_3.8.bb
+MD5Sum: cfd24042152da8ac3d9ef97dac4ec44a
+SHA256sum: cde4b361d9b77d5a53dca5ea8baa045f836ca43579f40d0b22729120423029c6
+Size: 64172
+Filename: tmux-doc_3.8a-r0_cortexa15hf-neon-vfpv4.ipk
+Source: tmux_3.8a.bb
 Description: Terminal multiplexer - Documentation files
 OE: tmux
 HomePage: https://github.com/tmux/tmux/wiki
@@ -146488,16 +146488,16 @@ License: ISC
 Priority: optional
 
 Package: tmux
-Version: 3.8-r0
+Version: 3.8a-r0
 Depends: libc6 (>= 2.44+git0+a19add984c), libevent-core-2.1-7 (>= 2.1.13), libtinfo5 (>= 6.6)
 Section: console/utils
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 27f7736732ee58febf5796d39a341c62
-SHA256sum: 38bf7949eb61c453326490a8110b03b897368659640c07976bd383534071cbc8
-Size: 427778
-Filename: tmux_3.8-r0_cortexa15hf-neon-vfpv4.ipk
-Source: tmux_3.8.bb
+MD5Sum: aa0f87cdbee807c22c851c04c2fc38e4
+SHA256sum: 60d2e82ed921e4609019a2858bfd83c7e99daf4c117b97b98e8a6c2da516d143
+Size: 428670
+Filename: tmux_3.8a-r0_cortexa15hf-neon-vfpv4.ipk
+Source: tmux_3.8a.bb
 Description: Terminal multiplexer
 OE: tmux
 HomePage: https://github.com/tmux/tmux/wiki
@@ -146505,101 +146505,101 @@ License: ISC
 Priority: optional
 
 Package: transmission-client
-Version: 4.1.4-r0
+Version: 4.1.5-r0
 Depends: libc6 (>= 2.44+git0+a19add984c), libcrypto4 (>= 4.1.1), libcurl4 (>= 8.23.0), libevent-2.1-7 (>= 2.1.13), libgcc1 (>= 16.2.0), libpsl5 (>= 0.23.3), libssl4 (>= 4.1.1), libstdc++6 (>= 16.2.0)
 Section: network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 00bc50a2f76f3af9c872b21aa326a6f4
-SHA256sum: 197e496bbf9e0e35d068023788d7a8e3c8c809931e1d260d130a24cfcfd860d7
-Size: 1682426
-Filename: transmission-client_4.1.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: transmission_4.1.4.bb
-Description: transmission version 4.1.4-r0
+MD5Sum: 2464204a4b94d98715b4c958d01480dd
+SHA256sum: f6a9705dda21c3fccb086c77c7107b5552751bd0bd7a4682efc73446741f4923
+Size: 1681242
+Filename: transmission-client_4.1.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: transmission_4.1.5.bb
+Description: transmission version 4.1.5-r0
 OE: transmission
 HomePage: https://transmissionbt.com/
 License: GPL-2.0-only AND MIT
 Priority: optional
 
 Package: transmission-dbg
-Version: 4.1.4-r0
+Version: 4.1.5-r0
 Recommends: glibc-dbg, libcrypto-dbg, libcurl-dbg, libevent-dbg, libgcc-dbg, libpsl-dbg, libssl-dbg, libstdc++-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a4a7020af77f211b3150f4d5329d0b6f
-SHA256sum: 5f1f81eb3e5056695a896f64689105e1f9f4b126bb01fff8bb784db15117a5a3
-Size: 111662978
-Filename: transmission-dbg_4.1.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: transmission_4.1.4.bb
-Description: transmission version 4.1.4-r0 - Debugging files
+MD5Sum: 30c75669a49544e35d0179e6d255049d
+SHA256sum: 4ec6872e8beac1071cf4a2901e46e09e8b8d386584dddc5d2f8021127b2d6578
+Size: 111819804
+Filename: transmission-dbg_4.1.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: transmission_4.1.5.bb
+Description: transmission version 4.1.5-r0 - Debugging files
 OE: transmission
 HomePage: https://transmissionbt.com/
 License: GPL-2.0-only AND MIT
 Priority: optional
 
 Package: transmission-dev
-Version: 4.1.4-r0
-Recommends: curl-dev, desktop-file-utils-dev, glibc-dev, gnutls-dev, initscripts-dev, libcrypto-dev, libcurl-dev, libevent-dev, libgcc-dev, libpsl-dev, libssl-dev, libstdc++-dev, libtool-dev, openssl-dev, transmission (= 4.1.4-r0), update-rc.d-dev
+Version: 4.1.5-r0
+Recommends: curl-dev, desktop-file-utils-dev, glibc-dev, gnutls-dev, initscripts-dev, libcrypto-dev, libcurl-dev, libevent-dev, libgcc-dev, libpsl-dev, libssl-dev, libstdc++-dev, libtool-dev, openssl-dev, transmission (= 4.1.5-r0), update-rc.d-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b6bd8de775f90f136145f755b8d021b7
-SHA256sum: 3f0acb0b76dc76964ff45d772ac557ad50097abc6f0503868bbce5466691ef0a
+MD5Sum: d7eaaf432171a7211993009da560adf3
+SHA256sum: 774d92f534ee5768b75254ae2222e30b679d81221b294c5983a6782b10278f80
 Size: 766
-Filename: transmission-dev_4.1.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: transmission_4.1.4.bb
-Description: transmission version 4.1.4-r0 - Development files
+Filename: transmission-dev_4.1.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: transmission_4.1.5.bb
+Description: transmission version 4.1.5-r0 - Development files
 OE: transmission
 HomePage: https://transmissionbt.com/
 License: GPL-2.0-only AND MIT
 Priority: optional
 
 Package: transmission-doc
-Version: 4.1.4-r0
+Version: 4.1.5-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 00e542770cb68d9f7a40c1790d5cd175
-SHA256sum: 8a1701e068cc7fa12f54cdaeed8aecfbb71a97509384d88d5391463aec8f6012
-Size: 110266
-Filename: transmission-doc_4.1.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: transmission_4.1.4.bb
-Description: transmission version 4.1.4-r0 - Documentation files
+MD5Sum: cf82bd50a836fbffd55a448313e16c08
+SHA256sum: 380dbaf3f75863a51c706e668ae80a370df3b2552fd6059833dc5ed91b1e5abf
+Size: 112008
+Filename: transmission-doc_4.1.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: transmission_4.1.5.bb
+Description: transmission version 4.1.5-r0 - Documentation files
 OE: transmission
 HomePage: https://transmissionbt.com/
 License: GPL-2.0-only AND MIT
 Priority: optional
 
 Package: transmission-web
-Version: 4.1.4-r0
+Version: 4.1.5-r0
 Depends: transmission
 Section: network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c52af6f2813cfd1e22af3bf4094b4553
-SHA256sum: 5ab4f16d827ac2817edbe0c064f5f293f90031b98bac2599a6f61c6becbc31dc
-Size: 66232
-Filename: transmission-web_4.1.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: transmission_4.1.4.bb
-Description: transmission version 4.1.4-r0
+MD5Sum: 70610415c66e3f0f0fc02b158ef429f2
+SHA256sum: 3fcb5342694818118bc30ebe469a3f800ad2108e509e467c4607c3b89a54b8fa
+Size: 66206
+Filename: transmission-web_4.1.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: transmission_4.1.5.bb
+Description: transmission version 4.1.5-r0
 OE: transmission
 HomePage: https://transmissionbt.com/
 License: GPL-2.0-only AND MIT
 Priority: optional
 
 Package: transmission
-Version: 4.1.4-r0
+Version: 4.1.5-r0
 Depends: libc6 (>= 2.44+git0+a19add984c), libcrypto4 (>= 4.1.1), libcurl4 (>= 8.23.0), libevent-2.1-7 (>= 2.1.13), libgcc1 (>= 16.2.0), libpsl5 (>= 0.23.3), libssl4 (>= 4.1.1), libstdc++6 (>= 16.2.0)
 Section: network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8c07fc596baaec5c797c71bdb3897c4b
-SHA256sum: 92ffb2402c20890fe693168a9339d8876d2345f85f23418d555fb4a7c3f98888
-Size: 732970
-Filename: transmission_4.1.4-r0_cortexa15hf-neon-vfpv4.ipk
-Source: transmission_4.1.4.bb
-Description: transmission version 4.1.4-r0
+MD5Sum: 999d49b4d698c855a1b3ba35c1207941
+SHA256sum: b80c92d02c9d8404865fbfe2f582fb0fc3b7f58f54c018da761d65aba5e020c3
+Size: 733376
+Filename: transmission_4.1.5-r0_cortexa15hf-neon-vfpv4.ipk
+Source: transmission_4.1.5.bb
+Description: transmission version 4.1.5-r0
 OE: transmission
 HomePage: https://transmissionbt.com/
 License: GPL-2.0-only AND MIT
@@ -151285,12 +151285,12 @@ Priority: optional
 
 Package: winbind
 Version: 4.25.2-r1
-Depends: libads-private-samba (>= 4.25.2), libauthkrb5-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libcli-ldap-common-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libcmdline-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgse-private-samba (>= 4.25.2), libidmap-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libnss-info-private-samba (>= 4.25.2), libpopt0 (>= 1.19), libreplace-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbldap2 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.15), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2), openldap (>= 2.7.2)
+Depends: libads-private-samba (>= 4.25.2), libauthkrb5-private-samba (>= 4.25.2), libc6 (>= 2.44+git0+a19add984c), libcli-ldap-common-private-samba (>= 4.25.2), libcliauth-private-samba (>= 4.25.2), libcmdline-private-samba (>= 4.25.2), libdbwrap-private-samba (>= 4.25.2), libgenrand-private-samba (>= 4.25.2), libgensec-private-samba (>= 4.25.2), libgnutls30 (>= 3.8.14), libgse-private-samba (>= 4.25.2), libidmap-private-samba (>= 4.25.2), libldb-private-samba (>= 4.25.2), libnss-info-private-samba (>= 4.25.2), libpopt0 (>= 1.19), libreplace-private-samba (>= 4.25.2), libsamba-credentials-private-samba (>= 4.25.2), libsamba-debug-private-samba (>= 4.25.2), libsamba-errors1 (>= 4.25.2), libsamba-hostconfig-private-samba (>= 4.25.2), libsamba-passdb0 (>= 4.25.2), libsamba-security-private-samba (>= 4.25.2), libsamba-util0 (>= 4.25.2), libsamba3-util-private-samba (>= 4.25.2), libsecrets3-private-samba (>= 4.25.2), libsmbconf0 (>= 4.25.2), libsmbldap2 (>= 4.25.2), libtalloc2 (>= 2.5.0), libtdb1 (>= 1.4.16), libtevent-util-private-samba (>= 4.25.2), libtevent0 (>= 0.17.4), libutil-tdb-private-samba (>= 4.25.2), libwbclient0 (>= 4.25.2), openldap (>= 2.7.2)
 Section: console/network
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3d99058ab5e4486a0244c7b712b51e9c
-SHA256sum: c6ffb3fa82f15009c7b4027a8514b5326e068592766a90aaad705a2ebc5eb3e8
+MD5Sum: f0e608bdaee15b9133e8570911c2e144
+SHA256sum: ebfc1cf6564ecea200691b9eec221332c2ed0974cb2fb2a9587af8ce7ff6e293
 Size: 104912
 Filename: winbind_4.25.2-r1_cortexa15hf-neon-vfpv4.ipk
 Source: samba_4.25.2.bb
