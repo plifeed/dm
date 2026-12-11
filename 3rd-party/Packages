@@ -749,22 +749,6 @@ OE: enigma2-plugin-skins-fullhdglass
 License: open
 Priority: optional
 
-Package: enigma2-plugin-skins-madmax-impossible
-Version: 3.4
-Depends: enigma2-plugin-extensions-oaweather
-Section: skins
-Architecture: all
-Maintainer: madhouse
-MD5Sum: 213a313d1e104c70e99c84bf52286621
-SHA256sum: c3506a3d6fc1a1dbd3496a02f6095ef3615fa5ebd69e945b670531f43c43571a
-Size: 6267264
-Filename: enigma2-plugin-skins-madmax-impossible_3.4_all.ipk
-Source: enigma2-plugin-skins-madmax-impossible.bb
-Description: Skin - MadMax Impossible FHD
-OE: enigma2-plugin-skins-madmax-impossible
-License: open
-Priority: optional
-
 Package: enigma2-plugin-skins-luka-fhd
 Version: 2.0-r1
 Depends: enigma2-plugin-extensions-bitrate, python3-pillow, gettext
@@ -781,6 +765,22 @@ Description: Skin - Luka FHD
 OE: enigma2-plugin-skins-luka-fhd
 License: GPLv2+
 Priority: required
+
+Package: enigma2-plugin-skins-madmax-impossible
+Version: 3.4.1
+Depends: enigma2-plugin-extensions-oaweather
+Section: skins
+Architecture: all
+Maintainer: madhouse
+MD5Sum: 6b91136f21ae75c2282b0a0b38b7b064
+SHA256sum: 2636fd9f64e23b3e9c7873becc7ba4b6d9f18406ea94e54127d083ae724ef827
+Size: 6264802
+Filename: enigma2-plugin-skins-madmax-impossible_3.4.1_all.ipk
+Source: enigma2-plugin-skins-madmax-impossible.bb
+Description: Skin - MadMax Impossible FHD
+OE: enigma2-plugin-skins-madmax-impossible
+License: open
+Priority: optional
 
 Package: enigma2-plugin-skins-maxi-fhd-pli
 Version: 1.0
