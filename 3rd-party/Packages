@@ -1141,41 +1141,55 @@ OE: ffmpeg
 License: GPL-2.0-or-later
 Priority: optional
 
-Package: nodejs
-Version: 24.22.1-r0
-Description: nodejs version 24.22.1-r0
- nodeJS Evented I/O for V8 JavaScript
-Section: base
-Priority: optional
-Maintainer: nodejs
-License: Apache-2.0 AND Artistic-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BlueOak-1.0.0 AND ISC AND MIT
+Package: nodejs-doc
+Version: 26.15.0-r0
+Section: doc
 Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b1d392f6d9c8ba69c7c579b189b5ac48
+SHA256sum: 7f21cbafca747df57aecc59be783822d12c5be3df4a1b5c57b3c6623cb3e4e15
+Size: 43726
+Filename: nodejs-doc_26.15.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: nodejs_26.15.0.bb
+Description: nodejs version 26.15.0-r0 - Documentation files
 OE: nodejs
-Homepage: http://nodejs.org
-Depends: brotli (>= 1.2.1), libc6 (>= 2.44), libcares2 (>= 1.34.9), libcrypto4 (>= 4.1.0), libgcc1 (>= 16.2.0), libicui18n79 (>= 79.1), libicuuc79 (>= 79.1), libssl4 (>= 4.1.0), libstdc++6 (>= 16.2.0), libz1 (>= 1.3.2)
-Source: nodejs_24.22.1.bb
-Filename: nodejs_24.22.1-r0_cortexa15hf-neon-vfpv4.ipk
-Size: 12016500
-MD5Sum: 02d5cd69f7066156d4eed11dc16013c4
-SHA256sum: 9b807e4c1e0d0b0adffb5887694cfac7c78f78f264557dbb70abd1204382ee6d
+HomePage: http://nodejs.org
+License: Apache-2.0 AND Artistic-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BlueOak-1.0.0 AND ISC AND MIT
+Priority: optional
 
 Package: nodejs-npm
-Version: 24.22.1-r0
-Description: nodejs version 24.22.1-r0
- nodeJS Evented I/O for V8 JavaScript
-Section: base
-Priority: optional
-Maintainer: nodejs
-License: Apache-2.0 AND Artistic-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BlueOak-1.0.0 AND ISC AND MIT
-Architecture: cortexa15hf-neon-vfpv4
-OE: nodejs
-Homepage: http://nodejs.org
+Version: 26.15.0-r0
 Depends: bash, python3-core, python3-datetime, python3-misc, python3-multiprocessing, python3-shell
-Source: nodejs_24.22.1.bb
-Filename: nodejs-npm_24.22.1-r0_cortexa15hf-neon-vfpv4.ipk
-Size: 2656274
-MD5Sum: 77337bf14a987bd845600634978079ff
-SHA256sum: 7627e0d40ebd01deb0d1bc3c2018fd301df917a0f7bd64b811deffdd56df31b6
+Section: base
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 0b98719e5e5311497274e666d29e6b6f
+SHA256sum: 9199d9567831378a2af88cdea4612aaaffa02a99ef1717313842c96f601e9f09
+Size: 2541704
+Filename: nodejs-npm_26.15.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: nodejs_26.15.0.bb
+Description: nodejs version 26.15.0-r0
+OE: nodejs
+HomePage: http://nodejs.org
+License: Apache-2.0 AND Artistic-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BlueOak-1.0.0 AND ISC AND MIT
+Priority: optional
+
+Package: nodejs
+Version: 26.15.0-r0
+Depends: brotli (>= 1.2.1), libc6 (>= 2.44), libcares2 (>= 1.34.9), libcrypto4 (>= 4.1.1), libgcc1 (>= 16.2.0), libicui18n79 (>= 79.1), libicuuc79 (>= 79.1), libssl4 (>= 4.1.1), libstdc++6 (>= 16.2.0), libz1 (>= 1.4)
+Section: base
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 24d798dea384008d9a6ad36293bce19e
+SHA256sum: d34f663f4cc1959470f0fcae4f4ac675556f7a6fd04fc8a79f756414db846b72
+Size: 14636676
+Filename: nodejs_26.15.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: nodejs_26.15.0.bb
+Description: nodejs version 26.15.0-r0
+OE: nodejs
+HomePage: http://nodejs.org
+License: Apache-2.0 AND Artistic-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BlueOak-1.0.0 AND ISC AND MIT
+Priority: optional
 
 Package: python3-rapidfuzz
 Version: 3.11.0
