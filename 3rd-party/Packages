@@ -897,7 +897,7 @@ Priority: optional
 
 Package: enigma2-plugin-softcams-cccam-2.3.9
 Version: 2.3.9-r1
-Depends: glibc, libstdc++
+Depends: glibc, libstdc++, softcam-support
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: open
@@ -914,7 +914,7 @@ Priority: optional
 
 Package: enigma2-plugin-softcams-gbox-811l
 Version: 811l-r0
-Depends: glibc, libgcc
+Depends: glibc, libgcc, softcam-support
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: open
@@ -945,34 +945,61 @@ OE: enigma2-plugin-softcams-mgcamd-1.46
 License: LicenseRef-Proprietary
 Priority: optional
 
-Package: enigma2-plugin-softcams-oscam-smod
-Version: 1.20+git2389+01bc9cd0+01bc9cdbdc-r4
-Depends: glibc, libcrypto, libdvbcsa, libssl, libusb1, pcsc-lite-lib
-Provides: oscam-smod
-Replaces: oscam-smod-ipv4only
-Conflicts: oscam-smod-ipv4only
+Package: enigma2-plugin-softcams-oscam-master
+Version: 12014-git10935+b305e730+b305e7389e-r5
+Description: OSCam-master 12014-git10935+b305e730+b305e7389e (IPv6/IPv4 Dual-Stack support)
+ OSCam Open Source Softcam
+ - latest master
+ - IPv6 support
+ This version can connect to servers using IPv6 and/or IPv4.
 Section: base
+Priority: optional
+Maintainer: openATV
+License: GPL-3.0-only
 Architecture: cortexa15hf-neon-vfpv4
-Maintainer: smod
-MD5Sum: 8779a043f9cfaab663d2e6e8c78d63e3
-SHA256sum: c13f7a1f42a0f22a3dd14d0a35928a0e7337520d653f05eed41900e8bfcbfeba
-Size: 743132
-Filename: enigma2-plugin-softcams-oscam-smod_1.20+git2389+01bc9cd0+01bc9cdbdc-r4_cortexa15hf-neon-vfpv4.ipk
-Source: enigma2-plugin-softcams-oscam-smod.bb
-Description: OSCam-smod softcam (IPv6/IPv4 Dual-Stack support)
+OE: enigma2-plugin-softcams-oscam-master
+Homepage: https://www.opena.tv
+Depends: libdvbcsa, libusb1, pcsc-lite, pcsc-tools, softcam-support
+Recommends: dmxcsa
+Provides: oscam-master
+Replaces: oscam-master-ipv4only
+Conflicts: oscam-master-ipv4only
+Source: enigma2-plugin-softcams-oscam-master.bb
+Filename: enigma2-plugin-softcams-oscam-master_12014-git10935+b305e730+b305e7389e-r5_cortexa15hf-neon-vfpv4.ipk
+Size: 578908
+MD5Sum: 671d86a0f060ed465bd89622bec2e09e
+SHA256sum: caf5078f28592ba1973233b7e53aaae89f474f92ffa143ba09c5981ae78d8648
+
+Package: enigma2-plugin-softcams-oscam-smod
+Version: 1.20+git2389+01bc9cd0+01bc9cdbdc-r5
+Description: OSCam-smod 1.20+git2389+01bc9cd0+01bc9cdbdc (IPv6/IPv4 Dual-Stack support)
  Combining the benefits of
  - latest trunk
  - modern interface
  - emu support
  - IPv6 support
  This version can connect to servers using IPv6 and/or IPv4.
-OE: enigma2-plugin-softcams-oscam-smod
-License: GPL-3.0-only
+Section: base
 Priority: optional
+Maintainer: smod
+License: GPL-3.0-only
+Architecture: cortexa15hf-neon-vfpv4
+OE: enigma2-plugin-softcams-oscam-smod
+Homepage: https://www.opena.tv
+Depends: glibc, libcrypto, libdvbcsa, libssl, libusb1, pcsc-lite-lib, softcam-support
+Recommends: dmxcsa
+Provides: oscam-smod
+Replaces: oscam-smod-ipv4only
+Conflicts: oscam-smod-ipv4only
+Source: enigma2-plugin-softcams-oscam-smod.bb
+Filename: enigma2-plugin-softcams-oscam-smod_1.20+git2389+01bc9cd0+01bc9cdbdc-r5_cortexa15hf-neon-vfpv4.ipk
+Size: 743152
+MD5Sum: 1a66f376f0c41b2994871fe7ad929868
+SHA256sum: 70cc4070d889ae68a99755376db7baa4f0759c1aa0efbe408346e41402d41ea1
 
 Package: enigma2-plugin-softcams-wicardd-1.19
 Version: 1.19-r1
-Depends: glibc, libgcc
+Depends: glibc, libgcc, softcam-support
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: open
