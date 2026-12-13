@@ -747,14 +747,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-bouquetmakerxtream-dbg
-Version: 1.84-20261212-r0
+Version: 1.84-20261212-git236+d5019ed0+d5019ed612-r6
 Section: devel
 Architecture: all
 Maintainer: kiddac
-MD5Sum: 3d822c7cf1b4c3c4e10106ff7819e294
-SHA256sum: 5291333cfad0d5482d35f1fbb9ef2fa6bddb4d44abfb7e2212dc0a6442572892
-Size: 616
-Filename: enigma2-plugin-extensions-bouquetmakerxtream-dbg_1.84-20261212-r0_all.ipk
+MD5Sum: 63836f453773b02ec18236fc83c73773
+SHA256sum: d704d2762ac38ad479696a89ee455678b98e805f0777951bdcfb06d0e7760c88
+Size: 632
+Filename: enigma2-plugin-extensions-bouquetmakerxtream-dbg_1.84-20261212-git236+d5019ed0+d5019ed612-r6_all.ipk
 Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
 Description: IPTV bouquet maker - Debugging files
 OE: enigma2-plugin-extensions-bouquetmakerxtream
@@ -763,15 +763,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-bouquetmakerxtream-dev
-Version: 1.84-20261212-r0
-Recommends: enigma2-plugin-extensions-bouquetmakerxtream (= 1.84-20261212-r0), python3-dev, python3-pillow-dev, python3-requests-dev
+Version: 1.84-20261212-git236+d5019ed0+d5019ed612-r6
+Recommends: enigma2-plugin-extensions-bouquetmakerxtream (= 1.84-20261212-git236+d5019ed0+d5019ed612-r6)
 Section: devel
 Architecture: all
 Maintainer: kiddac
-MD5Sum: 948ef7e96725b8a8559fa12f0ecb830b
-SHA256sum: 69bc21ab026501fce897214a11ce849bdb15805090f2e52eb4761d46ab66bc1c
-Size: 676
-Filename: enigma2-plugin-extensions-bouquetmakerxtream-dev_1.84-20261212-r0_all.ipk
+MD5Sum: 0031ce79a8f05f5b767b5d0277272eb0
+SHA256sum: 2696c84dd9eca6e48061768dae45cec9c5edcbced1478c087289856a848b2247
+Size: 670
+Filename: enigma2-plugin-extensions-bouquetmakerxtream-dev_1.84-20261212-git236+d5019ed0+d5019ed612-r6_all.ipk
 Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
 Description: IPTV bouquet maker - Development files
 OE: enigma2-plugin-extensions-bouquetmakerxtream
@@ -779,16 +779,31 @@ HomePage: https://github.com/kiddac/Bouquet_Maker_Xtream
 License: GPL-2.0-or-later
 Priority: optional
 
+Package: enigma2-plugin-extensions-bouquetmakerxtream-src
+Version: 1.84-20261212-git236+d5019ed0+d5019ed612-r6
+Section: devel
+Architecture: all
+Maintainer: kiddac
+MD5Sum: 6d40385e8302a251b5cc44871f422abf
+SHA256sum: 204f76e9199e14aa56fa8af9f7c42cbb2037a30db80e1e8ea768dec1b6a89eb2
+Size: 69762
+Filename: enigma2-plugin-extensions-bouquetmakerxtream-src_1.84-20261212-git236+d5019ed0+d5019ed612-r6_all.ipk
+Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
+Description: IPTV bouquet maker - Source files
+OE: enigma2-plugin-extensions-bouquetmakerxtream
+HomePage: https://github.com/kiddac/Bouquet_Maker_Xtream
+License: GPL-2.0-or-later
+Priority: optional
+
 Package: enigma2-plugin-extensions-bouquetmakerxtream
-Version: 1.84-20261212-r0
-Depends: python3, python3-pillow, python3-requests
+Version: 1.84-20261212-git236+d5019ed0+d5019ed612-r6
 Section: base
 Architecture: all
 Maintainer: kiddac
-MD5Sum: e0cef91bdd34ee6f809b6a71209202b1
-SHA256sum: 15f10142eee2571c11767b60d2258e13dd4dfd2c74778f1feb5d9302934ffb65
-Size: 4116192
-Filename: enigma2-plugin-extensions-bouquetmakerxtream_1.84-20261212-r0_all.ipk
+MD5Sum: e648b01bfb07bd050e0e2818c4505e97
+SHA256sum: 24c66e281e318def7bd89126e0fe2cc338bd257b2b74b1c89733d6da6688b111
+Size: 4238816
+Filename: enigma2-plugin-extensions-bouquetmakerxtream_1.84-20261212-git236+d5019ed0+d5019ed612-r6_all.ipk
 Source: enigma2-plugin-extensions-bouquetmakerxtream.bb
 Description: IPTV bouquet maker
 OE: enigma2-plugin-extensions-bouquetmakerxtream
@@ -11240,14 +11255,14 @@ License: Bitstream-Vera
 Priority: optional
 
 Package: tuxbox-common-dbg
-Version: 2+git1615+2a94c6c0+2a94c6c8e5-3
+Version: 2+git1616+d3f53f50+d3f53f57e2-3
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: b72bb76a18c3be4fb148628f731d483a
-SHA256sum: 2cca2cc7961b555b67500a39f089e13db5be151d13e64c783c9714db4d7c2e2d
+MD5Sum: 5a6146c7674b2ff1e447bb789894c3e9
+SHA256sum: 8214bfe39a9ab664f18bac34a492219f35ec2d6722387fb8a8df2116b0538298
 Size: 568
-Filename: tuxbox-common-dbg_2+git1615+2a94c6c0+2a94c6c8e5-3_all.ipk
+Filename: tuxbox-common-dbg_2+git1616+d3f53f50+d3f53f57e2-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Debugging files
 OE: tuxbox-common
@@ -11255,15 +11270,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common-dev
-Version: 2+git1615+2a94c6c0+2a94c6c8e5-3
-Recommends: tuxbox-common (>= 2+git1615+2a94c6c0+2a94c6c8e5-3), tuxbox-common (<< 2+git1615+2a94c6c0+2a94c6c8e5-3.0), xz-dev
+Version: 2+git1616+d3f53f50+d3f53f57e2-3
+Recommends: tuxbox-common (>= 2+git1616+d3f53f50+d3f53f57e2-3), tuxbox-common (<< 2+git1616+d3f53f50+d3f53f57e2-3.0), xz-dev
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: 5df1e0042c72ab20811c5a81e9064b57
-SHA256sum: c850128e0af2748deabe98e2a0235e6721e8bd0d11588ba45cd0459c137b3e57
-Size: 622
-Filename: tuxbox-common-dev_2+git1615+2a94c6c0+2a94c6c8e5-3_all.ipk
+MD5Sum: 1c2f4370820d0c57f3acdd6b7b7459d7
+SHA256sum: fa19d9a5d1508ea5d1f6195d239ee871d76835b01149534235270a1fdc602d24
+Size: 620
+Filename: tuxbox-common-dev_2+git1616+d3f53f50+d3f53f57e2-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Development files
 OE: tuxbox-common
@@ -11271,15 +11286,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common
-Version: 2+git1615+2a94c6c0+2a94c6c8e5-3
+Version: 2+git1616+d3f53f50+d3f53f57e2-3
 Depends: xz
 Section: base
 Architecture: all
 Maintainer: PLi team
-MD5Sum: ec8ae36cf7a09bdd103559631f7c63c8
-SHA256sum: 6d65900ef7fc887ef1807e7582b0afaaf53cd60606b742454be9525578e97747
-Size: 69234
-Filename: tuxbox-common_2+git1615+2a94c6c0+2a94c6c8e5-3_all.ipk
+MD5Sum: 7b22be172179268464c79d5ea905d2b6
+SHA256sum: 0166fb69a422ceb0073c36637865ec680d2bb69e6d769975055ba4e81ada68de
+Size: 69236
+Filename: tuxbox-common_2+git1616+d3f53f50+d3f53f57e2-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3
 OE: tuxbox-common
