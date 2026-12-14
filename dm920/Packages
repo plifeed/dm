@@ -393,15 +393,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-dbg
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Recommends: freetype-dbg, fribidi-dbg, giflib-dbg, glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, libavahi-client-dbg, libavahi-common-dbg, libcrypto-dbg, libdreamdvd-dbg, libdvbsi++-dbg, libgcc-dbg, libgomp-dbg, libjpeg-turbo-dbg, libpng-dbg, libpython3-dbg, libsigc++-3-dbg, libssl-dbg, libstdc++-dbg, libtuxtxt-dbg, libudfread-dbg, libvc5dream-dbg, libwebp-dbg, libxcrypt-dbg, libxml2-dbg, tuxtxt-enigma2-dbg
 Section: devel
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 38878864c5681a956839de805eed5720
-SHA256sum: d51acd53db8b5dc99a8dfb7b3b430cdda2e7757b3113cb93c4a72a449ce2350b
-Size: 1277630
-Filename: enigma2-dbg_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 593c1d2f25443e69aaf63ea7f87bee7f
+SHA256sum: 2a772aba13551990926febb19cbfedc6dc945de2e148390c8f85796bffc35e27
+Size: 1281046
+Filename: enigma2-dbg_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: GUI frontend for Open Source Linux based receivers - Debugging files
 OE: enigma2
@@ -409,16 +409,16 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-dev
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Depends: enigma2, libsigc++-3-dev
-Recommends: aio-grab-dev, alsa-conf-dev, avahi-dev, cdrkit-dev, curl-dev, dvd+rw-tools-dev, dvdauthor-dev, enigma-info-dev, enigma2 (= 3.14+git22267+931d7ab0+931d7abb22-r0), enigma2-fonts-dev, ethtool-dev, ffmpeg-dev, font-valis-enigma-dev, freetype-dev, fribidi-dev, giflib-dev, glib-2.0-dev, glibc-dev, glibc-gconv-cp1250-dev, glibc-gconv-iso8859-15-dev, gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, harfbuzz-dev, hotplug-e2-helper-dev, jpeg-dev, libavahi-client-dev, libavahi-common-dev, libbluray-dev, libcrypto-dev, libdreamdvd-dev, libdvbsi++-dev, libgcc-dev, libgomp-dev, libjpeg-turbo-dev, libmad-dev, libpng-dev, libpython3-dev, libsigc++-3-dev, libssl-dev, libstdc++-dev, libtuxtxt-dev, libudfread-dev, libvc5dream-dev, libwebp-dev, libxcrypt-dev, libxml2-dev, mjpegtools-dev, openssl-dev, procps-dev, python3-codecs-dev, python3-compat2-dev, python3-core-dev, python3-crypt-dev, python3-dev, python3-fcntl-dev, python3-logging-dev, python3-mmap-dev, python3-netclient-dev, python3-netserver-dev, python3-numbers-dev, python3-pickle-dev, python3-process-dev, python3-puremagic-dev, python3-pyusb-dev, python3-requests-dev, python3-shell-dev, python3-six-dev, python3-threading-dev, python3-treq-dev, python3-twisted-dev, python3-twisted-web-dev, python3-urllib3-dev, python3-wifi-dev, python3-xml-dev, python3-zopeinterface-dev, replex-dev, tuxtxt-enigma2-dev, virtual-blindscan-dvbc-dev, wireless-tools-dev, wpa-supplicant-dev
+Recommends: aio-grab-dev, alsa-conf-dev, avahi-dev, cdrkit-dev, curl-dev, dvd+rw-tools-dev, dvdauthor-dev, enigma-info-dev, enigma2 (= 3.14+git22268+f9f907e0+f9f907e9ff-r0), enigma2-fonts-dev, ethtool-dev, ffmpeg-dev, font-valis-enigma-dev, freetype-dev, fribidi-dev, giflib-dev, glib-2.0-dev, glibc-dev, glibc-gconv-cp1250-dev, glibc-gconv-iso8859-15-dev, gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, harfbuzz-dev, hotplug-e2-helper-dev, jpeg-dev, libavahi-client-dev, libavahi-common-dev, libbluray-dev, libcrypto-dev, libdreamdvd-dev, libdvbsi++-dev, libgcc-dev, libgomp-dev, libjpeg-turbo-dev, libmad-dev, libpng-dev, libpython3-dev, libsigc++-3-dev, libssl-dev, libstdc++-dev, libtuxtxt-dev, libudfread-dev, libvc5dream-dev, libwebp-dev, libxcrypt-dev, libxml2-dev, mjpegtools-dev, openssl-dev, procps-dev, python3-codecs-dev, python3-compat2-dev, python3-core-dev, python3-crypt-dev, python3-dev, python3-fcntl-dev, python3-logging-dev, python3-mmap-dev, python3-netclient-dev, python3-netserver-dev, python3-numbers-dev, python3-pickle-dev, python3-process-dev, python3-puremagic-dev, python3-pyusb-dev, python3-requests-dev, python3-shell-dev, python3-six-dev, python3-threading-dev, python3-treq-dev, python3-twisted-dev, python3-twisted-web-dev, python3-urllib3-dev, python3-wifi-dev, python3-xml-dev, python3-zopeinterface-dev, replex-dev, tuxtxt-enigma2-dev, virtual-blindscan-dvbc-dev, wireless-tools-dev, wpa-supplicant-dev
 Section: devel
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 72e0250cf2775c23e8a4cda381c9ad32
-SHA256sum: 3d844a83fe607c4b02069ea496772f78716c7093b85224d52c21170962f144be
-Size: 211402
-Filename: enigma2-dev_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: d201026b4d22e79a26f2c7a8234802f1
+SHA256sum: 9e7ba0ded6ef10fb0c9909947192c42cc91bc5a9256012b9170138c803919f11
+Size: 211554
+Filename: enigma2-dev_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: GUI frontend for Open Source Linux based receivers - Development files
 OE: enigma2
@@ -441,14 +441,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-meta
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 5b2eaf3f8b099d901230885291ad614f
-SHA256sum: 692364347b4b21e81ef525f0beda0152c90ee4f72f9d12b42ed4bff07c0a031f
-Size: 4542
-Filename: enigma2-meta_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: ac75356de0afc59bd8c8fee3cb3ac4ba
+SHA256sum: 4257278fcb01939758249c9c64aae9b8122ca68f21972276b1e5136511b1c9ec
+Size: 4540
+Filename: enigma2-meta_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: GUI frontend for Open Source Linux based receivers
 OE: enigma2
@@ -456,14 +456,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions---pycache--
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: e2031a141eded0ad69775933d23de5fa
-SHA256sum: 0e63ae1503c52d10a8a1d54e292e6b92227430e4d6510dc455bce42277c04550
+MD5Sum: 4b7bc6ce3797f8f4fd3140173c740eaf
+SHA256sum: 5c5f3020a29e2a3f04c95c3b8d9e4758e38da50fe100eb7fca8f894b76c09c5c
 Size: 848
-Filename: enigma2-plugin-extensions---pycache--_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-extensions---pycache--_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions---pycache--
 OE: enigma2
@@ -629,15 +629,15 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-cutlisteditor
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Depends: aio-grab
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 287202eb73b0a79774c526d3402a6ac0
-SHA256sum: 452e77ae03163cbc134958e8ed0f63140cc5ac26166d0d4ef82e6c3e719eefa7
+MD5Sum: cc63cbb8d1f87dcfe66d3d884e605966
+SHA256sum: 2447d82e061a37141c8ad21680b1d41879ec8fd4d26212e77298e913633150f0
 Size: 18016
-Filename: enigma2-plugin-extensions-cutlisteditor_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-extensions-cutlisteditor_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions-cutlisteditor
 OE: enigma2
@@ -709,15 +709,15 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-dvdburn
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Depends: cdrkit, dvd+rw-tools, dvdauthor, mjpegtools, replex
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: cdaf41e331c4aa20d78434f67087be43
-SHA256sum: 4affb5eed367dda59ce5feb3f5a1e32fdcdd75eb3d6254d3ba9876f6ad068723
-Size: 870836
-Filename: enigma2-plugin-extensions-dvdburn_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 97d0521b64557242270fe71a52fb49ed
+SHA256sum: 017a81dd7ab62f9fef756be68f081af7e8e557c4f79212e46d5b1b773ef65bf7
+Size: 870838
+Filename: enigma2-plugin-extensions-dvdburn_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions-dvdburn
 OE: enigma2
@@ -725,14 +725,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-dvdplayer
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: b6bfaabffd9a3616ecb800c8220444d2
-SHA256sum: 444a50b9dc1d553131813028bc54c39ac5f15c0066ef62108a8d3a2f5da6c27b
-Size: 5208
-Filename: enigma2-plugin-extensions-dvdplayer_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: ecc33e5eb4717fa9ebe9b4af8241c404
+SHA256sum: ce75ee1409875d3ddf7176621461651d99d890be9e86f74e6c2be3a098a902ff
+Size: 5210
+Filename: enigma2-plugin-extensions-dvdplayer_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions-dvdplayer
 OE: enigma2
@@ -909,14 +909,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-graphmultiepg
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 11a672b54699ad6945addc442ea6aeb0
-SHA256sum: 9b235855db9f81644dfabb768b8826aa3034b63b42ddf721b7ed3d4675ebefc9
-Size: 63046
-Filename: enigma2-plugin-extensions-graphmultiepg_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: f8c3cea2a578d69e645891e1ffe9b5c5
+SHA256sum: 5c5553d56650ed407d0a9962a01e32de6f58b94bf55db99f6c2f41ef5e457207
+Size: 63048
+Filename: enigma2-plugin-extensions-graphmultiepg_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions-graphmultiepg
 OE: enigma2
@@ -1034,14 +1034,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-mediaplayer
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: af302e612a674d4b3261213f5b32bc58
-SHA256sum: 6afdfc6db5394864e21fda00c4ac68115249014e1f1f97c25ba25e9a76f8663e
-Size: 49100
-Filename: enigma2-plugin-extensions-mediaplayer_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 7b79f0bb6d4f497b2aea2dfc5546dedb
+SHA256sum: 07ce033d5ff16db8843ba1001fe699bc65c5b79948a647e02523d958e9f1006d
+Size: 49102
+Filename: enigma2-plugin-extensions-mediaplayer_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions-mediaplayer
 OE: enigma2
@@ -1049,14 +1049,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-mediascanner
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 02d86c2c79289981c619f70233eaea2d
-SHA256sum: 0b870eb5beacdeb333f849499fce39867e551c8aac2b1b5de56437dc4faee7f9
-Size: 8082
-Filename: enigma2-plugin-extensions-mediascanner_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: ee16e493c14d3537eab9a6231fa149d5
+SHA256sum: 419da0ca06833c26131aeea3222a0f8169b3e497ab8014e8eae29316a9d6a947
+Size: 8084
+Filename: enigma2-plugin-extensions-mediascanner_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions-mediascanner
 OE: enigma2
@@ -1361,14 +1361,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-pictureplayer
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: cd38a9c5848c26a43dab3fdad581f929
-SHA256sum: 11c597d22a255d4c37905b13744b0b657566f7a55f569fa1f21cc414b606b8e4
-Size: 28816
-Filename: enigma2-plugin-extensions-pictureplayer_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 5a6303cc579c63627e1ef564d92e547c
+SHA256sum: a86e0e829486c6e57bb10f6a5fc26d4e9994b3070e0aaacbc91c78188b12c420
+Size: 30328
+Filename: enigma2-plugin-extensions-pictureplayer_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions-pictureplayer
 OE: enigma2
@@ -1579,15 +1579,15 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-socketmmi-dbg
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Recommends: freetype-dbg, fribidi-dbg, giflib-dbg, glib-2.0-dbg, glibc-dbg, gstreamer1.0-dbg, libavahi-client-dbg, libavahi-common-dbg, libcrypto-dbg, libdreamdvd-dbg, libdvbsi++-dbg, libgcc-dbg, libgomp-dbg, libjpeg-turbo-dbg, libpng-dbg, libpython3-dbg, libsigc++-3-dbg, libssl-dbg, libstdc++-dbg, libtuxtxt-dbg, libudfread-dbg, libvc5dream-dbg, libwebp-dbg, libxcrypt-dbg, libxml2-dbg, tuxtxt-enigma2-dbg
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 10c7fbf252946ee33071d182f233d671
-SHA256sum: 152b711781f46dc67084f54a242613826706aa40eb6897ffdbf6a1ad1d14f7c0
-Size: 17042062
-Filename: enigma2-plugin-extensions-socketmmi-dbg_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 631f91634aa5b45534cbb82bbabea6a0
+SHA256sum: 155bfec3d52d54db2fa07ecdf31e266bacf1265d983a8eaa803b790af81edfe2
+Size: 17049866
+Filename: enigma2-plugin-extensions-socketmmi-dbg_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions-socketmmi (debug)
 OE: enigma2
@@ -1595,15 +1595,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-socketmmi
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), libxml2 (>= 2.15.4)
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 54fbb7c1c1a03cedd04cbd0876cb3417
-SHA256sum: f9a318c354ff9349f20e0da6e2f2e2b7fa0d240574a51281f4337e414a0236fa
-Size: 14554
-Filename: enigma2-plugin-extensions-socketmmi_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 813206ed7ea9b25fd80cd86440bd47be
+SHA256sum: c0ed31ab3ca50e00a6d8dc8ce71aee286f704ab564aecc28ac4b5573cd4eb3d5
+Size: 14556
+Filename: enigma2-plugin-extensions-socketmmi_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: extensions-socketmmi
 OE: enigma2
@@ -1831,14 +1831,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-pli---pycache--
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: da851ec02aa96b6a5364396dc769e84a
-SHA256sum: 29aaa87823180190d674aefd4e971b3ef23b320d798400ad1997d846c411a811
-Size: 834
-Filename: enigma2-plugin-pli---pycache--_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: cd217aa84f51fb99023e014844165992
+SHA256sum: 58e42e65be118da9a284103cb90d1abafd1a087b658554719c4d68c36469319a
+Size: 836
+Filename: enigma2-plugin-pli---pycache--_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: pli---pycache--
 OE: enigma2
@@ -1846,14 +1846,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins---pycache--
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 30a59845765b82284e8bb2251505909e
-SHA256sum: 48490e1e0a01d0f47a5dd2799ff731fcf55361a02399f30daa95f9726171d0bd
+MD5Sum: 8d1f9ef2732dff85db5af41120df2393
+SHA256sum: d4deabe4bec3cc441b9979ceb3dc8bfe7dcb2f98834e822614d6c3206c298522
 Size: 844
-Filename: enigma2-plugin-systemplugins---pycache--_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins---pycache--_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins---pycache--
 OE: enigma2
@@ -1972,14 +1972,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-cablescan
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 722082a72f7c0b846ba415225faa7337
-SHA256sum: 184d7538af8a1f97af7bdef1da3f43afefea8c0badb9eee0e8d94cd1b8d3aeb2
-Size: 12486
-Filename: enigma2-plugin-systemplugins-cablescan_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 07b47940018fc3232552de921daa7a1b
+SHA256sum: 6f3e4a7c62e29382bf410d6b7169a09f453c407f41bbc3cf22985477905e4c2b
+Size: 12488
+Filename: enigma2-plugin-systemplugins-cablescan_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-cablescan
 OE: enigma2
@@ -1987,14 +1987,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-commoninterfaceassignment
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 210714df302fadc87321536b6ea27b15
-SHA256sum: 00d0840369b9e0a24583e9cde0d65d735960940082897983c0edb4dfa527c769
+MD5Sum: a19ef519debb446b6a558240b7c2cab0
+SHA256sum: 0b5df80105340a6576a78e17883c8120adea53102e3d30d6f66dfb4c42efe38a
 Size: 23520
-Filename: enigma2-plugin-systemplugins-commoninterfaceassignment_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins-commoninterfaceassignment_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-commoninterfaceassignment
 OE: enigma2
@@ -2069,14 +2069,14 @@ License: LGPL-2.1-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-defaultservicesscanner
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 27dd116e0b28fab03173a98afe8e98e8
-SHA256sum: 0929a9a92fd5cc306ab4a9136987f8f342fe679f1c67550cf11360de65e382e2
-Size: 6150
-Filename: enigma2-plugin-systemplugins-defaultservicesscanner_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 7630e3f22f269e096f7b7b4d462b31e5
+SHA256sum: 2065a6a4adae33b6c3ded0b741b4a04aebfc88c60f45485237c1373f2a2351c0
+Size: 6152
+Filename: enigma2-plugin-systemplugins-defaultservicesscanner_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-defaultservicesscanner
 OE: enigma2
@@ -2084,14 +2084,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-diseqctester
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 116b83a85e66fa54c794a9d05673ad90
-SHA256sum: c4d6e65429741a4addbfdde013aaf770d386af8b606fcf7ab10c24ebf3b104df
-Size: 21780
-Filename: enigma2-plugin-systemplugins-diseqctester_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 8e1b3a7c0933dbd16b3e7dc8275ed94b
+SHA256sum: e018adc968b9781607ee919f69105f149d81d2ff7e1b0b24205f01f494adf64f
+Size: 21782
+Filename: enigma2-plugin-systemplugins-diseqctester_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-diseqctester
 OE: enigma2
@@ -2099,14 +2099,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-fastchannelchange
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: f3dbfd7159100b6daf5fb1ba2dcd34bf
-SHA256sum: d7554aeaac69f8a1c97f18e9eeebaa3087b99b9ce82afb6e4ba54f270a97cb38
+MD5Sum: 6c60641dfe673fc8530492fa7cbb4be5
+SHA256sum: 66dbb9548e06938e6c624bd48e4a1cf7e7a00301a07994015568d10ccd2cd8d4
 Size: 17606
-Filename: enigma2-plugin-systemplugins-fastchannelchange_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins-fastchannelchange_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-fastchannelchange
 OE: enigma2
@@ -2114,14 +2114,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-fastscan
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 949ff4ce254d3d6512d8d3d593c81de3
-SHA256sum: 5811d6e6695fc78168c18ec5bdc611e1b1ce9547395aa454c78df1d5ea6c8777
-Size: 18340
-Filename: enigma2-plugin-systemplugins-fastscan_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: f01666277649ded29db28f35f74655b6
+SHA256sum: 793ddea8a661adda0b6c7426c8beb3147be3568a19b07b659a342effaaaf5b38
+Size: 18342
+Filename: enigma2-plugin-systemplugins-fastscan_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-fastscan
 OE: enigma2
@@ -2129,14 +2129,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-hdmicec
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 840582ac49f1a452d44d1421989edec6
-SHA256sum: 6d658c916258f87d9323f1309e20746b2710b6ee22419b8c9571438d7639e613
-Size: 9412
-Filename: enigma2-plugin-systemplugins-hdmicec_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: c06bce2d7d299702098f726196d1c49b
+SHA256sum: fa90f6ead836a67d96a7485fa230c32d8c88004ac6f28c13b896a5f91212aea9
+Size: 9414
+Filename: enigma2-plugin-systemplugins-hdmicec_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-hdmicec
 OE: enigma2
@@ -2144,15 +2144,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-hotplug
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Depends: hotplug-e2-helper
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 9ae3173882493c1a62b014514ae4c4f5
-SHA256sum: 7e6fd06a82672e99265b858a7347870a1f0e2ea946bf5f74852b5a698bf05bce
+MD5Sum: 052e5faf435ef80e8137c90e42bcaf7e
+SHA256sum: 7b46787505d88662ee813444c1179dd2f717e8bc90d59229fde4c34397781684
 Size: 8178
-Filename: enigma2-plugin-systemplugins-hotplug_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins-hotplug_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-hotplug
 OE: enigma2
@@ -2176,14 +2176,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-networkwizard
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: d190de1f7245efcf5dc99d2c48509143
-SHA256sum: 12e3c1aa642744a40c8f18409c8109c3c7a08a3319e34bb1eabe0261d85dab67
+MD5Sum: 3c29707ec0a9884538649be2c5d43dd3
+SHA256sum: 8e6f524a607eff8783b9f837e26650efb3fdba64c0be07489879fee0a6d3bac8
 Size: 15322
-Filename: enigma2-plugin-systemplugins-networkwizard_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins-networkwizard_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-networkwizard
 OE: enigma2
@@ -2191,14 +2191,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-osd3dsetup
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 736bf6757e9aaaadb216100e1f815f33
-SHA256sum: 4e16ee5bf4192e49438a61e10778469911d2c58500220f3364e972463c5cf832
-Size: 7468
-Filename: enigma2-plugin-systemplugins-osd3dsetup_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 8a883d371636ab1e6884c6d2fe850991
+SHA256sum: cc05c24f1d972a8001d6aedaaa6500e3550eba68d76c5c3b78e81ab03a105322
+Size: 7470
+Filename: enigma2-plugin-systemplugins-osd3dsetup_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-osd3dsetup
 OE: enigma2
@@ -2206,14 +2206,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-osdpositionsetup
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: a5d4ed46c147e460110e94373e788884
-SHA256sum: ef6af8fb244a92d90cf70b3bc622f1519d51baa3dc75867104673162852bf605
-Size: 11074
-Filename: enigma2-plugin-systemplugins-osdpositionsetup_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 684108ce25b2584ec74cbc3d4683111b
+SHA256sum: 76b6e56c4a42f661b2e74169d9c25107cf65463cebf317f452d9168e5539df6b
+Size: 11076
+Filename: enigma2-plugin-systemplugins-osdpositionsetup_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-osdpositionsetup
 OE: enigma2
@@ -2221,14 +2221,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-positionersetup
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: b7cca944d7155024c865ac33a09854b7
-SHA256sum: 1282da4e8f30448562f11365b2c71d8d0f70cdf749b899013846facfb7f5088f
-Size: 63358
-Filename: enigma2-plugin-systemplugins-positionersetup_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: a50de7ed030c02ec6a69bf8081a71bb2
+SHA256sum: 010c3f83d4bf3855bb5ebb9da5eba57fbef0e7245b5a28ab73fda42a42078a90
+Size: 63360
+Filename: enigma2-plugin-systemplugins-positionersetup_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-positionersetup
 OE: enigma2
@@ -2252,14 +2252,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-satelliteequipmentcontrol
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 415482a21d06dd1eb4dcd0c12923e67b
-SHA256sum: e360031e370d4dec6740cec0458b0fcb3f96606a171350d00cbed1c1b62c052c
+MD5Sum: ab299ecfec0080f6eb2c32ea70bb8f01
+SHA256sum: f454a1483348d9cbf792a6d8a089b78b27e93a8d1dba5d8489be92c2b04b1425
 Size: 5232
-Filename: enigma2-plugin-systemplugins-satelliteequipmentcontrol_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins-satelliteequipmentcontrol_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-satelliteequipmentcontrol
 OE: enigma2
@@ -2267,14 +2267,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-satfinder
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 5b0ec3103c9c6d3e7355d8651aad4b15
-SHA256sum: 7247df320995fd2eb2658db9bbc80bb12a63333d96f7fec729b42bb64bd74edf
+MD5Sum: 00dbbfa517f4b264973b15447f9e0b64
+SHA256sum: 19c092651a62ed8782a1cd494bbbb3a15017a7989af54d4293f073e2a4f69335
 Size: 23356
-Filename: enigma2-plugin-systemplugins-satfinder_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins-satfinder_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-satfinder
 OE: enigma2
@@ -2412,15 +2412,15 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-softwaremanager
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Depends: python3-treq
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: d2da25af672eaa5cdeceb02bfeb3bc1d
-SHA256sum: e65bdbaa30fe9a52c30f40994d6120e63ce52b66c129f48d72a7cc24fec9ae7f
+MD5Sum: 997f25ce6985fc4352bda317b12d5359
+SHA256sum: 8ea54083bc4eab5c4ce396c2da1c9350ad406b64a6c7f7d0ad5c1f49b85367cf
 Size: 85534
-Filename: enigma2-plugin-systemplugins-softwaremanager_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins-softwaremanager_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-softwaremanager
 OE: enigma2
@@ -2460,14 +2460,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-videoclippingsetup
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: ceb8527ecb0d8cd1331527d25f2dd6ba
-SHA256sum: be406fa5d5a791f65eb4b8cc6aea47e6c0806baa520408f15b72073421d6a889
+MD5Sum: f584330b74c51068431e5c8abdb96e65
+SHA256sum: a3eba9466d6a62ebb25a974669eefc1d6c9445f530ebe261da312b9796d926a8
 Size: 6254
-Filename: enigma2-plugin-systemplugins-videoclippingsetup_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins-videoclippingsetup_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-videoclippingsetup
 OE: enigma2
@@ -2475,14 +2475,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-videoenhancement
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: f6e3f682e1c4bd0f86916802e84d4e80
-SHA256sum: 578851e0b9bcda6c5f1ed5f37fbe79154d447eb7abdb08beca06f584464b6bfa
-Size: 19900
-Filename: enigma2-plugin-systemplugins-videoenhancement_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: ba997c950f78d03872a4ff09d239892f
+SHA256sum: 1c3193f5d20c841b5cda0b0ec62f1669ca4c7ca040f049f4c6d7255ab59f5c01
+Size: 19902
+Filename: enigma2-plugin-systemplugins-videoenhancement_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-videoenhancement
 OE: enigma2
@@ -2490,14 +2490,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-videomode
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 665e75a3cb7905d865b3f79080ac9301
-SHA256sum: 4d03be03b05dd7ac1b6e7bae2097379a3ba46505e4b76029f81bd4daf2a949ae
-Size: 78184
-Filename: enigma2-plugin-systemplugins-videomode_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: e90c509b917c58b82db9a8b15c88c002
+SHA256sum: ea2f6ed794ea9562ebf02c61c8b28f546797243287ea9a9cff84b09b5638aa39
+Size: 78186
+Filename: enigma2-plugin-systemplugins-videomode_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-videomode
 OE: enigma2
@@ -2505,14 +2505,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-videotune
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 14ed1edf16ab3d9e11fa9605c9e14543
-SHA256sum: 696d49298614cbffdcb40e3e6950493994ea74424e518bab80f91e665bc73308
+MD5Sum: c4c91cde066ce0b97be2681e2f0dcd46
+SHA256sum: 695fbadcd7bd3610bc86ea385f105f89d3640db3d80578bbd356e6c64806599e
 Size: 75780
-Filename: enigma2-plugin-systemplugins-videotune_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+Filename: enigma2-plugin-systemplugins-videotune_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-videotune
 OE: enigma2
@@ -2520,15 +2520,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-wirelesslan
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Depends: python3-wifi, wireless-tools, wpa-supplicant
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 74c311f138b7ca5cb97afd3e6e0a95dd
-SHA256sum: 07b0cadc8feb6521761b32a1e9d10409969beb92af2b29c8661fe0091b962eea
-Size: 27126
-Filename: enigma2-plugin-systemplugins-wirelesslan_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: c752943d952ce95c8adb6d3ddc76cb7b
+SHA256sum: b7788a1cd9975e035faa00a612090cabf65dbd0bb10e40f7b6c7ccad503c68a0
+Size: 27128
+Filename: enigma2-plugin-systemplugins-wirelesslan_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: systemplugins-wirelesslan
 OE: enigma2
@@ -2597,7 +2597,7 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2
-Version: 3.14+git22267+931d7ab0+931d7abb22-r0
+Version: 3.14+git22268+f9f907e0+f9f907e9ff-r0
 Depends: alsa-conf, enigma-info, enigma2-fonts, ethtool, font-valis-enigma, glibc-gconv-cp1250, glibc-gconv-iso8859-15, gstreamer1.0 (>= 1.28.10), libavahi-client3 (>= 0.9~rc5), libavahi-common3 (>= 0.9~rc5), libc6 (>= 2.44+git0+a19add984c), libcrypt2 (>= 4.5.2), libcrypto4 (>= 4.1.1), libdreamdvd0 (>= 1.0+git217+02a0e7c0+02a0e7cb0c), libdvbsi++1 (>= 0.3.9), libfreetype6 (>= 2.15.0), libfribidi0 (>= 1.0.18), libgcc1 (>= 16.2.0), libgif7 (>= 6.1.3), libglib-2.0-0 (>= 2.90.2), libgomp1 (>= 16.2.0), libjpeg62 (>= 3.2.1), libpng16-16 (>= 1.6.59), libpython3.14-1.0 (>= 3.14.11), libsigc-3.0-0 (>= 3.6.0), libssl4 (>= 4.1.1), libstdc++6 (>= 16.2.0), libtuxtxt0 (>= 2.0+git82+14027950+1402795d66), libtuxtxt32bpp0 (>= 2.0+git82+14027950+1402795d66), libudfread3 (>= 1.2.0), libvc5dream (>= 1.0.5), libwebp (>= 1.6.0), libxml2 (>= 2.15.4), python3-codecs, python3-compat2, python3-core, python3-crypt, python3-fcntl, python3-logging, python3-mmap, python3-netclient, python3-netserver, python3-numbers, python3-pickle, python3-process, python3-puremagic, python3-pyusb, python3-requests, python3-shell, python3-six, python3-threading, python3-twisted, python3-twisted-web, python3-urllib3, python3-xml, python3-zopeinterface, virtual-blindscan-dvbc
 Replaces: enigma2-plugin-pli-softcamsetup
 Conflicts: enigma2-plugin-pli-softcamsetup
@@ -2605,10 +2605,10 @@ Recommends: enigma2-plugin-skins-e2darkos, enigma2-plugin-skins-pli-hd, glib-net
 Section: base
 Architecture: dm920
 Maintainer: OpenPLi team <info@openpli.org>
-MD5Sum: 3046acc9a926043235eb84e029d8d2cf
-SHA256sum: 61d28c80c41f5482975eacf8a2827392ee5a77b87c93d13387cc9f6f588642fa
-Size: 10147866
-Filename: enigma2_3.14+git22267+931d7ab0+931d7abb22-r0_dm920.ipk
+MD5Sum: 173c5cb221faea15cc8f5f2346aa788c
+SHA256sum: 9b23c9ccc4afdf82eba7bd254132f3eed1f48e03a83ddea2d345891595c3165e
+Size: 10146934
+Filename: enigma2_3.14+git22268+f9f907e0+f9f907e9ff-r0_dm920.ipk
 Source: enigma2.bb
 Description: GUI frontend for Open Source Linux based receivers
 OE: enigma2
