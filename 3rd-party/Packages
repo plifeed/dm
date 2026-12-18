@@ -514,6 +514,22 @@ OE: enigma2-plugin-extensions-purevpn
 License: free
 Priority: optional
 
+Package: enigma2-plugin-extensions-pdfviewer
+Version: 1.0-r1
+Depends: poppler
+Section: base
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fa68e8f0117547e43550e8a2b7229a7c
+SHA256sum: 10a06bb3f0304d1a11d309052f3594e5c7d54c795d70325e6b4e65a6898be7b5
+Size: 13194
+Filename: enigma2-plugin-extensions-pdfviewer_1.0-r0_cortexa15hf-neon-vfpv4.ipk
+Description: PDF document viewer using Poppler
+OE: enigma2-plugin-extensions-pdfviewer
+Source: enigma2-plugin-extensions-pdfviewer.bb
+License: GPL-2.0-or-later
+Priority: optional
+
 Package: enigma2-plugin-extensions-quarterpounder
 Version: 6.2.0v
 Recommends: exteplayer3
