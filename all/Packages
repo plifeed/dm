@@ -1964,6 +1964,53 @@ OE: enigma2-plugin-extensions-neoradio
 License: GPL-2.0-or-later
 Priority: required
 
+Package: enigma2-plugin-extensions-pdfviewer-dbg
+Version: 1.0-r0
+Section: devel
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: bacc94498eaf2a6e6af8c2b045bc368b
+SHA256sum: e0b03793be30a764efb54a878ac8e976433c21eda7838745bfc6f9a806ea7371
+Size: 612
+Filename: enigma2-plugin-extensions-pdfviewer-dbg_1.0-r0_all.ipk
+Source: enigma2-plugin-extensions-pdfviewer.bb
+Description: PDF Viewer plugin for Enigma2 - Debugging files
+OE: enigma2-plugin-extensions-pdfviewer
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-pdfviewer-dev
+Version: 1.0-r0
+Recommends: enigma2-plugin-extensions-pdfviewer (= 1.0-r0), poppler-dev
+Section: devel
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6527d3760bef0e0a8caa084ec5f85ae0
+SHA256sum: e3d51a188be5bc44e94dab0143c8eaa3c716166a8342ede3b19e060d0f645717
+Size: 650
+Filename: enigma2-plugin-extensions-pdfviewer-dev_1.0-r0_all.ipk
+Source: enigma2-plugin-extensions-pdfviewer.bb
+Description: PDF Viewer plugin for Enigma2 - Development files
+OE: enigma2-plugin-extensions-pdfviewer
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-pdfviewer
+Version: 1.0-r0
+Depends: poppler
+Section: base
+Architecture: all
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 269fa529fe6c01967228a632ebeea624
+SHA256sum: ed7fd7c2b85421679faaa7fbaa279e04a2cf9da313b3008a94aa08b2f2bf16b6
+Size: 13176
+Filename: enigma2-plugin-extensions-pdfviewer_1.0-r0_all.ipk
+Source: enigma2-plugin-extensions-pdfviewer.bb
+Description: PDF Viewer plugin for Enigma2
+OE: enigma2-plugin-extensions-pdfviewer
+License: GPL-2.0-or-later
+Priority: optional
+
 Package: enigma2-plugin-extensions-plutotv-dbg
 Version: 1.0+git123+44da6540+44da654055-r0
 Section: devel

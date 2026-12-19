@@ -11516,53 +11516,6 @@ OE: enigma2-plugin-extensions-oscamstatus
 License: GPL-2.0-or-later
 Priority: optional
 
-Package: enigma2-plugin-extensions-pdfviewer-dbg
-Version: 1.0-r0
-Section: devel
-Architecture: cortexa15hf-neon-vfpv4
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d23b7d9dae603cebcbcb42d9185d52d2
-SHA256sum: e318dc618496e58cb5ae4de2fd85086bb26e7f236a443974134b01cf5d07730b
-Size: 626
-Filename: enigma2-plugin-extensions-pdfviewer-dbg_1.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: enigma2-plugin-extensions-pdfviewer.bb
-Description: PDF Viewer plugin for Enigma2 - Debugging files
-OE: enigma2-plugin-extensions-pdfviewer
-License: GPL-2.0-or-later
-Priority: optional
-
-Package: enigma2-plugin-extensions-pdfviewer-dev
-Version: 1.0-r0
-Recommends: enigma2-plugin-extensions-pdfviewer (= 1.0-r0), poppler-dev
-Section: devel
-Architecture: cortexa15hf-neon-vfpv4
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 28b5c9753b54bd8b810375e0dfb23480
-SHA256sum: 6826963862f52c5b7f038e108d2c2827bb91b51afe5f6042f57318578f6bceac
-Size: 664
-Filename: enigma2-plugin-extensions-pdfviewer-dev_1.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: enigma2-plugin-extensions-pdfviewer.bb
-Description: PDF Viewer plugin for Enigma2 - Development files
-OE: enigma2-plugin-extensions-pdfviewer
-License: GPL-2.0-or-later
-Priority: optional
-
-Package: enigma2-plugin-extensions-pdfviewer
-Version: 1.0-r0
-Depends: poppler
-Section: base
-Architecture: cortexa15hf-neon-vfpv4
-Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: fa68e8f0117547e43550e8a2b7229a7c
-SHA256sum: 10a06bb3f0304d1a11d309052f3594e5c7d54c795d70325e6b4e65a6898be7b5
-Size: 13194
-Filename: enigma2-plugin-extensions-pdfviewer_1.0-r0_cortexa15hf-neon-vfpv4.ipk
-Source: enigma2-plugin-extensions-pdfviewer.bb
-Description: PDF Viewer plugin for Enigma2
-OE: enigma2-plugin-extensions-pdfviewer
-License: GPL-2.0-or-later
-Priority: optional
-
 Package: enigma2-plugin-extensions-permanentvfdclock-dbg
 Version: 2.0+git6+2a07a310+2a07a31b17-r0
 Section: devel
@@ -14246,14 +14199,14 @@ License: LicenseRef-PD
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-signalfinder-dbg
-Version: 1+git81+252bd9f0+252bd9fe6a-r0
+Version: 1+git83+bed23500+bed2350cdf-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7014eb8019033bd24d6448b66c0d12fc
-SHA256sum: 219be3dcf6ccf64467a61a801154ba4e1f30a0febe0274773b9c08eea07ce416
+MD5Sum: 3480ff5dca4e9aec6f26532e015ed400
+SHA256sum: b034afb9338997c463be6cecf40ec3a1f756794ae55e1bee26be59d366a79cb7
 Size: 656
-Filename: enigma2-plugin-systemplugins-signalfinder-dbg_1+git81+252bd9f0+252bd9fe6a-r0_cortexa15hf-neon-vfpv4.ipk
+Filename: enigma2-plugin-systemplugins-signalfinder-dbg_1+git83+bed23500+bed2350cdf-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-systemplugins-signalfinder.bb
 Description: Signal finder for DVB-S2 tuners - Debugging files
 OE: enigma2-plugin-systemplugins-signalfinder
@@ -14262,15 +14215,15 @@ License: LicenseRef-PD
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-signalfinder-dev
-Version: 1+git81+252bd9f0+252bd9fe6a-r0
-Recommends: enigma2-plugin-systemplugins-signalfinder (= 1+git81+252bd9f0+252bd9fe6a-r0), python3-core-dev, python3-dev
+Version: 1+git83+bed23500+bed2350cdf-r0
+Recommends: enigma2-plugin-systemplugins-signalfinder (= 1+git83+bed23500+bed2350cdf-r0), python3-core-dev, python3-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: baa216b534c1a95735b835e03b35d493
-SHA256sum: 57063cf57fa9e92dc75d3c7bf0b58e5b473503cbb923087e72ad21f254a01455
+MD5Sum: a1cb0090e48a089fc081f11216285967
+SHA256sum: 1f045114bbb8b1d608ac63b89be8bfd2ce02569b31d7202ba4105999f300069f
 Size: 706
-Filename: enigma2-plugin-systemplugins-signalfinder-dev_1+git81+252bd9f0+252bd9fe6a-r0_cortexa15hf-neon-vfpv4.ipk
+Filename: enigma2-plugin-systemplugins-signalfinder-dev_1+git83+bed23500+bed2350cdf-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-systemplugins-signalfinder.bb
 Description: Signal finder for DVB-S2 tuners - Development files
 OE: enigma2-plugin-systemplugins-signalfinder
@@ -14279,15 +14232,15 @@ License: LicenseRef-PD
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-signalfinder
-Version: 1+git81+252bd9f0+252bd9fe6a-r0
+Version: 1+git83+bed23500+bed2350cdf-r0
 Depends: python3-core
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1d0574febc5acbd15d3edd4df71be0d1
-SHA256sum: 16298afe57b9a126ec177fb32948e457eac1a6941b89941d8e1a4f21155c0fe2
-Size: 84728
-Filename: enigma2-plugin-systemplugins-signalfinder_1+git81+252bd9f0+252bd9fe6a-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: db2d4557b32fc8e9d17b9a7e135ebe21
+SHA256sum: 1dfa9405f1184d7ec00e1438df050743a714a5f2c14f8c37bd9290571b5d777e
+Size: 85244
+Filename: enigma2-plugin-systemplugins-signalfinder_1+git83+bed23500+bed2350cdf-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-systemplugins-signalfinder.bb
 Description: Signal finder for DVB-S2 tuners
 OE: enigma2-plugin-systemplugins-signalfinder
@@ -97222,15 +97175,15 @@ License: GPL-2.0-only OR BSD-3-Clause
 Priority: optional
 
 Package: minisatip-dbg
-Version: 1.0d+git0+4d015e56db-r0
+Version: 1.0d+git0+d6cb56195a-r0
 Recommends: glibc-dbg, libcrypto-dbg, libdvbcsa-dbg, libgcc-dbg, libstdc++-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: catalinii
-MD5Sum: a069b6c11966f7f463fb1ca938e4a2c4
-SHA256sum: 67f88a6d74d8c1260b209fb37785bd784fb9f8118ca07f802a140cd3f1f930a4
-Size: 3493846
-Filename: minisatip-dbg_1.0d+git0+4d015e56db-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 562afb1a37ea48f24405aa9a70c83551
+SHA256sum: 0a1402dded4756ded2dbe1eb3228de3895e997fc2c67273241672cec605a77bc
+Size: 3498838
+Filename: minisatip-dbg_1.0d+git0+d6cb56195a-r0_cortexa15hf-neon-vfpv4.ipk
 Source: minisatip.bb
 Description: Minisatip SAT>IP server - Debugging files
 OE: minisatip
@@ -97239,15 +97192,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: minisatip-dev
-Version: 1.0d+git0+4d015e56db-r0
-Recommends: glibc-dev, initscripts-dev, libcrypto-dev, libdvbcsa-dev, libgcc-dev, libstdc++-dev, minisatip (= 1.0d+git0+4d015e56db-r0), openssl-dev, update-rc.d-dev
+Version: 1.0d+git0+d6cb56195a-r0
+Recommends: glibc-dev, initscripts-dev, libcrypto-dev, libdvbcsa-dev, libgcc-dev, libstdc++-dev, minisatip (= 1.0d+git0+d6cb56195a-r0), openssl-dev, update-rc.d-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: catalinii
-MD5Sum: 3a867555473d45d09698eb0d4c2e8422
-SHA256sum: 61192e8367e6212e2d8f2250765c234daaa98abc2dd4286e4b2ec132881cccf4
-Size: 684
-Filename: minisatip-dev_1.0d+git0+4d015e56db-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 352a1cd7b3df4643e395e83f4b797d8d
+SHA256sum: 91c7c0ec50ef9b4050867c77a8915286353b921f4a42cfdec7aa3057864d91d2
+Size: 686
+Filename: minisatip-dev_1.0d+git0+d6cb56195a-r0_cortexa15hf-neon-vfpv4.ipk
 Source: minisatip.bb
 Description: Minisatip SAT>IP server - Development files
 OE: minisatip
@@ -97256,16 +97209,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: minisatip
-Version: 1.0d+git0+4d015e56db-r0
+Version: 1.0d+git0+d6cb56195a-r0
 Depends: libc6 (>= 2.44+git0+a19add984c), libcrypto4 (>= 4.1.1), libdvbcsa1 (>= 1.2.0+git77+6c459850+6c459854e7), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), openssl
 Recommends: update-rc.d
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: catalinii
-MD5Sum: a6d2a8ee698f3da9050265f3bc8ef766
-SHA256sum: 9f157862e67faddfa8595110f6cd01753f61aa8cacd029ed98cae799cd1eabb1
-Size: 577764
-Filename: minisatip_1.0d+git0+4d015e56db-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 7f558c23d889be54e9dfeb7640c0b857
+SHA256sum: ae63bec3358c478612886b74464d1d235d6e8d9cd57cd411fdc205e3d791b06a
+Size: 578722
+Filename: minisatip_1.0d+git0+d6cb56195a-r0_cortexa15hf-neon-vfpv4.ipk
 Source: minisatip.bb
 Description: Minisatip SAT>IP server
 OE: minisatip
