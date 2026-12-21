@@ -989,9 +989,9 @@ Version: git48+8b2bfdb0+8b2bfdbfa8-r0
 Section: devel
 Architecture: all
 Maintainer: ciefp
-MD5Sum: df6817c853af923973e2cb1dbe668427
-SHA256sum: 317b8b3d24bb31875ae818d1c3b5c1279f296ab6e70e9a648e4eb9965fe564c6
-Size: 580
+MD5Sum: 0cbaa76cdb7598cc79a72d2c245ea412
+SHA256sum: 8c21dbec6017c090c1ee63dcb3695a0aebdd28bcab99490e312b8f158a87a411
+Size: 578
 Filename: enigma2-plugin-extensions-ciefpyoutube-dbg_git48+8b2bfdb0+8b2bfdbfa8-r0_all.ipk
 Source: enigma2-plugin-extensions-ciefpyoutube.bb
 Description: CiefpYouTube Enigma2 Plugin - Debugging files
@@ -1005,8 +1005,8 @@ Recommends: enigma2-dev, enigma2-plugin-extensions-ciefpyoutube (= git48+8b2bfdb
 Section: devel
 Architecture: all
 Maintainer: ciefp
-MD5Sum: d254caac67733a8bf52896a5337923a5
-SHA256sum: 0d277134f123453021e15f6f3eee5c18601219118a898720b5586eeca4983f5e
+MD5Sum: b9715c59c253416f1a713b5b17105fe8
+SHA256sum: 325a619dcb194600337a3fa01182ee24adc5a429ebcdfc129cea0c329af71060
 Size: 670
 Filename: enigma2-plugin-extensions-ciefpyoutube-dev_git48+8b2bfdb0+8b2bfdbfa8-r0_all.ipk
 Source: enigma2-plugin-extensions-ciefpyoutube.bb
@@ -1021,9 +1021,9 @@ Depends: enigma2, enigma2-plugin-systemplugins-serviceapp, exteplayer3, python3-
 Section: base
 Architecture: all
 Maintainer: ciefp
-MD5Sum: c9267d178333b3d3bff2e1457289c120
-SHA256sum: 61bd3aa67c30438010649fc915607ccfe5a081b03687247630d9e1837a35a148
-Size: 1441954
+MD5Sum: 0c1b0a6ea4c68fae8118e3921edcd349
+SHA256sum: 1be9d3eb3e33ae46d9c646bd5aa24845e788902914a878595b1d5c42a4ca6d21
+Size: 1441942
 Filename: enigma2-plugin-extensions-ciefpyoutube_git48+8b2bfdb0+8b2bfdbfa8-r0_all.ipk
 Source: enigma2-plugin-extensions-ciefpyoutube.bb
 Description: CiefpYouTube Enigma2 Plugin
@@ -2641,14 +2641,14 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-vavoo-dbg
-Version: 1.95-git1387+e3fa1ca0+e3fa1caada-r0
+Version: 1.96-git1400+a230d8f0+a230d8f318-r0
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 1bdf53038c75468dd6e9044938503ed6
-SHA256sum: 09636743867744e3bb9cb1a9be65c18e9ccf5836a147d63d2f9c8db8dc1edc22
+MD5Sum: e990856c4910c504b7fdbe80be723cfa
+SHA256sum: 55a2f650d310845eafbdc7b0d87be0082191f9fdbdf76118077fa1f33a95f26f
 Size: 584
-Filename: enigma2-plugin-extensions-vavoo-dbg_1.95-git1387+e3fa1ca0+e3fa1caada-r0_all.ipk
+Filename: enigma2-plugin-extensions-vavoo-dbg_1.96-git1400+a230d8f0+a230d8f318-r0_all.ipk
 Source: enigma2-plugin-extensions-vavoo.bb
 Description: Vavoo Stream Live Enigma2 Plugin - Debugging files
 OE: enigma2-plugin-extensions-vavoo
@@ -2656,15 +2656,15 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-vavoo-dev
-Version: 1.95-git1387+e3fa1ca0+e3fa1caada-r0
-Recommends: enigma2-plugin-extensions-vavoo (= 1.95-git1387+e3fa1ca0+e3fa1caada-r0), enigma2-plugin-systemplugins-serviceapp-dev, exteplayer3-dev, ffmpeg-dev, gstplayer-dev
+Version: 1.96-git1400+a230d8f0+a230d8f318-r0
+Recommends: enigma2-plugin-extensions-vavoo (= 1.96-git1400+a230d8f0+a230d8f318-r0), enigma2-plugin-systemplugins-serviceapp-dev, exteplayer3-dev, ffmpeg-dev, gstplayer-dev
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 6002cb33ccb03894de24c0bcf337351e
-SHA256sum: d64f939b3954a98a5995135e650b5556318780d2df290a034cc25c8fbba9e905
-Size: 662
-Filename: enigma2-plugin-extensions-vavoo-dev_1.95-git1387+e3fa1ca0+e3fa1caada-r0_all.ipk
+MD5Sum: 89f256c254ad4ba38350421f8a05b0df
+SHA256sum: cc2d8807f9b1e3c2cd33f3b23c256b0bd3d3079ccb419e7bd706716463ab7e06
+Size: 660
+Filename: enigma2-plugin-extensions-vavoo-dev_1.96-git1400+a230d8f0+a230d8f318-r0_all.ipk
 Source: enigma2-plugin-extensions-vavoo.bb
 Description: Vavoo Stream Live Enigma2 Plugin - Development files
 OE: enigma2-plugin-extensions-vavoo
@@ -2672,15 +2672,15 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-vavoo
-Version: 1.95-git1387+e3fa1ca0+e3fa1caada-r0
+Version: 1.96-git1400+a230d8f0+a230d8f318-r0
 Depends: enigma2-plugin-systemplugins-serviceapp, exteplayer3, ffmpeg, gstplayer
 Section: base
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 3641a95a37313f9657ef19ff5674a150
-SHA256sum: bf82300451f4ad3e0b950e53d18f260b09bb7bcc4ca01e1278834f5a6cc494cd
-Size: 10471174
-Filename: enigma2-plugin-extensions-vavoo_1.95-git1387+e3fa1ca0+e3fa1caada-r0_all.ipk
+MD5Sum: 5088077d4cc7046f538f72cf5704555a
+SHA256sum: dba8e8444f13135a1000e17e91c7593b2f990bf7885268059e63b4f7ce16d852
+Size: 10473416
+Filename: enigma2-plugin-extensions-vavoo_1.96-git1400+a230d8f0+a230d8f318-r0_all.ipk
 Source: enigma2-plugin-extensions-vavoo.bb
 Description: Vavoo Stream Live Enigma2 Plugin
 OE: enigma2-plugin-extensions-vavoo
@@ -11287,14 +11287,14 @@ License: Bitstream-Vera
 Priority: optional
 
 Package: tuxbox-common-dbg
-Version: 2+git1623+738d4630+738d463b19-3
+Version: 2+git1624+2f3a0000+2f3a000949-3
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: e05005395b68f446a199d18b721279fd
-SHA256sum: ec402943e6ab79c7ff7cb75f6ae9ce48c552feb5a06b94132165f9c1d9fd76a2
-Size: 570
-Filename: tuxbox-common-dbg_2+git1623+738d4630+738d463b19-3_all.ipk
+MD5Sum: 40f5640e4f5e1bbcc17d064182e27a77
+SHA256sum: ba93fcfc6e13f118fdf6b9cb1830a86b46e3349314367820a31949a75565b4d1
+Size: 568
+Filename: tuxbox-common-dbg_2+git1624+2f3a0000+2f3a000949-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Debugging files
 OE: tuxbox-common
@@ -11302,15 +11302,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common-dev
-Version: 2+git1623+738d4630+738d463b19-3
-Recommends: tuxbox-common (>= 2+git1623+738d4630+738d463b19-3), tuxbox-common (<< 2+git1623+738d4630+738d463b19-3.0), xz-dev
+Version: 2+git1624+2f3a0000+2f3a000949-3
+Recommends: tuxbox-common (>= 2+git1624+2f3a0000+2f3a000949-3), tuxbox-common (<< 2+git1624+2f3a0000+2f3a000949-3.0), xz-dev
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: 91350b29044b8156d21c2ce523431c72
-SHA256sum: 0546ab38171716db42777949654c3d2d69641c6a595d9ee2357b89be6119f078
-Size: 622
-Filename: tuxbox-common-dev_2+git1623+738d4630+738d463b19-3_all.ipk
+MD5Sum: 800b71d1ac34c61e2b9c6fdbe78240e0
+SHA256sum: 7c434feb3a391c0031bda6aece73f960052ba8fca7f0428e0f888df5436ee13c
+Size: 620
+Filename: tuxbox-common-dev_2+git1624+2f3a0000+2f3a000949-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Development files
 OE: tuxbox-common
@@ -11318,15 +11318,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common
-Version: 2+git1623+738d4630+738d463b19-3
+Version: 2+git1624+2f3a0000+2f3a000949-3
 Depends: xz
 Section: base
 Architecture: all
 Maintainer: PLi team
-MD5Sum: 32f0685e691aecda82c750047494efc7
-SHA256sum: ebe2af0a3ae0ce01275bb72e93daabcbfd69493cd4b8374bb7e04f3e2ba65577
-Size: 69262
-Filename: tuxbox-common_2+git1623+738d4630+738d463b19-3_all.ipk
+MD5Sum: a27fe7f2083debf7138fdbcf67ea23dc
+SHA256sum: fb4a503e24a972934268a0542eb78f8c768b88f2fd2f1f2277b272705679a2e1
+Size: 69250
+Filename: tuxbox-common_2+git1624+2f3a0000+2f3a000949-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3
 OE: tuxbox-common
