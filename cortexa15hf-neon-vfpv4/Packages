@@ -10391,8 +10391,8 @@ Version: 0.13+git7879+25c0dd80+25c0dd854b-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a856e6ce6a8f6c274df5472753f2732a
-SHA256sum: 5da1eed9f3d489646bd1182ac7751a3850fe9c40dc4b9ace163dcdb2c6e582c4
+MD5Sum: ca57626ddb31eb895613741d9653b0f3
+SHA256sum: e4afcebfea786499deaf3bcde45c9e35b37e48f2109ebc295e2dcdec173568e4
 Size: 642
 Filename: enigma2-plugin-extensions-eparted-dbg_0.13+git7879+25c0dd80+25c0dd854b-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-eparted.bb
@@ -10407,8 +10407,8 @@ Recommends: enigma2-dev, enigma2-plugin-extensions-eparted (= 0.13+git7879+25c0d
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e1c0008730a33d42d5b8ecf371be4b14
-SHA256sum: 7120f49c2103d4783012abe7cbfe3830f955bed4852af44b87157f03b4176e8a
+MD5Sum: f2d4748153ec90d42a2ebf8828a91ded
+SHA256sum: 2db16e2cc08fb7bf054be14b32052d305153b9593741f1a6f68c34bd49e589d0
 Size: 696
 Filename: enigma2-plugin-extensions-eparted-dev_0.13+git7879+25c0dd80+25c0dd854b-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-eparted.bb
@@ -10422,8 +10422,8 @@ Version: 0.13+git7879+25c0dd80+25c0dd854b-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0508b2a10ab3eb658f5ca2d689b3f7c9
-SHA256sum: eb8d930ebdb1c6c473c5583a839abc26dabcb9fb270d0d90db7946df301fdd84
+MD5Sum: aa24d7da8173ea3dbf1ba11b1f5fbcfd
+SHA256sum: 48c21744d03ef5092d35ab384385e4991071aa9d5d7a54827369fe65af5b683c
 Size: 7374
 Filename: enigma2-plugin-extensions-eparted-src_0.13+git7879+25c0dd80+25c0dd854b-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-eparted.bb
@@ -10438,8 +10438,8 @@ Depends: enigma2, parted, util-linux-blkid
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 187d6e931a1a48600f1afb562524a779
-SHA256sum: 2b51b85c3b6c497644e1480121fc83a080737af2934c2414a8f6c11d5d798cf4
+MD5Sum: 831768e51378413d74a3b240ca537b58
+SHA256sum: 9c9c96a456ea2debe84e7745003032a760dc43b72e50e1e4cb2cf9c886cc034d
 Size: 21966
 Filename: enigma2-plugin-extensions-eparted_0.13+git7879+25c0dd80+25c0dd854b-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-eparted.bb
@@ -10687,14 +10687,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-footonsat-dbg
-Version: 11.7+git608+8b7c5100+8b7c510c3a-r0
+Version: 11.7+git609+e874c3d0+e874c3de07-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: fairbird
-MD5Sum: 17e20b02c3283b08d9080b31d3e9f538
-SHA256sum: bd08fac7aa51fecb9816bde1fbccf5f892b0e9d990e9c2e7f6cf41bbd2cef504
-Size: 690
-Filename: enigma2-plugin-extensions-footonsat-dbg_11.7+git608+8b7c5100+8b7c510c3a-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 1eb0d2ffe7f83617520486853035df82
+SHA256sum: b234f771e988db39c5eedbb251acbcf292c810c2af6baacfb88f9f781cc73761
+Size: 688
+Filename: enigma2-plugin-extensions-footonsat-dbg_11.7+git609+e874c3d0+e874c3de07-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-footonsat.bb
 Description: FootOnsat plugin for football match schedules - Debugging files
 OE: enigma2-plugin-extensions-footonsat
@@ -10703,15 +10703,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-footonsat-dev
-Version: 11.7+git608+8b7c5100+8b7c510c3a-r0
-Recommends: alsa-utils-aplay-dev, curl-dev, curl-impersonate-dev, enigma2-plugin-extensions-footonsat (= 11.7+git608+8b7c5100+8b7c510c3a-r0), ffmpeg-dev, gstreamer1.0-plugins-bad-mpegtsmux-dev, python3-beautifulsoup4-dev, python3-datetime-dev, python3-difflib-dev, python3-email-dev, python3-io-dev, python3-json-dev, python3-pillow-dev, python3-requests-dev, python3-six-dev, python3-sqlite3-dev, python3-threading-dev, python3-ujson-dev
+Version: 11.7+git609+e874c3d0+e874c3de07-r0
+Recommends: alsa-utils-aplay-dev, curl-dev, curl-impersonate-dev, enigma2-plugin-extensions-footonsat (= 11.7+git609+e874c3d0+e874c3de07-r0), ffmpeg-dev, gstreamer1.0-plugins-bad-mpegtsmux-dev, python3-beautifulsoup4-dev, python3-datetime-dev, python3-difflib-dev, python3-email-dev, python3-io-dev, python3-json-dev, python3-pillow-dev, python3-requests-dev, python3-six-dev, python3-sqlite3-dev, python3-threading-dev, python3-ujson-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: fairbird
-MD5Sum: 3ac9ad4f993ae915cc394cae901da8f5
-SHA256sum: b6d0d1065be0ca481e866ee0a336d8558dcefe564877199f106aa8a175ded508
-Size: 862
-Filename: enigma2-plugin-extensions-footonsat-dev_11.7+git608+8b7c5100+8b7c510c3a-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 98c9a78b3b2848bdeb92ba24b720dfb5
+SHA256sum: 535366236284f84e9df831e647f85bfb4c1a2ebd1c1497b7052545a535cad598
+Size: 860
+Filename: enigma2-plugin-extensions-footonsat-dev_11.7+git609+e874c3d0+e874c3de07-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-footonsat.bb
 Description: FootOnsat plugin for football match schedules - Development files
 OE: enigma2-plugin-extensions-footonsat
@@ -10720,15 +10720,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-footonsat
-Version: 11.7+git608+8b7c5100+8b7c510c3a-r0
+Version: 11.7+git609+e874c3d0+e874c3de07-r0
 Depends: alsa-utils-aplay, curl, curl-impersonate, ffmpeg, gstreamer1.0-plugins-bad-mpegtsmux, python3-beautifulsoup4, python3-datetime, python3-difflib, python3-email, python3-io, python3-json, python3-pillow, python3-requests, python3-six, python3-sqlite3, python3-threading, python3-ujson
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: fairbird
-MD5Sum: 22b9ff647b3a329aace013aa1a9b911b
-SHA256sum: 75352d383802351e91848e9bac593451cc436eebf6d382c06a8fb71d09913062
-Size: 42837964
-Filename: enigma2-plugin-extensions-footonsat_11.7+git608+8b7c5100+8b7c510c3a-r0_cortexa15hf-neon-vfpv4.ipk
+MD5Sum: 60e4b5285eccefc5aed1bafb8fafeca2
+SHA256sum: 69bd5366c7e7c22445e96c1a6d85159bf5b419669719d965a3ae77ec4c631c81
+Size: 42842748
+Filename: enigma2-plugin-extensions-footonsat_11.7+git609+e874c3d0+e874c3de07-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-footonsat.bb
 Description: FootOnsat plugin for football match schedules
 OE: enigma2-plugin-extensions-footonsat
