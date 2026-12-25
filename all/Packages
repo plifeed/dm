@@ -2517,6 +2517,22 @@ OE: enigma2-plugin-extensions-simplezoom-panel
 License: GPL-2.0-or-later
 Priority: required
 
+Package: enigma2-plugin-extensions-simplysports
+Version: 7.7+git481+179567c0+179567c35c-r0
+Section: multimedia
+Architecture: all
+Maintainer: Reali22
+MD5Sum: dfe972766692731aa3ac969673e5f9b2
+SHA256sum: 36a7483d4b7a8872d7863acc94ca916e9acb55c43ebfb5baaa72b1f6e59fae79
+Size: 20069566
+Filename: enigma2-plugin-extensions-simplysports_7.7+git481+179567c0+179567c35c-r0_all.ipk
+Source: enigma2-plugin-extensions-simplysports.bb
+Description: SimplySports - Sports fixtures and results plugin for Enigma2
+OE: enigma2-plugin-extensions-simplysports
+HomePage: https://github.com/Ahmed-Mohammed-Abbas/SimplySports
+License: GPL-2.0-or-later
+Priority: required
+
 Package: enigma2-plugin-extensions-stalkerportalconverter-dbg
 Version: 1.7-git157+888a9b40+888a9b48fd-r0
 Section: devel
@@ -11495,14 +11511,14 @@ License: Bitstream-Vera
 Priority: optional
 
 Package: tuxbox-common-dbg
-Version: 2+git1627+d8b36ad0+d8b36adee6-3
+Version: 2+git1628+8640d450+8640d455cd-3
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: a4e0db9e4e1dc16fc816e0d288f8ef8e
-SHA256sum: 9118aa8d8f5534080d4acde387a209f58ef04b53c3f49036d222daf39e9beaef
+MD5Sum: 07064f06e94206a3381daa50a8fc0ed9
+SHA256sum: ac839174659a00ee5fe38e163f1c9dc8cf86dc3f651e20a58e81a087c116c94f
 Size: 570
-Filename: tuxbox-common-dbg_2+git1627+d8b36ad0+d8b36adee6-3_all.ipk
+Filename: tuxbox-common-dbg_2+git1628+8640d450+8640d455cd-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Debugging files
 OE: tuxbox-common
@@ -11510,15 +11526,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common-dev
-Version: 2+git1627+d8b36ad0+d8b36adee6-3
-Recommends: tuxbox-common (>= 2+git1627+d8b36ad0+d8b36adee6-3), tuxbox-common (<< 2+git1627+d8b36ad0+d8b36adee6-3.0), xz-dev
+Version: 2+git1628+8640d450+8640d455cd-3
+Recommends: tuxbox-common (>= 2+git1628+8640d450+8640d455cd-3), tuxbox-common (<< 2+git1628+8640d450+8640d455cd-3.0), xz-dev
 Section: devel
 Architecture: all
 Maintainer: PLi team
-MD5Sum: fde5fbebbc91864d9817714b67ac2a04
-SHA256sum: e178a737b58d741c6755cb4c6f97471a5c7593ef464cf0fea34af1b7f0842abf
+MD5Sum: 914a4a5c24e531c67d6232db8c6aac4d
+SHA256sum: 7455e618cbec019bbccadfd87d267136cfee8b4fd9a58f622f741ebfaaaa932e
 Size: 622
-Filename: tuxbox-common-dev_2+git1627+d8b36ad0+d8b36adee6-3_all.ipk
+Filename: tuxbox-common-dev_2+git1628+8640d450+8640d455cd-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3 - Development files
 OE: tuxbox-common
@@ -11526,15 +11542,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tuxbox-common
-Version: 2+git1627+d8b36ad0+d8b36adee6-3
+Version: 2+git1628+8640d450+8640d455cd-3
 Depends: xz
 Section: base
 Architecture: all
 Maintainer: PLi team
-MD5Sum: cd18cb780920314276d2813e4ecc39d1
-SHA256sum: 30ee2b1ff9be9ae0a692a85235bc9660be007bbcf129dbcf85ea779626dbbdb2
+MD5Sum: 4e1f32dbbe73c5a87aace9a4ac7986d4
+SHA256sum: 3ccdcc8acf433ba394783369e47e8188cc39f2774d6fd998e96552abeb55fea4
 Size: 69276
-Filename: tuxbox-common_2+git1627+d8b36ad0+d8b36adee6-3_all.ipk
+Filename: tuxbox-common_2+git1628+8640d450+8640d455cd-3_all.ipk
 Source: tuxbox-common.bb
 Description: tuxbox-common version 2+git-3
 OE: tuxbox-common
