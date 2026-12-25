@@ -12395,8 +12395,8 @@ Version: V1.0-git3+162539a0+162539a17d-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0cf6234fea9c378186d79054883f6b59
-SHA256sum: dce10296d17e278905d0696e6ab291177d52c7282c3db9eec35716d83bfc702d
+MD5Sum: 1cba84a93146acc7babbbf273640d224
+SHA256sum: c028881b79291b14e1359bdfdbb3c35bd75669b83b57664f900223777d62734f
 Size: 708
 Filename: enigma2-plugin-extensions-stbkodilauncher-dbg_V1.0-git3+162539a0+162539a17d-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-stbkodilauncher.bb
@@ -12411,8 +12411,8 @@ Recommends: enigma2-plugin-extensions-stbkodilauncher (= V1.0-git3+162539a0+1625
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 048e248aafb824a294b6044bf8cdf508
-SHA256sum: 2a9ae72d0c5717618a39c178940c4235b591f319b6da8c96c446259f6abeaec6
+MD5Sum: 3d4cc1437e82513a10e4c4ed48eab806
+SHA256sum: b8a36c0c8cc48903bc0ee077e4c4ec0021768e9e33e04960f4ee2777718d8c97
 Size: 768
 Filename: enigma2-plugin-extensions-stbkodilauncher-dev_V1.0-git3+162539a0+162539a17d-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-stbkodilauncher.bb
@@ -12426,8 +12426,8 @@ Version: V1.0-git3+162539a0+162539a17d-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: aceed72cd85dbc8fe2d6006c94dea4fc
-SHA256sum: 0383ea2c169c0baaeeea876a4080ff35974f16198a568e6af432d98f964885e6
+MD5Sum: 595d802dba710f56f10209d982736680
+SHA256sum: 0a41583061fbd1d4a0e197167b8fa7b302e2aaecace0220aa461ac39f6ca4559
 Size: 2702
 Filename: enigma2-plugin-extensions-stbkodilauncher-src_V1.0-git3+162539a0+162539a17d-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-stbkodilauncher.bb
@@ -12445,8 +12445,8 @@ Conflicts: enigma2-plugin-extensions-kodi
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e888ca55427e556cfd3d79c24c7e42e9
-SHA256sum: f6cfee016e6450061313a6011444ec82a34dea098e2a5f9cfdaa2cbfbd7fc18f
+MD5Sum: 65cac2c09a6eabe0d0b89c25e5a6e6ea
+SHA256sum: a620f4bc3fe4a437082846df075b3ff34baf124c56e2b9d18deb6c229bd5ac8f
 Size: 7576
 Filename: enigma2-plugin-extensions-stbkodilauncher_V1.0-git3+162539a0+162539a17d-r0_cortexa15hf-neon-vfpv4.ipk
 Source: enigma2-plugin-extensions-stbkodilauncher.bb
@@ -52801,16 +52801,16 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: inotify-tools-dbg
-Version: 4.26.298-r0
+Version: 4.26.302-r0
 Recommends: glibc-dbg, libgcc-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 9250ab17e33d2d4e1275a7669f8a4ca0
-SHA256sum: a8678f6e55b69bb25f5ffeceddaf02d08f22f2fe5118ae06d03bb483dec9b98f
-Size: 67358
-Filename: inotify-tools-dbg_4.26.298-r0_cortexa15hf-neon-vfpv4.ipk
-Source: inotify-tools_4.26.298.bb
+MD5Sum: dfa4d89a6c6b2b68bade223c74b65a2b
+SHA256sum: 5789ce93d4fe7bb6964ab13b5af3deaab9510d2dd65e210fb40f3b70d9368e8f
+Size: 67360
+Filename: inotify-tools-dbg_4.26.302-r0_cortexa15hf-neon-vfpv4.ipk
+Source: inotify-tools_4.26.302.bb
 Description: Command line tools and C library providing a simple interface to inotify - Debugging files
 OE: inotify-tools
 HomePage: https://github.com/inotify-tools/inotify-tools
@@ -52818,17 +52818,17 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: inotify-tools-dev
-Version: 4.26.298-r0
+Version: 4.26.302-r0
 Depends: libinotifytools
-Recommends: glibc-dev, inotify-tools (= 4.26.298-r0), libgcc-dev, libinotifytools-dev, libstd-rs-dev
+Recommends: glibc-dev, inotify-tools (= 4.26.302-r0), libgcc-dev, libinotifytools-dev, libstd-rs-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2e3ddfb0fecbfcb84129584784b602b7
-SHA256sum: 3d995ffe2f510948f78fbaf2c39a535f65937db7d50d771b3af1c64ac913d332
-Size: 12874
-Filename: inotify-tools-dev_4.26.298-r0_cortexa15hf-neon-vfpv4.ipk
-Source: inotify-tools_4.26.298.bb
+MD5Sum: 8e33e768899b391b0e2a33624195309d
+SHA256sum: ebeb42dfdc907a4215a542f8b817d4c5310d4050445e78d6a76f3a3cc3cd3f0d
+Size: 12872
+Filename: inotify-tools-dev_4.26.302-r0_cortexa15hf-neon-vfpv4.ipk
+Source: inotify-tools_4.26.302.bb
 Description: Command line tools and C library providing a simple interface to inotify - Development files
 OE: inotify-tools
 HomePage: https://github.com/inotify-tools/inotify-tools
@@ -52836,15 +52836,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: inotify-tools-doc
-Version: 4.26.298-r0
+Version: 4.26.302-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3078302844215d2b788b6db21f300711
-SHA256sum: 768e2321b15e9da36bfce2e5fb876cac9db66189dcd6bb3a4757ebf5767db41a
-Size: 7092
-Filename: inotify-tools-doc_4.26.298-r0_cortexa15hf-neon-vfpv4.ipk
-Source: inotify-tools_4.26.298.bb
+MD5Sum: 7fd59ec5e3160fffbf5f103433204292
+SHA256sum: 211537654fa8a9ea39ea508fc2c366f65f80c7336ebd01403406dd57bafdd1b7
+Size: 7134
+Filename: inotify-tools-doc_4.26.302-r0_cortexa15hf-neon-vfpv4.ipk
+Source: inotify-tools_4.26.302.bb
 Description: Command line tools and C library providing a simple interface to inotify - Documentation files
 OE: inotify-tools
 HomePage: https://github.com/inotify-tools/inotify-tools
@@ -52852,16 +52852,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: inotify-tools
-Version: 4.26.298-r0
+Version: 4.26.302-r0
 Depends: libc6 (>= 2.44+git0+21db70be62), libgcc1 (>= 16.2.0)
 Section: console/devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 069bec135696ce9d05a9f95a58217054
-SHA256sum: 34211884f0fa1e0f76ba063df11a49f36ddf80fb9eb7c1c6c75da5f49e39596d
-Size: 288992
-Filename: inotify-tools_4.26.298-r0_cortexa15hf-neon-vfpv4.ipk
-Source: inotify-tools_4.26.298.bb
+MD5Sum: f5eb1992cd8f575ed6f1a1a1c91a3065
+SHA256sum: 1676efbaa629e45ef59472c13c31600c7dee40a5389db3590e158750668a03af
+Size: 288988
+Filename: inotify-tools_4.26.302-r0_cortexa15hf-neon-vfpv4.ipk
+Source: inotify-tools_4.26.302.bb
 Description: Command line tools and C library providing a simple interface to inotify
 OE: inotify-tools
 HomePage: https://github.com/inotify-tools/inotify-tools
@@ -55397,9 +55397,9 @@ Recommends: kernel-module-ext2
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 825026a66949986553360ebd25c5dab2
-SHA256sum: a2bc64b9862971960103cf7fc77fe2d082556b3c5998e31e656291aa5dad71c5
-Size: 60141228
+MD5Sum: abd35184c5ce755b2d6e1415247f22ec
+SHA256sum: 81a60d0ed4c6520798b26378b90f563f12fe87bc43b02d0c2b4e32d88aeac8ba
+Size: 60141224
 Filename: kodi-addon-inputstream-adaptive-piers_22.3.24+gitr0+7efc0f91b4_a4a4172467-r2_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-inputstream-adaptive-piers_git.bb
 Description: kodi inputstream addon for several manifest types
@@ -55445,9 +55445,9 @@ Depends: libc6 (>= 2.44+git0+21db70be62), libcrypto4 (>= 4.1.1), libgcc1 (>= 16.
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 03be240500d580bf753794f3f0df1d3f
-SHA256sum: 5dc7dbdb52647d254057988d149bd705f16086f23356dd78da7cca579a68bcb5
-Size: 578340
+MD5Sum: 8b1536a2048b7fab81d96cad49f2ac80
+SHA256sum: 5efb6e9b58b52e55e491002a3a90da395eef24f6789a24f020d93f5ea4885ba7
+Size: 578318
 Filename: kodi-addon-inputstream-rtmp-piers_22.1.3+gitr0+c30b1ac62b-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-inputstream-rtmp-piers_git.bb
 Description: kodi inputstream addon for rtmp
@@ -55495,9 +55495,9 @@ Depends: libc6 (>= 2.44+git0+21db70be62), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 735bd35f3938e522715e0b7c7f43fd78
-SHA256sum: 755399329c39ec2b61cbd3f53851fb392b7699ace64c1a4454cbc75e2be20ae4
-Size: 1405016
+MD5Sum: bbcd967004a4a3bcbb4d1d8dc701b1aa
+SHA256sum: 74410f20f25069944dc1611e154936c54964de10c1630c0acbe43548ed3e8d30
+Size: 1404940
 Filename: kodi-addon-visualization-fishbmc_22.1.2+gitr0+b48a1740e7-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-fishbmc_git.bb
 Description: Kodi visualization.fishbmc music visualization
@@ -55546,9 +55546,9 @@ Depends: libc6 (>= 2.44+git0+21db70be62), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 4a7cea72665abe179ce3246934d066f5
-SHA256sum: 9e642b8101c784bfe76e9e9f6805fcc903a08ffdc136c7a43015d2278b1d5fe5
-Size: 2119690
+MD5Sum: cf69eecdcbc635ed398d48a4767cc785
+SHA256sum: e339963084de0ac4a58df5b9fc7c011aa5500d915786d42b8f520923d325936b
+Size: 2119500
 Filename: kodi-addon-visualization-matrix_22.1.1+gitr0+e28964f8dd-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-matrix_git.bb
 Description: Kodi visualization.matrix music visualization
@@ -55597,9 +55597,9 @@ Depends: libc6 (>= 2.44+git0+21db70be62), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: baec6b3e48cf18a6328c3d9796487e00
-SHA256sum: 910ac403c38ce779eb7f6c5a08629abe43b27feb62c8253d071de23ad38a5470
-Size: 1344724
+MD5Sum: f90304daa1b75ff5e950a8c05cd69bfc
+SHA256sum: b028bab386482fb2dfb669eaa72e1ad7fb0e3294a211d6283e20c7b248794687
+Size: 1344712
 Filename: kodi-addon-visualization-pictureit_22.1.1+gitr0+a97f32e2f9-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-pictureit_git.bb
 Description: Kodi visualization.pictureit music visualization
@@ -55648,9 +55648,9 @@ Depends: libc6 (>= 2.44+git0+21db70be62), libgcc1 (>= 16.2.0), libjsoncpp27 (>= 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 35f53dd5998aa37a61b441389faf0f99
-SHA256sum: d1d369f9c4b7b4982cd51a2c51da4a96567fd21ceb6698c39e485b075f33da1e
-Size: 26625532
+MD5Sum: 48f5290a01c95434820956d18c243635
+SHA256sum: dff62ec59c750012a28bb7cb4ecff41204a14a743f6c501ee1ce4460216eb380
+Size: 26625688
 Filename: kodi-addon-visualization-shadertoy_22.1.1+gitr0+3d2b458886-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-shadertoy_git.bb
 Description: Kodi visualization.shadertoy music visualization
@@ -55699,9 +55699,9 @@ Depends: libc6 (>= 2.44+git0+21db70be62), libgcc1 (>= 16.2.0), libkodiplatform, 
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b74bd13e5e5257ab12f6d8d769db2997
-SHA256sum: 0f3a7c0488210635703b8ee43396e838a5422b65ef4b04ad9fd20cde0e88cca5
-Size: 1421974
+MD5Sum: e0103da0b80c816196fd857afbe76f74
+SHA256sum: 35008c42a8a7a99b1539cc70d5a560da769ffd867d22c27afdb9310a7e1c3635
+Size: 1422040
 Filename: kodi-addon-visualization-waveform_22.1.1+gitr0+024541cfd3-r1_cortexa15hf-neon-vfpv4.ipk
 Source: kodi-addon-visualization-waveform_git.bb
 Description: Kodi visualization.waveform music visualization
@@ -60418,9 +60418,9 @@ Recommends: glibc-dbg, libgcc-dbg, libiso9660-dbg, libstdc++-dbg, libudf-dbg, nc
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 87849ceb58ed85ebfa4bc5e00400f5bb
-SHA256sum: abd0890ce752efdca4c177e689b01625254e23fb56f71371ca46996041e91b8d
-Size: 759256
+MD5Sum: 5d303d4d01967640a82368cb274bd5bc
+SHA256sum: ebd368f0761480c7311a48090b2e6c5c6894f9b624ad0584bee1a1c876c2ae8c
+Size: 759266
 Filename: libcdio-dbg_2.4.0-r0_cortexa15hf-neon-vfpv4.ipk
 Source: libcdio_2.4.0.bb
 Description: The GNU Compact Disc Input and Control library (libcdio) contains a library for CD-ROM and CD image access. - Debugging files
@@ -71718,17 +71718,17 @@ License: BSD-3-Clause
 Priority: optional
 
 Package: libinotifytools0
-Version: 4.26.298-r0
+Version: 4.26.302-r0
 Depends: libc6 (>= 2.44+git0+21db70be62), libgcc1 (>= 16.2.0)
 Provides: libinotifytools
 Section: console/devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d720b58d4916b82b1ea630e6caf4c490
-SHA256sum: 9a1f3b140eaedcda8f13a9582f9d5f69875859f28850ab0cef71947490d169a2
+MD5Sum: 97d3d4c9616fe65f7f863ceda0b749ba
+SHA256sum: 0c00e8336a5d4d1aff217cd9375573e1084d861e01223f9f85fef9f2d2d93e92
 Size: 220186
-Filename: libinotifytools0_4.26.298-r0_cortexa15hf-neon-vfpv4.ipk
-Source: inotify-tools_4.26.298.bb
+Filename: libinotifytools0_4.26.302-r0_cortexa15hf-neon-vfpv4.ipk
+Source: inotify-tools_4.26.302.bb
 Description: Command line tools and C library providing a simple interface to inotify
 OE: inotify-tools
 HomePage: https://github.com/inotify-tools/inotify-tools
@@ -77411,17 +77411,17 @@ License: LGPL-2.1-only
 Priority: optional
 
 Package: libplist++-2.0-12
-Version: 2.8.1-r0
-Depends: libc6 (>= 2.44+git0+21db70be62), libgcc1 (>= 16.2.0), libplist-2.0-12 (>= 2.8.1), libstdc++6 (>= 16.2.0)
+Version: 2.9.0-r0
+Depends: libc6 (>= 2.44+git0+21db70be62), libgcc1 (>= 16.2.0), libplist-2.0-12 (>= 2.9.0), libstdc++6 (>= 16.2.0)
 Provides: libplist++
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 37371b26263c1ad69a060b2d7871e090
-SHA256sum: f9e90aa89d45010d39cf17f895535a0df0f7e2e1162dd8ce8e863a7f396fc56d
-Size: 18284
-Filename: libplist++-2.0-12_2.8.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libplist_2.8.1.bb
+MD5Sum: f2a9e9aa49eb755b2175b20dcf45957f
+SHA256sum: ef7b87e9609ca9890a93cccaaeb9e92feddd6d342c8be5bf742d9c3e14db4359
+Size: 18306
+Filename: libplist++-2.0-12_2.9.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libplist_2.9.0.bb
 Description: A library to handle Apple Property List format whereas it's binary or XML
 OE: libplist
 HomePage: https://github.com/libimobiledevice/libplist
@@ -77429,17 +77429,17 @@ License: GPL-2.0-only AND LGPL-2.1-only
 Priority: optional
 
 Package: libplist-2.0-12
-Version: 2.8.1-r0
+Version: 2.9.0-r0
 Depends: libc6 (>= 2.44+git0+21db70be62)
 Provides: libplist
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e4c5542708d0804c256a8732bfd96c86
-SHA256sum: cd44b716bafffce0c561b7eaf6533942038173868aed05cd49454e27a25f85bb
-Size: 48882
-Filename: libplist-2.0-12_2.8.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libplist_2.8.1.bb
+MD5Sum: 74330fa0c2bafd7390a45e7fc7235612
+SHA256sum: f91832fa1d54a16047225f57a110d1996675bbcea4bac8c289283431562c8b64
+Size: 50150
+Filename: libplist-2.0-12_2.9.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libplist_2.9.0.bb
 Description: A library to handle Apple Property List format whereas it's binary or XML
 OE: libplist
 HomePage: https://github.com/libimobiledevice/libplist
@@ -77447,17 +77447,17 @@ License: GPL-2.0-only AND LGPL-2.1-only
 Priority: optional
 
 Package: libplist-2.0-dbg
-Version: 2.8.1-r0
+Version: 2.9.0-r0
 Provides: libplist-dbg
 Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b50e482de7817828774619d6209a7d20
-SHA256sum: 75ba19d7d8d05f6bdb0edea1b1a7de7ec47be2ed4512f01deb7d44134500ae79
-Size: 412094
-Filename: libplist-2.0-dbg_2.8.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libplist_2.8.1.bb
+MD5Sum: f2dbc96280cdaea87dfaccac45c68868
+SHA256sum: 93cc8992b88d163f2219033d6e51d4bb15de18e1a20eb6d151b811ff9d5f1315
+Size: 418470
+Filename: libplist-2.0-dbg_2.9.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libplist_2.9.0.bb
 Description: A library to handle Apple Property List format whereas it's binary or XML - Debugging files
 OE: libplist
 HomePage: https://github.com/libimobiledevice/libplist
@@ -77465,18 +77465,18 @@ License: GPL-2.0-only AND LGPL-2.1-only
 Priority: optional
 
 Package: libplist-2.0-dev
-Version: 2.8.1-r0
+Version: 2.9.0-r0
 Depends: libplist, libplist++
 Provides: libplist-dev
-Recommends: glib-2.0-dev, glibc-dev, libgcc-dev, libplist++-dev, libplist-2.0-12 (= 2.8.1-r0), libstdc++-dev, libxml2-dev, python3-dev, swig-dev
+Recommends: glib-2.0-dev, glibc-dev, libgcc-dev, libplist++-dev, libplist-2.0-12 (= 2.9.0-r0), libstdc++-dev, libxml2-dev, python3-dev, swig-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b7356e02c81f3447be68323c85213d5b
-SHA256sum: 2a3f9336cee66f53358a236ca4b18baf1cb004712c2ac7e85bf28e83e1a5ad81
-Size: 14746
-Filename: libplist-2.0-dev_2.8.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libplist_2.8.1.bb
+MD5Sum: 22e879ee57059b39da734e765a5e4cf1
+SHA256sum: 4e6472297abc8376eb80a6f54fbca0b2e0b8bcb4e822eaa5701d1275a1173f81
+Size: 14848
+Filename: libplist-2.0-dev_2.9.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libplist_2.9.0.bb
 Description: A library to handle Apple Property List format whereas it's binary or XML - Development files
 OE: libplist
 HomePage: https://github.com/libimobiledevice/libplist
@@ -77484,16 +77484,16 @@ License: GPL-2.0-only AND LGPL-2.1-only
 Priority: optional
 
 Package: libplist-2.0-doc
-Version: 2.8.1-r0
+Version: 2.9.0-r0
 Provides: libplist-doc
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 29b3a05ea35b69200cd7ed740dd51650
-SHA256sum: b81d9d70d4c7db932bcdd4b0fea74d4034501034a4ea8c1ed307460e2130ac1d
-Size: 2384
-Filename: libplist-2.0-doc_2.8.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libplist_2.8.1.bb
+MD5Sum: c89a04e8b0345dcc1fe04522895e3bb5
+SHA256sum: 3d522c88862cf1c386cc1432f41a4a797c0231b7d7fc81ede0bcbcbdf85d0d6c
+Size: 2382
+Filename: libplist-2.0-doc_2.9.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libplist_2.9.0.bb
 Description: A library to handle Apple Property List format whereas it's binary or XML - Documentation files
 OE: libplist
 HomePage: https://github.com/libimobiledevice/libplist
@@ -77501,17 +77501,17 @@ License: GPL-2.0-only AND LGPL-2.1-only
 Priority: optional
 
 Package: libplist-2.0-utils
-Version: 2.8.1-r0
-Depends: libc6 (>= 2.44+git0+21db70be62), libplist-2.0-12 (>= 2.8.1)
+Version: 2.9.0-r0
+Depends: libc6 (>= 2.44+git0+21db70be62), libplist-2.0-12 (>= 2.9.0)
 Provides: libplist-utils
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ab268bb6b64b0c7ff341779512a6ff92
-SHA256sum: c42be8ac84052b470f93754c68134ff8c5d428bab4b9bcce762ae748fbc90f3c
-Size: 7406
-Filename: libplist-2.0-utils_2.8.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: libplist_2.8.1.bb
+MD5Sum: a838f5665bbb6fce87250a167d28067a
+SHA256sum: b417282988e5fd92807b155d6b6369b81c5843081e6a6eebc74929043533c729
+Size: 7402
+Filename: libplist-2.0-utils_2.9.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: libplist_2.9.0.bb
 Description: A library to handle Apple Property List format whereas it's binary or XML
 OE: libplist
 HomePage: https://github.com/libimobiledevice/libplist
@@ -82330,9 +82330,9 @@ Provides: libudf
 Section: libs
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0c79384e2eb8d49d7e864258ce216665
-SHA256sum: 1601cc4bfc9ef4bceea307dfcbf0711724876c991ecedc129f3bdfab41e24301
-Size: 8334
+MD5Sum: 4896459f2558c5b3f11452f3953e6665
+SHA256sum: 95c3902a3a8d4e29af41875554793a6e403368343fd40d0d53ddb100e02b0daf
+Size: 8344
 Filename: libudf0_2.4.0-r0_cortexa15hf-neon-vfpv4.ipk
 Source: libcdio_2.4.0.bb
 Description: libcdio udf library
@@ -97818,16 +97818,16 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: mpd-dbg
-Version: 0.25.2-r0
+Version: 0.25.3-r0
 Recommends: alsa-lib-dbg, dbus-lib-dbg, expat-dbg, faad2-dbg, fluidsynth-dbg, fmt-dbg, glibc-dbg, libao-dbg, libavahi-client-dbg, libavahi-common-dbg, libavcodec-dbg, libavfilter-dbg, libavformat-dbg, libavutil-dbg, libbz2-dbg, libcdio-dbg, libcurl-dbg, libflac-dbg, libgcc-dbg, libicui18n-dbg, libicuuc-dbg, libiso9660-dbg, libjack-dbg, libmodplug-dbg, libogg-dbg, libopus-dbg, libpcre2-dbg, libpipewire-dbg, libpulse-dbg, libsamplerate0-dbg, libsndfile1-dbg, libsqlite3-dbg, libstdc++-dbg, libupnp-dbg, libvorbis-dbg, mpg123-dbg, openal-soft-dbg, wavpack-dbg, zlib-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 21d4cd38c7ad38674e734473fe21ee8f
-SHA256sum: 4dad13c7144d636e3942e5781e5613e8d68956fc1b5be7ff6b1ec4b98028738a
-Size: 20523360
-Filename: mpd-dbg_0.25.2-r0_cortexa15hf-neon-vfpv4.ipk
-Source: mpd_0.25.2.bb
+MD5Sum: 413d22e4c1e5cf58886441ee140dc957
+SHA256sum: 801ce911f3aec0ef4b1a50544120e54f9b750b4aa61dc612513235dddc0417f1
+Size: 20519098
+Filename: mpd-dbg_0.25.3-r0_cortexa15hf-neon-vfpv4.ipk
+Source: mpd_0.25.3.bb
 Description: Music Player Daemon - Debugging files
 OE: mpd
 HomePage: http://www.musicpd.org
@@ -97835,16 +97835,16 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: mpd-dev
-Version: 0.25.2-r0
-Recommends: alsa-lib-dev, base-files-dev, base-passwd-dev, bzip2-dev, curl-dev, dbus-dev, dbus-lib-dev, expat-dev, faad2-dev, ffmpeg-dev, flac-dev, fluidsynth-dev, fmt-dev, glibc-dev, icu-dev, jack-dev, libao-dev, libavahi-client-dev, libavahi-common-dev, libavcodec-dev, libavfilter-dev, libavformat-dev, libavutil-dev, libbz2-dev, libcdio-dev, libcurl-dev, libflac-dev, libgcc-dev, libicui18n-dev, libicuuc-dev, libiso9660-dev, libjack-dev, libmodplug-dev, libogg-dev, libopus-dev, libpcre2-dev, libpipewire-dev, libpulse-dev, libsamplerate0-dev, libsndfile1-dev, libsqlite3-dev, libstdc++-dev, libupnp-dev, libvorbis-dev, mpd (= 0.25.2-r0), mpg123-dev, openal-soft-dev, shadow-dev, shadow-sysroot-dev, sqlite3-dev, wavpack-dev, yajl-dev, zlib-dev
+Version: 0.25.3-r0
+Recommends: alsa-lib-dev, base-files-dev, base-passwd-dev, bzip2-dev, curl-dev, dbus-dev, dbus-lib-dev, expat-dev, faad2-dev, ffmpeg-dev, flac-dev, fluidsynth-dev, fmt-dev, glibc-dev, icu-dev, jack-dev, libao-dev, libavahi-client-dev, libavahi-common-dev, libavcodec-dev, libavfilter-dev, libavformat-dev, libavutil-dev, libbz2-dev, libcdio-dev, libcurl-dev, libflac-dev, libgcc-dev, libicui18n-dev, libicuuc-dev, libiso9660-dev, libjack-dev, libmodplug-dev, libogg-dev, libopus-dev, libpcre2-dev, libpipewire-dev, libpulse-dev, libsamplerate0-dev, libsndfile1-dev, libsqlite3-dev, libstdc++-dev, libupnp-dev, libvorbis-dev, mpd (= 0.25.3-r0), mpg123-dev, openal-soft-dev, shadow-dev, shadow-sysroot-dev, sqlite3-dev, wavpack-dev, yajl-dev, zlib-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: aba85c908421ed1049f883db315a288f
-SHA256sum: 6978db72dd951d88f9cec6cb54a1c73d56ba1583302f998ba36e1362467bd475
-Size: 920
-Filename: mpd-dev_0.25.2-r0_cortexa15hf-neon-vfpv4.ipk
-Source: mpd_0.25.2.bb
+MD5Sum: ed34d2753e777156bfae27aca8910b3a
+SHA256sum: b402071eab8da16e440900c4d71486884c3a6f569f7689949c23b73aa1521e3c
+Size: 918
+Filename: mpd-dev_0.25.3-r0_cortexa15hf-neon-vfpv4.ipk
+Source: mpd_0.25.3.bb
 Description: Music Player Daemon - Development files
 OE: mpd
 HomePage: http://www.musicpd.org
@@ -97852,15 +97852,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: mpd-doc
-Version: 0.25.2-r0
+Version: 0.25.3-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1ed1e3078584e251732d246b88acd8e7
-SHA256sum: 0455eb6faac352a9f23d9e9b7a85af42557954f9a32cf5bd62c8e7fde1afb0b6
-Size: 48844
-Filename: mpd-doc_0.25.2-r0_cortexa15hf-neon-vfpv4.ipk
-Source: mpd_0.25.2.bb
+MD5Sum: db687486aa79a89124e0d87f66447334
+SHA256sum: 0661049e976a0e14a503b9639725af8db6725ba1a25b47b77a28b1d0027d67f5
+Size: 49238
+Filename: mpd-doc_0.25.3-r0_cortexa15hf-neon-vfpv4.ipk
+Source: mpd_0.25.3.bb
 Description: Music Player Daemon - Documentation files
 OE: mpd
 HomePage: http://www.musicpd.org
@@ -97868,7 +97868,7 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: mpd
-Version: 0.25.2-r0
+Version: 0.25.3-r0
 Depends: base-files, base-passwd, faad2 (>= 2.11.4), libao4 (>= 1.2.0), libasound2 (>= 1.2.16.1), libavahi-client3 (>= 0.9~rc5), libavahi-common3 (>= 0.9~rc5), libavcodec63 (>= 9.1), libavfilter12 (>= 9.1), libavformat63 (>= 9.1), libavutil61 (>= 9.1), libbz2-1 (>= 1.0.8), libc6 (>= 2.44+git0+21db70be62), libcdio21 (>= 2.4.0), libcurl4 (>= 8.24.0), libdbus-1-3 (>= 1.16.6), libexpat1 (>= 2.11.0), libflac14 (>= 1.5.0), libfluidsynth3 (>= 2.6.4), libfmt12 (>= 12.2.1), libgcc1 (>= 16.2.0), libicui18n79 (>= 79.1), libicuuc79 (>= 79.1), libiso9660-13 (>= 2.4.0), libjack (>= 1.9.22), libmodplug1 (>= 0.8.9.2), libogg0 (>= 1.3.6), libopus0 (>= 1.6.1), libpcre2 (>= 10.49), libpipewire-0.3-0 (>= 1.6.12), libpulse0 (>= 17.0), libsamplerate0 (>= 0.2.2), libsndfile1 (>= 1.2.2), libsqlite3-0 (>= 3.55.0), libstdc++6 (>= 16.2.0), libupnp (>= 22.4.1), libvorbis (>= 1.3.7), libwavpack1 (>= 5.9.0), libz1 (>= 1.4), mpg123 (>= 1.34.1), openal-soft (>= 1.25.2), shadow
 Provides: mpd-systemd
 Replaces: mpd-systemd
@@ -97876,11 +97876,11 @@ Conflicts: mpd-systemd
 Section: base
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: d324c0bdda08daaf34b31c859bc9729b
-SHA256sum: 552985412e0c18aae3e9e0edb629fee9d9b2a5c80ab17c3c13c5c66215ac2e5b
-Size: 639710
-Filename: mpd_0.25.2-r0_cortexa15hf-neon-vfpv4.ipk
-Source: mpd_0.25.2.bb
+MD5Sum: de64e473721482c631c7e42593e73e97
+SHA256sum: c1550de1aff7a036c3368a634c22c884219dc5a65ba12972b0c3e5ddf92a163e
+Size: 640372
+Filename: mpd_0.25.3-r0_cortexa15hf-neon-vfpv4.ipk
+Source: mpd_0.25.3.bb
 Description: Music Player Daemon
 OE: mpd
 HomePage: http://www.musicpd.org
@@ -100878,13 +100878,13 @@ Priority: optional
 
 Package: openpli-enigma2-feed-dev
 Version: 1.0-r0
-Recommends: 7zip-dev, astra-sm-dev, autofs-dev, autossh-dev, bcmdhd-firmware-dev, bitstream-dev, bluez5-dev, brotli-dev, c-ares-dev, ccid-dev, cdfs-dev, channelsettings-enigma2-meta-dev, chrony-dev, cloudflare-dns-dev, cmdwrapper-dev, ctorrent-dev, cups-dev, curl-dev, curl-impersonate-dev, curlftpfs-ng-dev, dav1d-dev, davfs2-dev, dhrystone-dev, diffutils-dev, directfb-dev, djmount-dev, dmxcsa-dev, dosfstools-dev, dvb-apps-dev, dvb-usb-drivers-meta-dev, dvblast-dev, dvbsnoop-dev, dvdfs-dev, enigma2-binary-plugins-dev, enigma2-live555-dev, enigma2-plugin-drivers-usbserial-dev, enigma2-plugin-extensions-abertis-dev, enigma2-plugin-extensions-acherone-dev, enigma2-plugin-extensions-arabicsavior-dev, enigma2-plugin-extensions-archimede-m3uconverter-dev, enigma2-plugin-extensions-archivczsk-dev, enigma2-plugin-extensions-autobouquets-dev, enigma2-plugin-extensions-automatic-fullbackup-dev, enigma2-plugin-extensions-backupflash-dev, enigma2-plugin-extensions-backupsuite-dev, enigma2-plugin-extensions-bmediacenter-dev, enigma2-plugin-extensions-bouquetmakerxtream-dev, enigma2-plugin-extensions-calendar-dev, enigma2-plugin-extensions-chefkoch-dev, enigma2-plugin-extensions-chocholousek-picons-dev, enigma2-plugin-extensions-ciefpplugins-dev, enigma2-plugin-extensions-ciefpsettingspanel-dev, enigma2-plugin-extensions-ciefpxfiles-dev, enigma2-plugin-extensions-ciefpyoutube-dev, enigma2-plugin-extensions-ciplus-helper-dev, enigma2-plugin-extensions-commandcenter-dev, enigma2-plugin-extensions-crashlogviewer-dev, enigma2-plugin-extensions-dabstreamer-dev, enigma2-plugin-extensions-dlnabrowser-dev, enigma2-plugin-extensions-dlnaserver-dev, enigma2-plugin-extensions-e2embyclient-dev, enigma2-plugin-extensions-e2games-dev, enigma2-plugin-extensions-e2iplayer-dev, enigma2-plugin-extensions-e2m3u2bouquet-dev, enigma2-plugin-extensions-e2piconizer-dev, enigma2-plugin-extensions-e2tvplayer-dev, enigma2-plugin-extensions-enhancedmoviecenter-dev, enigma2-plugin-extensions-enigmalight-dev, enigma2-plugin-extensions-enigmawelt-dev, enigma2-plugin-extensions-eparted-dev, enigma2-plugin-extensions-epgimport-dev, enigma2-plugin-extensions-esame-dev, enigma2-plugin-extensions-estalker-dev, enigma2-plugin-extensions-fontinfo-dev, enigma2-plugin-extensions-footonsat-dev, enigma2-plugin-extensions-freechannels-dev, enigma2-plugin-extensions-fritzcall-dev, enigma2-plugin-extensions-gtiptvplayerpro-dev, enigma2-plugin-extensions-hbbtvplayer-dev, enigma2-plugin-extensions-hdmitest-dev, enigma2-plugin-extensions-hetweer-dev, enigma2-plugin-extensions-historyzapselector-dev, enigma2-plugin-extensions-infobarweather-dev, enigma2-plugin-extensions-iptv-org-playlists-dev, enigma2-plugin-extensions-jediepgxtream-dev, enigma2-plugin-extensions-keyadder-dev, enigma2-plugin-extensions-levi45addons-dev, enigma2-plugin-extensions-linuxsatpanel-dev, enigma2-plugin-extensions-lottoextended-dev, enigma2-plugin-extensions-mediaplayer3-dev, enigma2-plugin-extensions-mediathekcockpit-dev, enigma2-plugin-extensions-movemanager-dev, enigma2-plugin-extensions-moviebrowser-dev, enigma2-plugin-extensions-neoradio-dev, enigma2-plugin-extensions-oaweather-dev, enigma2-plugin-extensions-oemediathek-dev, enigma2-plugin-extensions-openvpnmanager-dev, enigma2-plugin-extensions-oscamstatus-dev, enigma2-plugin-extensions-pdfviewer-dev, enigma2-plugin-extensions-planerfs-dev, enigma2-plugin-extensions-plutotv-dev, enigma2-plugin-extensions-plutotvcockpit-dev, enigma2-plugin-extensions-ppanel-dev, enigma2-plugin-extensions-raedquicksignal-dev, enigma2-plugin-extensions-raiplay-dev, enigma2-plugin-extensions-rakutentvcockpit-dev, enigma2-plugin-extensions-remotechannelstreamconverter-dev, enigma2-plugin-extensions-samsungtvcockpit-dev, enigma2-plugin-extensions-schiffe-dev, enigma2-plugin-extensions-sdgradio-dev, enigma2-plugin-extensions-serienrecorder-dev, enigma2-plugin-extensions-simplezoom-panel-dev, enigma2-plugin-extensions-stalkerportalconverter-dev, enigma2-plugin-extensions-stbkodilauncher-dev, enigma2-plugin-extensions-streamlinksrv-dev, enigma2-plugin-extensions-subssupport-dev, enigma2-plugin-extensions-subssupportpro-dev, enigma2-plugin-extensions-sudoku-dev, enigma2-plugin-extensions-sundtekcontrolcenter-dev, enigma2-plugin-extensions-televideorai-dev, enigma2-plugin-extensions-tetris-dev, enigma2-plugin-extensions-transmission-stremio-dev, enigma2-plugin-extensions-ts-sateditor-dev, enigma2-plugin-extensions-tvgarden-dev, enigma2-plugin-extensions-tvmanager-dev, enigma2-plugin-extensions-vavoo-dev, enigma2-plugin-extensions-vcs-dev, enigma2-plugin-extensions-vhannibal-autosettings-dev, enigma2-plugin-extensions-vierg-dev, enigma2-plugin-extensions-visualweather-dev, enigma2-plugin-extensions-weathermsn-dev, enigma2-plugin-extensions-weatherplugin-dev, enigma2-plugin-extensions-webradiofs-dev, enigma2-plugin-extensions-wifi-manager-dev, enigma2-plugin-extensions-worldcam-dev, enigma2-plugin-extensions-xcdiamond-dev, enigma2-plugin-extensions-xcforever-dev, enigma2-plugin-extensions-xklass-dev, enigma2-plugin-extensions-xmodem-dev, enigma2-plugin-extensions-xstreamity-dev, enigma2-plugin-extensions-xtraevent-dev, enigma2-plugin-extensions-yampmusicplayer-dev, enigma2-plugin-extensions-youtube-dev, enigma2-plugin-security-firewall-dev, enigma2-plugin-skincomponents-kiddac-shared-skin-dev, enigma2-plugin-skincomponents-obsidian-fhd-cast-dev, enigma2-plugin-skincomponents-obsidian-fhd-dock-dev, enigma2-plugin-skincomponents-obsidian-fhd-edge-dev, enigma2-plugin-skincomponents-obsidian-fhd-k7-dev, enigma2-plugin-skincomponents-obsidian-fhd-matchday-dev, enigma2-plugin-skincomponents-obsidian-fhd-mawaqit-dev, enigma2-plugin-skincomponents-obsidian-fhd-nova-dev, enigma2-plugin-skincomponents-obsidian-fhd-posters-dev, enigma2-plugin-skincomponents-obsidian-fhd-slate-dev, enigma2-plugin-skincomponents-obsidian-fhd-stream-dev, enigma2-plugin-skincomponents-obsidian-fhd-subtitles-dev, enigma2-plugin-skincomponents-obsidian-fhd-synthwave-dev, enigma2-plugin-skins-army-moodblue-hd-dev, enigma2-plugin-skins-e2darkos-dev, enigma2-plugin-skins-glamouraurafhd-dev, enigma2-plugin-skins-kiddac-1080-onyx-dev, enigma2-plugin-skins-kiddac-1080-slyk-q-dev, enigma2-plugin-skins-kiddac-1080-slyk-r19-dev, enigma2-plugin-skins-pd1loi-hd-night-dev, enigma2-plugin-skins-pli-fullnight-fhd-dev, enigma2-plugin-skins-pli-hd-dev, enigma2-plugin-skins-pli-hd-fullnight-dev, enigma2-plugin-skins-proteusfhd-dev, enigma2-plugin-skins-ruinfinityhd-dev, enigma2-plugin-skins-satdreamgr-hd-transpba-dev, enigma2-plugin-skins-simple-gray-dev, enigma2-plugin-systemplugins-devicemanager-dev, enigma2-plugin-systemplugins-extnumberzap-dev, enigma2-plugin-systemplugins-extrafancontrol-dev, enigma2-plugin-systemplugins-hrtunerproxy-dev, enigma2-plugin-systemplugins-m3uiptv-dev, enigma2-plugin-systemplugins-misplslcnscan-dev, enigma2-plugin-systemplugins-mountmanager-dev, enigma2-plugin-systemplugins-newvirtualkeyboard-dev, enigma2-plugin-systemplugins-satipserver-dev, enigma2-plugin-systemplugins-serviceapp-dev, enigma2-plugin-systemplugins-signalfinder-dev, enigma2-plugin-systemplugins-streamproxycockpit-dev, enigma2-plugin-systemplugins-terrestrialbouquet-dev, enigma2-plugin-systemplugins-terrestrialscan-dev, enigma2-plugin-systemplugins-transcodingsettings-dev, enigma2-plugins-dev, enigma2-tools-weatherinfo-dev, eplayer5-dev, evtest-dev, exfatprogs-dev, exteplayer3-dev, fbgrab-dev, fdk-aac-dev, firmware-mt7601u-dev, firmware-rtl8188eu-dev, firmware-rtl8188fu-dev, firmware-rtl8192eu-dev, firmware-rtl8723bu-dev, flip-dev, fpclock-dev, fstrcmp-dev, fuse-dev, gdb-dev, gerbera-dev, google-dns-dev, grep-dev, gstplayer-dev, hddtemp-dev, hdparm-dev, htop-dev, icu-dev, iflatbitrate-dev, inadyn-mt-dev, inetutils-dev, iperf3-dev, ipkg-tools-dev, iproute2-dev, iputils-dev, joe-dev, kernel-module-mt7601usta-dev, kernel-module-mt7610u-dev, kernel-module-rt3573sta-dev, kernel-module-rt5572sta-dev, kernel-module-rt8188eu-dev, kernel-module-rt8188fu-dev, kernel-module-rt8189es-dev, kernel-module-rt8192eu-dev, kernel-module-rt8192fu-dev, kernel-module-rt8723a-dev, kernel-module-rt8723bs-dev, kernel-module-rt8723bu-dev, kernel-module-rt8812au-dev, kernel-module-rt8814au-dev, kernel-module-rt8821cu-dev, kernel-module-rt8852cu-dev, kernel-module-rt88x2bu-dev, kernel-module-rt88x2cu-dev, less-dev, libbluray-dev, libdcadec-dev, libnfs-dev, libpar2-dev, libudfread-dev, libvpx-dev, make-dev, mc-dev, mediainfo-dev, meta-enigma2-dvdburn-dev, minisatip-dev, mpd-dev, mpg123-dev, mpv-dev, mtd-utils-dev, mtools-dev, mtr-dev, nano-dev, ncdu-dev, net-tools-dev, nss-dev, ntfs-3g-dev, openldap-dev, openmultiboot-dev, openpli-enigma2-feed (= 1.0-r0), openpli-enigma2-image-dev, openresolv-dev, openssh-dev, openvpn-dev, os-release-dev, package-index-feed-dev, packagegroup-hbbtv2-dev, packagegroup-openplugins-dev, parted-dev, picocom-dev, picons-enigma2-meta-dev, poppler-dev, ppp-dev, procps-dev, pv-dev, pyload-dev, python3-aiohttp-dev, python3-annotated-doc-dev, python3-apprise-dev, python3-attr-dev, python3-attrs-dev, python3-autobahn-dev, python3-aws-iot-device-sdk-python-dev, python3-babelfish-dev, python3-backports-lzma-dev, python3-beautifulsoup4-dev, python3-biplist-dev, python3-bluetool-dev, python3-cachecontrol-dev, python3-cachetools-dev, python3-cattrs-dev, python3-cfscrape-dev, python3-chardet-dev, python3-charset-normalizer-dev, python3-cheroot-dev, python3-cherrypy-dev, python3-circuits-bricks-dev, python3-circuits-dev, python3-cmake-dev, python3-cmd2-dev, python3-cocy-dev, python3-compat2-dev, python3-coverage-dev, python3-cssselect-dev, python3-ct3-dev, python3-curl-cffi-dev, python3-daap-dev, python3-dateparser-dev, python3-dnspython-dev, python3-evdev-dev, python3-exceptiongroup-dev, python3-faker-dev, python3-feedparser-dev, python3-filelock-dev, python3-flickrapi-dev, python3-flit-scm-dev, python3-fonttools-dev, python3-future-dev, python3-futures3-dev, python3-fuzzywuzzy-dev, python3-gdata-python3-dev, python3-google-auth-dev, python3-google-auth-oauthlib-dev, python3-guessit-dev, python3-h11-dev, python3-httpcore2-dev, python3-httpx-dev, python3-httpx2-dev, python3-icalendar-dev, python3-imageio-dev, python3-imgtool-dev, python3-iniparse-dev, python3-ipaddress-dev, python3-iso-639-dev, python3-isodate-dev, python3-itemadapter-dev, python3-itemloaders-dev, python3-jaraco.classes-dev, python3-jaraco.collections-dev, python3-jaraco.context-dev, python3-jaraco.functools-dev, python3-jaraco.text-dev, python3-javaobj-py3-dev, python3-jinja2-dev, python3-js2py-dev, python3-levenshtein-dev, python3-lxml-dev, python3-lzallright-dev, python3-marshmallow-dev, python3-mechanize-dev, python3-more-itertools-dev, python3-multipart-dev, python3-mutagen-dev, python3-netifaces-dev, python3-notify2-dev, python3-ntplib-dev, python3-numpy-dev, python3-outcome-dev, python3-packaging-dev, python3-parsel-dev, python3-pbkdf2-dev, python3-pexpect-dev, python3-pika-dev, python3-pip-dev, python3-platformdirs-dev, python3-portend-dev, python3-process-dev, python3-propcache-dev, python3-protego-dev, python3-psutil-dev, python3-ptyprocess-dev, python3-puremagic-dev, python3-py3amf-dev, python3-pyasn1-modules-dev, python3-pycares-dev, python3-pycountry-dev, python3-pycryptodome-dev, python3-pycryptodomex-dev, python3-pycurl-dev, python3-pyexecjs-dev, python3-pypdf-dev, python3-pysmb-dev, python3-pysnmp-dev, python3-pyte-dev, python3-pytz-dev, python3-qrcode-dev, python3-queuelib-dev, python3-rapidjson-dev, python3-rarfile-dev, python3-rbtranslations-dev, python3-rebulk-dev, python3-regex-dev, python3-requests-cache-dev, python3-requests-dev, python3-sabctools-dev, python3-sabyenc3-dev, python3-scrapy-dev, python3-service-identity-dev, python3-setuptools-dev, python3-sgmllib3k-dev, python3-simple-justwatch-python-api-dev, python3-simple-websocket-dev, python3-singledispatch-dev, python3-six-dev, python3-soco-dev, python3-soupsieve-dev, python3-svglib-dev, python3-tcpbridge-dev, python3-telnetlib3-dev, python3-tempora-dev, python3-tenjin-dev, python3-thefuzz-dev, python3-timeout-decorator-dev, python3-tinycss2-dev, python3-tinytag-dev, python3-tldextract-dev, python3-tmdbsimple-dev, python3-tmdbv3api-dev, python3-tqdm-dev, python3-transmission-rpc-dev, python3-treq-dev, python3-trio-dev, python3-trio-websocket-dev, python3-tvdbsimple-dev, python3-twitter-dev, python3-typeguard-dev, python3-typer-dev, python3-types-psutil-dev, python3-types-python-dateutil-dev, python3-types-setuptools-dev, python3-typing-extensions-dev, python3-tzlocal-dev, python3-ubi-reader-dev, python3-ujson-dev, python3-url-normalize-dev, python3-uv-build-dev, python3-versioningit-dev, python3-w3lib-dev, python3-watchdog-dev, python3-web3-dev, python3-websocket-client-dev, python3-websockets-dev, python3-wheezy-template-dev, python3-wifi-dev, python3-xlsxwriter-dev, python3-yarl-dev, python3-yenc-dev, python3-youtube-dl-dev, python3-yt-dlp-dev, python3-yt-dlp-ejs-dev, python3-zc.lockfile-dev, python3-zeroconf-dev, python3-zipremove-dev, quickjs-dev, rclone-dev, redsea-dev, rsync-dev, rtl-sdr-dev, rtorrent-dev, sabnzbd-dev, samba-dev, satipclient-dev, satpi-dev, screen-dev, sed-dev, shairplay-dev, shellinabox-dev, smartmontools-dev, smbnetfs-dev, softcams-enigma2-meta-dev, srt-dev, sshpass-dev, strace-dev, streamlink-dev, streamlinksrv-dev, streamripper-dev, tailscale-dev, tcpdump-dev, tinyproxy-dev, tmux-dev, transmission-dev, tsanalyze-dev, tsduck-dev, tslib-dev, tsniv2ni-dev, ttyrun-dev, ubuntu-font-family-dev, udpxy-dev, unzip-dev, upx-dev, usb-modeswitch-data-dev, usb-modeswitch-dev, ushare-dev, v4l-utils-dev, valgrind-dev, vim-dev, wget-dev, wireguard-module-dev, wireguard-tools-dev, wireless-tools-dev, wscan-dev, wsdd-dev, xfsprogs-dev, yafc-dev, zeroconf-dev, zerotier-dev, zip-dev, zsh-dev
+Recommends: 7zip-dev, astra-sm-dev, autofs-dev, autossh-dev, bcmdhd-firmware-dev, bitstream-dev, bluez5-dev, brotli-dev, c-ares-dev, ccid-dev, cdfs-dev, channelsettings-enigma2-meta-dev, chrony-dev, cloudflare-dns-dev, cmdwrapper-dev, ctorrent-dev, cups-dev, curl-dev, curl-impersonate-dev, curlftpfs-ng-dev, dav1d-dev, davfs2-dev, dhrystone-dev, diffutils-dev, directfb-dev, djmount-dev, dmxcsa-dev, dosfstools-dev, dvb-apps-dev, dvb-usb-drivers-meta-dev, dvblast-dev, dvbsnoop-dev, dvdfs-dev, enigma2-binary-plugins-dev, enigma2-live555-dev, enigma2-plugin-drivers-usbserial-dev, enigma2-plugin-extensions-abertis-dev, enigma2-plugin-extensions-acherone-dev, enigma2-plugin-extensions-arabicsavior-dev, enigma2-plugin-extensions-archimede-m3uconverter-dev, enigma2-plugin-extensions-archivczsk-dev, enigma2-plugin-extensions-autobouquets-dev, enigma2-plugin-extensions-automatic-fullbackup-dev, enigma2-plugin-extensions-backupflash-dev, enigma2-plugin-extensions-backupsuite-dev, enigma2-plugin-extensions-bmediacenter-dev, enigma2-plugin-extensions-bouquetmakerxtream-dev, enigma2-plugin-extensions-calendar-dev, enigma2-plugin-extensions-chefkoch-dev, enigma2-plugin-extensions-chocholousek-picons-dev, enigma2-plugin-extensions-ciefpplugins-dev, enigma2-plugin-extensions-ciefpsettingspanel-dev, enigma2-plugin-extensions-ciefpxfiles-dev, enigma2-plugin-extensions-ciefpyoutube-dev, enigma2-plugin-extensions-ciplus-helper-dev, enigma2-plugin-extensions-commandcenter-dev, enigma2-plugin-extensions-crashlogviewer-dev, enigma2-plugin-extensions-dabstreamer-dev, enigma2-plugin-extensions-dlnabrowser-dev, enigma2-plugin-extensions-dlnaserver-dev, enigma2-plugin-extensions-e2embyclient-dev, enigma2-plugin-extensions-e2games-dev, enigma2-plugin-extensions-e2iplayer-dev, enigma2-plugin-extensions-e2m3u2bouquet-dev, enigma2-plugin-extensions-e2piconizer-dev, enigma2-plugin-extensions-e2tvplayer-dev, enigma2-plugin-extensions-enhancedmoviecenter-dev, enigma2-plugin-extensions-enigmalight-dev, enigma2-plugin-extensions-enigmawelt-dev, enigma2-plugin-extensions-eparted-dev, enigma2-plugin-extensions-epgimport-dev, enigma2-plugin-extensions-esame-dev, enigma2-plugin-extensions-estalker-dev, enigma2-plugin-extensions-fontinfo-dev, enigma2-plugin-extensions-footonsat-dev, enigma2-plugin-extensions-freechannels-dev, enigma2-plugin-extensions-fritzcall-dev, enigma2-plugin-extensions-gtiptvplayerpro-dev, enigma2-plugin-extensions-hbbtvplayer-dev, enigma2-plugin-extensions-hdmitest-dev, enigma2-plugin-extensions-hetweer-dev, enigma2-plugin-extensions-historyzapselector-dev, enigma2-plugin-extensions-infobarweather-dev, enigma2-plugin-extensions-iptv-org-playlists-dev, enigma2-plugin-extensions-jediepgxtream-dev, enigma2-plugin-extensions-keyadder-dev, enigma2-plugin-extensions-levi45addons-dev, enigma2-plugin-extensions-linuxsatpanel-dev, enigma2-plugin-extensions-lottoextended-dev, enigma2-plugin-extensions-mediaplayer3-dev, enigma2-plugin-extensions-mediathekcockpit-dev, enigma2-plugin-extensions-movemanager-dev, enigma2-plugin-extensions-moviebrowser-dev, enigma2-plugin-extensions-neoradio-dev, enigma2-plugin-extensions-oaweather-dev, enigma2-plugin-extensions-oemediathek-dev, enigma2-plugin-extensions-openvpnmanager-dev, enigma2-plugin-extensions-oscamstatus-dev, enigma2-plugin-extensions-pdfviewer-dev, enigma2-plugin-extensions-planerfs-dev, enigma2-plugin-extensions-plutotv-dev, enigma2-plugin-extensions-plutotvcockpit-dev, enigma2-plugin-extensions-ppanel-dev, enigma2-plugin-extensions-raedquicksignal-dev, enigma2-plugin-extensions-raiplay-dev, enigma2-plugin-extensions-rakutentvcockpit-dev, enigma2-plugin-extensions-remotechannelstreamconverter-dev, enigma2-plugin-extensions-samsungtvcockpit-dev, enigma2-plugin-extensions-schiffe-dev, enigma2-plugin-extensions-sdgradio-dev, enigma2-plugin-extensions-serienrecorder-dev, enigma2-plugin-extensions-simplezoom-panel-dev, enigma2-plugin-extensions-stalkerportalconverter-dev, enigma2-plugin-extensions-stbkodilauncher-dev, enigma2-plugin-extensions-streamlinksrv-dev, enigma2-plugin-extensions-subssupport-dev, enigma2-plugin-extensions-subssupportpro-dev, enigma2-plugin-extensions-sudoku-dev, enigma2-plugin-extensions-sundtekcontrolcenter-dev, enigma2-plugin-extensions-televideorai-dev, enigma2-plugin-extensions-tetris-dev, enigma2-plugin-extensions-transmission-stremio-dev, enigma2-plugin-extensions-ts-sateditor-dev, enigma2-plugin-extensions-tvgarden-dev, enigma2-plugin-extensions-tvmanager-dev, enigma2-plugin-extensions-vavoo-dev, enigma2-plugin-extensions-vcs-dev, enigma2-plugin-extensions-vhannibal-autosettings-dev, enigma2-plugin-extensions-vierg-dev, enigma2-plugin-extensions-visualweather-dev, enigma2-plugin-extensions-weathermsn-dev, enigma2-plugin-extensions-weatherplugin-dev, enigma2-plugin-extensions-webradiofs-dev, enigma2-plugin-extensions-wifi-manager-dev, enigma2-plugin-extensions-worldcam-dev, enigma2-plugin-extensions-xcdiamond-dev, enigma2-plugin-extensions-xcforever-dev, enigma2-plugin-extensions-xklass-dev, enigma2-plugin-extensions-xmodem-dev, enigma2-plugin-extensions-xstreamity-dev, enigma2-plugin-extensions-xtraevent-dev, enigma2-plugin-extensions-yampmusicplayer-dev, enigma2-plugin-extensions-youtube-dev, enigma2-plugin-security-firewall-dev, enigma2-plugin-skincomponents-kiddac-shared-skin-dev, enigma2-plugin-skincomponents-obsidian-fhd-cast-dev, enigma2-plugin-skincomponents-obsidian-fhd-dock-dev, enigma2-plugin-skincomponents-obsidian-fhd-edge-dev, enigma2-plugin-skincomponents-obsidian-fhd-k7-dev, enigma2-plugin-skincomponents-obsidian-fhd-matchday-dev, enigma2-plugin-skincomponents-obsidian-fhd-mawaqit-dev, enigma2-plugin-skincomponents-obsidian-fhd-nova-dev, enigma2-plugin-skincomponents-obsidian-fhd-posters-dev, enigma2-plugin-skincomponents-obsidian-fhd-slate-dev, enigma2-plugin-skincomponents-obsidian-fhd-stream-dev, enigma2-plugin-skincomponents-obsidian-fhd-subtitles-dev, enigma2-plugin-skincomponents-obsidian-fhd-synthwave-dev, enigma2-plugin-skins-army-moodblue-hd-dev, enigma2-plugin-skins-e2darkos-dev, enigma2-plugin-skins-glamouraurafhd-dev, enigma2-plugin-skins-kiddac-1080-onyx-dev, enigma2-plugin-skins-kiddac-1080-slyk-q-dev, enigma2-plugin-skins-kiddac-1080-slyk-r19-dev, enigma2-plugin-skins-pd1loi-hd-night-dev, enigma2-plugin-skins-pli-fullnight-fhd-dev, enigma2-plugin-skins-pli-hd-dev, enigma2-plugin-skins-pli-hd-fullnight-dev, enigma2-plugin-skins-proteusfhd-dev, enigma2-plugin-skins-ruinfinityhd-dev, enigma2-plugin-skins-satdreamgr-hd-transpba-dev, enigma2-plugin-skins-simple-gray-dev, enigma2-plugin-systemplugins-devicemanager-dev, enigma2-plugin-systemplugins-extnumberzap-dev, enigma2-plugin-systemplugins-extrafancontrol-dev, enigma2-plugin-systemplugins-hrtunerproxy-dev, enigma2-plugin-systemplugins-m3uiptv-dev, enigma2-plugin-systemplugins-misplslcnscan-dev, enigma2-plugin-systemplugins-mountmanager-dev, enigma2-plugin-systemplugins-newvirtualkeyboard-dev, enigma2-plugin-systemplugins-satipserver-dev, enigma2-plugin-systemplugins-serviceapp-dev, enigma2-plugin-systemplugins-signalfinder-dev, enigma2-plugin-systemplugins-streamproxycockpit-dev, enigma2-plugin-systemplugins-terrestrialbouquet-dev, enigma2-plugin-systemplugins-terrestrialscan-dev, enigma2-plugin-systemplugins-transcodingsettings-dev, enigma2-plugins-dev, enigma2-tools-weatherinfo-dev, eplayer5-dev, evtest-dev, exfatprogs-dev, exteplayer3-dev, fbgrab-dev, fdk-aac-dev, firmware-mt7601u-dev, firmware-rtl8188eu-dev, firmware-rtl8188fu-dev, firmware-rtl8192eu-dev, firmware-rtl8723bu-dev, flip-dev, fpclock-dev, fstrcmp-dev, fuse-dev, gdb-dev, gerbera-dev, google-dns-dev, grep-dev, gstplayer-dev, hddtemp-dev, hdparm-dev, htop-dev, icu-dev, iflatbitrate-dev, inadyn-mt-dev, inetutils-dev, iperf3-dev, ipkg-tools-dev, iproute2-dev, iputils-dev, joe-dev, kernel-module-mt7601usta-dev, kernel-module-mt7610u-dev, kernel-module-rt3573sta-dev, kernel-module-rt5572sta-dev, kernel-module-rt8188eu-dev, kernel-module-rt8188fu-dev, kernel-module-rt8189es-dev, kernel-module-rt8192eu-dev, kernel-module-rt8192fu-dev, kernel-module-rt8723a-dev, kernel-module-rt8723bs-dev, kernel-module-rt8723bu-dev, kernel-module-rt8812au-dev, kernel-module-rt8814au-dev, kernel-module-rt8821cu-dev, kernel-module-rt8852cu-dev, kernel-module-rt88x2bu-dev, kernel-module-rt88x2cu-dev, less-dev, libbluray-dev, libdcadec-dev, libnfs-dev, libpar2-dev, libudfread-dev, libvpx-dev, make-dev, mc-dev, mediainfo-dev, meta-enigma2-dvdburn-dev, minisatip-dev, mpd-dev, mpg123-dev, mpv-dev, mtd-utils-dev, mtools-dev, mtr-dev, nano-dev, ncdu-dev, net-tools-dev, nss-dev, ntfs-3g-dev, openldap-dev, openmultiboot-dev, openpli-enigma2-feed (= 1.0-r0), openpli-enigma2-image-dev, openresolv-dev, openssh-dev, openvpn-dev, os-release-dev, package-index-feed-dev, packagegroup-hbbtv2-dev, packagegroup-openplugins-dev, parted-dev, picocom-dev, picons-enigma2-meta-dev, poppler-dev, ppp-dev, procps-dev, pv-dev, pyload-dev, python3-aiohttp-dev, python3-aiortsp-dev, python3-annotated-doc-dev, python3-apprise-dev, python3-attr-dev, python3-attrs-dev, python3-autobahn-dev, python3-aws-iot-device-sdk-python-dev, python3-babelfish-dev, python3-backports-lzma-dev, python3-beautifulsoup4-dev, python3-biplist-dev, python3-bluetool-dev, python3-cachecontrol-dev, python3-cachetools-dev, python3-cattrs-dev, python3-cfscrape-dev, python3-chardet-dev, python3-charset-normalizer-dev, python3-cheroot-dev, python3-cherrypy-dev, python3-circuits-bricks-dev, python3-circuits-dev, python3-cmake-dev, python3-cmd2-dev, python3-cocy-dev, python3-compat2-dev, python3-coverage-dev, python3-cssselect-dev, python3-ct3-dev, python3-curl-cffi-dev, python3-daap-dev, python3-dateparser-dev, python3-dnspython-dev, python3-dpkt-dev, python3-evdev-dev, python3-exceptiongroup-dev, python3-faker-dev, python3-feedparser-dev, python3-filelock-dev, python3-flickrapi-dev, python3-flit-scm-dev, python3-fonttools-dev, python3-future-dev, python3-futures3-dev, python3-fuzzywuzzy-dev, python3-gdata-python3-dev, python3-google-auth-dev, python3-google-auth-oauthlib-dev, python3-guessit-dev, python3-h11-dev, python3-httpcore2-dev, python3-httpx-dev, python3-httpx2-dev, python3-icalendar-dev, python3-imageio-dev, python3-imgtool-dev, python3-iniparse-dev, python3-ipaddress-dev, python3-iso-639-dev, python3-isodate-dev, python3-itemadapter-dev, python3-itemloaders-dev, python3-jaraco.classes-dev, python3-jaraco.collections-dev, python3-jaraco.context-dev, python3-jaraco.functools-dev, python3-jaraco.text-dev, python3-javaobj-py3-dev, python3-jinja2-dev, python3-js2py-dev, python3-levenshtein-dev, python3-lxml-dev, python3-lzallright-dev, python3-marshmallow-dev, python3-mechanize-dev, python3-more-itertools-dev, python3-multipart-dev, python3-mutagen-dev, python3-netifaces-dev, python3-notify2-dev, python3-ntplib-dev, python3-numpy-dev, python3-outcome-dev, python3-packaging-dev, python3-parsel-dev, python3-pbkdf2-dev, python3-pexpect-dev, python3-pika-dev, python3-pip-dev, python3-platformdirs-dev, python3-portend-dev, python3-process-dev, python3-propcache-dev, python3-protego-dev, python3-psutil-dev, python3-ptyprocess-dev, python3-puremagic-dev, python3-py3amf-dev, python3-pyasn1-modules-dev, python3-pycares-dev, python3-pycountry-dev, python3-pycryptodome-dev, python3-pycryptodomex-dev, python3-pycurl-dev, python3-pyexecjs-dev, python3-pypdf-dev, python3-pysmb-dev, python3-pysnmp-dev, python3-pyte-dev, python3-pytz-dev, python3-pyzipper-dev, python3-qrcode-dev, python3-queuelib-dev, python3-rapidjson-dev, python3-rarfile-dev, python3-rbtranslations-dev, python3-rebulk-dev, python3-regex-dev, python3-requests-cache-dev, python3-requests-dev, python3-sabctools-dev, python3-sabyenc3-dev, python3-scrapy-dev, python3-service-identity-dev, python3-setuptools-dev, python3-sgmllib3k-dev, python3-simple-justwatch-python-api-dev, python3-simple-websocket-dev, python3-singledispatch-dev, python3-six-dev, python3-soco-dev, python3-soupsieve-dev, python3-svglib-dev, python3-tcpbridge-dev, python3-telnetlib3-dev, python3-tempora-dev, python3-tenjin-dev, python3-thefuzz-dev, python3-timeout-decorator-dev, python3-tinycss2-dev, python3-tinytag-dev, python3-tldextract-dev, python3-tmdbsimple-dev, python3-tmdbv3api-dev, python3-tqdm-dev, python3-transmission-rpc-dev, python3-treq-dev, python3-trio-dev, python3-trio-websocket-dev, python3-tvdbsimple-dev, python3-twitter-dev, python3-typeguard-dev, python3-typer-dev, python3-types-psutil-dev, python3-types-python-dateutil-dev, python3-types-setuptools-dev, python3-typing-extensions-dev, python3-tzlocal-dev, python3-ubi-reader-dev, python3-ujson-dev, python3-url-normalize-dev, python3-uv-build-dev, python3-versioningit-dev, python3-w3lib-dev, python3-watchdog-dev, python3-web3-dev, python3-websocket-client-dev, python3-websockets-dev, python3-wheezy-template-dev, python3-wifi-dev, python3-xlsxwriter-dev, python3-yarl-dev, python3-yenc-dev, python3-youtube-dl-dev, python3-yt-dlp-dev, python3-yt-dlp-ejs-dev, python3-zc.lockfile-dev, python3-zeroconf-dev, python3-zipremove-dev, quickjs-dev, rclone-dev, redsea-dev, rsync-dev, rtl-sdr-dev, rtorrent-dev, sabnzbd-dev, samba-dev, satipclient-dev, satpi-dev, screen-dev, sed-dev, shairplay-dev, shellinabox-dev, smartmontools-dev, smbnetfs-dev, softcams-enigma2-meta-dev, srt-dev, sshpass-dev, strace-dev, streamlink-dev, streamlinksrv-dev, streamripper-dev, tailscale-dev, tcpdump-dev, tinyproxy-dev, tmux-dev, transmission-dev, tsanalyze-dev, tsduck-dev, tslib-dev, tsniv2ni-dev, ttyrun-dev, ubuntu-font-family-dev, udpxy-dev, unzip-dev, upx-dev, usb-modeswitch-data-dev, usb-modeswitch-dev, ushare-dev, v4l-utils-dev, valgrind-dev, vim-dev, wget-dev, wireguard-module-dev, wireguard-tools-dev, wireless-tools-dev, wscan-dev, wsdd-dev, xfsprogs-dev, yafc-dev, zeroconf-dev, zerotier-dev, zip-dev, zsh-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 3dfe032d706300a63cd02e57bc22b899
-SHA256sum: 292f94b3681f91e0a3979a07a7917a89481aa2661ffb41663e2521701614d805
-Size: 3880
+MD5Sum: 2d12e9fabcc51ba23704e97c3283bf3a
+SHA256sum: b100f9814906d8a665c4a19cffc47c9118fc963948e65ab31d0a2586f1fda0dc
+Size: 3892
 Filename: openpli-enigma2-feed-dev_1.0-r0_cortexa15hf-neon-vfpv4.ipk
 Source: openpli-enigma2-feed.bb
 Description: openpli-enigma2-feed version 1.0-r0 - Development files
@@ -122791,6 +122791,56 @@ HomePage: https://github.com/aio-libs/aiohttp
 License: Apache-2.0
 Priority: optional
 
+Package: python3-aiortsp-dbg
+Version: 1.4.0-r0
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 7078e311a866721b1c78e72802ed3a2c
+SHA256sum: 4539e36b38b4d7ffb599f67a79b98003431932784b0c03d1315c23e760bcd1c7
+Size: 720
+Filename: python3-aiortsp-dbg_1.4.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-aiortsp_1.4.0.bb
+Description: Asyncio-based RTSP library, useful to receive video streams - Debugging files
+OE: python3-aiortsp
+HomePage: https://github.com/marss/aiortsp
+License: LGPL-3.0-only
+Priority: optional
+
+Package: python3-aiortsp-dev
+Version: 1.4.0-r0
+Recommends: python3-aiortsp (= 1.4.0-r0), python3-asyncio-dev, python3-core-dev, python3-dev, python3-dpkt-dev, python3-json-dev, python3-logging-dev, python3-netclient-dev
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c1da6f08010bc4473ce8b7c6b708b86e
+SHA256sum: 5a95e561bedeba3b103a4b44530e689017c56bc47c04238f9e0e7b80162419a8
+Size: 788
+Filename: python3-aiortsp-dev_1.4.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-aiortsp_1.4.0.bb
+Description: Asyncio-based RTSP library, useful to receive video streams - Development files
+OE: python3-aiortsp
+HomePage: https://github.com/marss/aiortsp
+License: LGPL-3.0-only
+Priority: optional
+
+Package: python3-aiortsp
+Version: 1.4.0-r0
+Depends: python3-asyncio, python3-core, python3-dpkt (>= 1.9), python3-json, python3-logging, python3-netclient
+Section: devel/python
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 926927162d983af605bff0dcc9f6e271
+SHA256sum: 983f61f6428c9a067c697388209b61a5d9d3d3dee197d04fb9877fddd0abd317
+Size: 88078
+Filename: python3-aiortsp_1.4.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-aiortsp_1.4.0.bb
+Description: Asyncio-based RTSP library, useful to receive video streams
+OE: python3-aiortsp
+HomePage: https://github.com/marss/aiortsp
+License: LGPL-3.0-only
+Priority: optional
+
 Package: python3-aiosignal-dbg
 Version: 1.4.0-r0
 Section: devel
@@ -125068,15 +125118,15 @@ License: Apache-2.0 AND BSD-3-Clause
 Priority: optional
 
 Package: python3-cmd2-dbg
-Version: 4.4.5-r0
+Version: 4.5.0-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ed878d7e5a10b4a4c537c8c477420dba
-SHA256sum: 7d9208c195fe3386cca9fe39ec8440a653137b5f97a324dd57b3a554afc23972
+MD5Sum: f15be2b7a354b8525c298ce303ad3742
+SHA256sum: 63c9126711791cdf4d215e76fbeedde2198afcde52394676698cf5a554df4e3f
 Size: 638
-Filename: python3-cmd2-dbg_4.4.5-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-cmd2_4.4.5.bb
+Filename: python3-cmd2-dbg_4.5.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-cmd2_4.5.0.bb
 Description: Extra features for standard library's cmd module - Debugging files
 OE: python3-cmd2
 HomePage: https://github.com/python-cmd2/cmd2
@@ -125084,16 +125134,16 @@ License: MIT
 Priority: optional
 
 Package: python3-cmd2-dev
-Version: 4.4.5-r0
-Recommends: python3-attrs-dev, python3-cmd2 (= 4.4.5-r0), python3-colorama-dev, python3-compression-dev, python3-core-dev, python3-dev, python3-json-dev, python3-numbers-dev, python3-prompt-toolkit-dev, python3-pydoc-dev, python3-pyperclip-dev, python3-rich-argparse-dev, python3-wcwidth-dev
+Version: 4.5.0-r0
+Recommends: python3-attrs-dev, python3-cmd2 (= 4.5.0-r0), python3-colorama-dev, python3-compression-dev, python3-core-dev, python3-dev, python3-json-dev, python3-numbers-dev, python3-prompt-toolkit-dev, python3-pydoc-dev, python3-pyperclip-dev, python3-rich-argparse-dev, python3-wcwidth-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c8e93d1ebc65c61a9fdf4de8b9c7bd97
-SHA256sum: 711ae5ad823448f08ef03c0802152957fb1f3b653662f11a9a32622d22b27a56
-Size: 750
-Filename: python3-cmd2-dev_4.4.5-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-cmd2_4.4.5.bb
+MD5Sum: 11b412062cf103b2ada8f1625c2241f6
+SHA256sum: 88e8b6bc204696bbf0ff476f03e3b04906d5f82fc1c6b2e80af0843e7a0e45b6
+Size: 752
+Filename: python3-cmd2-dev_4.5.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-cmd2_4.5.0.bb
 Description: Extra features for standard library's cmd module - Development files
 OE: python3-cmd2
 HomePage: https://github.com/python-cmd2/cmd2
@@ -125101,16 +125151,16 @@ License: MIT
 Priority: optional
 
 Package: python3-cmd2
-Version: 4.4.5-r0
+Version: 4.5.0-r0
 Depends: python3-attrs, python3-colorama, python3-compression, python3-core, python3-json, python3-numbers, python3-prompt-toolkit, python3-pydoc, python3-pyperclip, python3-rich-argparse, python3-wcwidth
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c11b2355937a0fd34417c4f6f774fc5e
-SHA256sum: 7006c1cca67b1ccdecda9f7acc41110204fd0a7937e90d035f8651e00e9e99d8
-Size: 542640
-Filename: python3-cmd2_4.4.5-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-cmd2_4.4.5.bb
+MD5Sum: 7ecadd407902da815117a75d1ffa79f7
+SHA256sum: 284eab3396700f6df077814bf63a4fd15a818bcc17ff2c1a740b46e654495902
+Size: 705136
+Filename: python3-cmd2_4.5.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-cmd2_4.5.0.bb
 Description: Extra features for standard library's cmd module
 OE: python3-cmd2
 HomePage: https://github.com/python-cmd2/cmd2
@@ -126489,6 +126539,56 @@ HomePage: http://www.python.org
 License: PSF-2.0
 Priority: optional
 
+Package: python3-dpkt-dbg
+Version: 1.9.8-r0
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c4b864d9408dc7f3cc89a15608c262e9
+SHA256sum: 83466c46b8dcfa7a878a3207e22bdb33ef64a44c13ed3fb4fe66d2b3199e849e
+Size: 680
+Filename: python3-dpkt-dbg_1.9.8-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-dpkt_1.9.8.bb
+Description: Fast and simple packet creation and parsing - Debugging files
+OE: python3-dpkt
+HomePage: https://github.com/kbandla/dpkt
+License: BSD-3-Clause
+Priority: optional
+
+Package: python3-dpkt-dev
+Version: 1.9.8-r0
+Recommends: python3-compression-dev, python3-core-dev, python3-dev, python3-dpkt (= 1.9.8-r0), python3-netclient-dev
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 22503f387eefb9e8be4d1f3816cd0412
+SHA256sum: 9dadeed3af1cfd76f179501c9a487008e89d1ec325d49ec0cf8b54260bb17c98
+Size: 742
+Filename: python3-dpkt-dev_1.9.8-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-dpkt_1.9.8.bb
+Description: Fast and simple packet creation and parsing - Development files
+OE: python3-dpkt
+HomePage: https://github.com/kbandla/dpkt
+License: BSD-3-Clause
+Priority: optional
+
+Package: python3-dpkt
+Version: 1.9.8-r0
+Depends: python3-compression, python3-core, python3-netclient
+Section: devel/python
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a2a9b7c5c819019b97078c0f45ac40bc
+SHA256sum: ec3636adfb9bcd87e7501707463e9c9957f08c5f3565f9721277ea686c8f293d
+Size: 448130
+Filename: python3-dpkt_1.9.8-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-dpkt_1.9.8.bb
+Description: Fast and simple packet creation and parsing
+OE: python3-dpkt
+HomePage: https://github.com/kbandla/dpkt
+License: BSD-3-Clause
+Priority: optional
+
 Package: python3-email
 Version: 3.14.11-r0
 Depends: python3-core, python3-datetime, python3-io, python3-math, python3-mime, python3-netclient, python3-stringold
@@ -127212,9 +127312,9 @@ Depends: python3-asyncio, python3-core, python3-crypt, python3-logging
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 79a1b607789b33ae398eaaf5198c2e48
-SHA256sum: 2ad2a64c266583fc4e8bf512330d70c0ba140f5049446344b56e143379777eea
-Size: 508438
+MD5Sum: 3edc5e520607d6eebcdfea551a253c91
+SHA256sum: f83b5e592cc45a412332b849b0b0150a92ea0720f8d910e4d06281d87a44ecb8
+Size: 507182
 Filename: python3-filelock_4.7.0-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-filelock_4.7.0.bb
 Description: A single module, which implements a platform independent file lock in Python, which provides a simple way of inter-process communication
@@ -132255,9 +132355,9 @@ Depends: python3-core
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b364dc4a8bb062fe1a816e09aa419829
-SHA256sum: 52f6da6def3eb66ff6e655874ca1fcbe403668a025a6e02e2b75026f05b25e84
-Size: 115544
+MD5Sum: 850bbace9d8085e9d7c54d7c698dc225
+SHA256sum: 105b1341c4c2007b44f8f31eef84b8ce806ccc1684aea7d06c743836e9c79bb4
+Size: 113834
 Filename: python3-platformdirs_4.16.0-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-platformdirs_4.16.0.bb
 Description: A small Python module for determining appropriate platform-specific dirs
@@ -134953,6 +135053,56 @@ HomePage: https://pyyaml.org/
 License: MIT
 Priority: optional
 
+Package: python3-pyzipper-dbg
+Version: 0.4.0-r0
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1b521cc947223b4b361b59fa5f249777
+SHA256sum: 7d9c55cf02ead6dd26a400e83ce109138d5f94d59fe9db3d5107a21f5784f195
+Size: 712
+Filename: python3-pyzipper-dbg_0.4.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-pyzipper_0.4.0.bb
+Description: Replacement for zipfile that reads and writes AES encrypted zip files - Debugging files
+OE: python3-pyzipper
+HomePage: https://github.com/danifus/pyzipper
+License: MIT AND Python-2.0.1
+Priority: optional
+
+Package: python3-pyzipper-dev
+Version: 0.4.0-r0
+Recommends: python3-compression-dev, python3-core-dev, python3-dev, python3-pycryptodome-dev, python3-pyzipper (= 0.4.0-r0), python3-shell-dev, python3-threading-dev
+Section: devel
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6281e4ee0476639614a79f0ad75e4771
+SHA256sum: 61575632ff047f1a8de439481753de793e4ccadbf45ac6fc05829d976b1ba550
+Size: 786
+Filename: python3-pyzipper-dev_0.4.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-pyzipper_0.4.0.bb
+Description: Replacement for zipfile that reads and writes AES encrypted zip files - Development files
+OE: python3-pyzipper
+HomePage: https://github.com/danifus/pyzipper
+License: MIT AND Python-2.0.1
+Priority: optional
+
+Package: python3-pyzipper
+Version: 0.4.0-r0
+Depends: python3-compression, python3-core, python3-pycryptodome, python3-shell, python3-threading
+Section: base
+Architecture: cortexa15hf-neon-vfpv4
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8ce2a69fa8169366df218e92f9d29b82
+SHA256sum: f119e092d04501731c15eea7708e08da156c3755d0487c2be356d509067c516e
+Size: 87988
+Filename: python3-pyzipper_0.4.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-pyzipper_0.4.0.bb
+Description: Replacement for zipfile that reads and writes AES encrypted zip files
+OE: python3-pyzipper
+HomePage: https://github.com/danifus/pyzipper
+License: MIT AND Python-2.0.1
+Priority: optional
+
 Package: python3-qrcode-dbg
 Version: 8.3.1-r0
 Section: devel
@@ -135401,47 +135551,47 @@ License: Apache-2.0
 Priority: optional
 
 Package: python3-reportlab-dbg
-Version: 5.1.3-r0
+Version: 5.2.0-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: edaa865d709f5ce30b2870055a41e022
-SHA256sum: 125c8c641e7c86ac5d80be61030c3f35e22383e78007cd7529ae070b5c8caa32
-Size: 632
-Filename: python3-reportlab-dbg_5.1.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-reportlab_5.1.3.bb
+MD5Sum: f9a9b3d4f6301ffb8edf7a80df9b45ab
+SHA256sum: 957653f94a2d074930f0e2070536e05bd1baadf4f12e1fbc21586e85df81e5e3
+Size: 634
+Filename: python3-reportlab-dbg_5.2.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-reportlab_5.2.0.bb
 Description: The Reportlab Toolkit. - Debugging files
 OE: python3-reportlab
 License: BSD-3-Clause
 Priority: optional
 
 Package: python3-reportlab-dev
-Version: 5.1.3-r0
-Recommends: python3-core-dev, python3-dev, python3-reportlab (= 5.1.3-r0)
+Version: 5.2.0-r0
+Recommends: python3-core-dev, python3-dev, python3-reportlab (= 5.2.0-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: ca12854778f6748429f34458eb359f31
-SHA256sum: 33594a179c2546cc04b23c8d8bb2e0bdf2d1e99b19f602f2405c10c408226d18
-Size: 674
-Filename: python3-reportlab-dev_5.1.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-reportlab_5.1.3.bb
+MD5Sum: 083dffc9293529279a2304134dd2575a
+SHA256sum: a75a137757cda1ab36d14ce4f566ee352acdd86d9ec6ce9c6ef8656d29e8925c
+Size: 676
+Filename: python3-reportlab-dev_5.2.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-reportlab_5.2.0.bb
 Description: The Reportlab Toolkit. - Development files
 OE: python3-reportlab
 License: BSD-3-Clause
 Priority: optional
 
 Package: python3-reportlab
-Version: 5.1.3-r0
+Version: 5.2.0-r0
 Depends: python3-core
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6e2ecee2f6b5d8d5932f2a252740652e
-SHA256sum: 350ea922f01a3f03e68c79cecb20730545beba5469d79921ccc6aaa1a6587a09
-Size: 3262294
-Filename: python3-reportlab_5.1.3-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-reportlab_5.1.3.bb
+MD5Sum: 13d7574c7f1e73ec0ab7eb814243f3ef
+SHA256sum: 705a1b954f90f6d613d5d4de667248e011f9e929da25069dd0371311a094a339
+Size: 3264272
+Filename: python3-reportlab_5.2.0-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-reportlab_5.2.0.bb
 Description: The Reportlab Toolkit.
 OE: python3-reportlab
 License: BSD-3-Clause
@@ -136748,15 +136898,15 @@ License: MIT
 Priority: optional
 
 Package: python3-simple-websocket-dbg
-Version: 1.2.1-r0
+Version: 1.2.2-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 8e0d64ef27b49581f1a97ff22f62c940
-SHA256sum: 055a59dec75f0d37ccb03072913312e551a218bd534971f282d88c9435ec2f09
-Size: 646
-Filename: python3-simple-websocket-dbg_1.2.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-simple-websocket_1.2.1.bb
+MD5Sum: f47e844b0d2f059dc542ad38134fd551
+SHA256sum: 90d2ece001f2eaced3927fc0019f2e41f90c5d63df3130f1473c9651f79faaf9
+Size: 648
+Filename: python3-simple-websocket-dbg_1.2.2-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-simple-websocket_1.2.2.bb
 Description: Simple WebSocket server and client for Python - Debugging files
 OE: python3-simple-websocket
 HomePage: https://code.miguelgrinberg.com/miguelgrinberg/simple-websocket
@@ -136764,16 +136914,16 @@ License: MIT
 Priority: optional
 
 Package: python3-simple-websocket-dev
-Version: 1.2.1-r0
-Recommends: python3-asyncio-dev, python3-core-dev, python3-dev, python3-io-dev, python3-simple-websocket (= 1.2.1-r0), python3-wsproto-dev
+Version: 1.2.2-r0
+Recommends: python3-asyncio-dev, python3-core-dev, python3-dev, python3-io-dev, python3-simple-websocket (= 1.2.2-r0), python3-wsproto-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 82bb955d9c1364bbad9eeba0484b35b3
-SHA256sum: 3d6babc5398c009d9e10ff8b532cbd67df57136b63602613d5326f658fc871c2
+MD5Sum: ca452c51c5315a70c3e834228ff12c1f
+SHA256sum: 7f08fad3d720103b9cec4e7d689c8dd9788021f11debd44f62736eb410963621
 Size: 706
-Filename: python3-simple-websocket-dev_1.2.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-simple-websocket_1.2.1.bb
+Filename: python3-simple-websocket-dev_1.2.2-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-simple-websocket_1.2.2.bb
 Description: Simple WebSocket server and client for Python - Development files
 OE: python3-simple-websocket
 HomePage: https://code.miguelgrinberg.com/miguelgrinberg/simple-websocket
@@ -136781,16 +136931,16 @@ License: MIT
 Priority: optional
 
 Package: python3-simple-websocket
-Version: 1.2.1-r0
+Version: 1.2.2-r0
 Depends: python3-asyncio, python3-core, python3-io, python3-wsproto
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 44028a707d9401927244f67c0a6650d6
-SHA256sum: 3c9e9d55853a99fb821ff6dc1d8965efb91577b2479bbbb5afe51ec433340d77
-Size: 30378
-Filename: python3-simple-websocket_1.2.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-simple-websocket_1.2.1.bb
+MD5Sum: 4badd0477b9be3a84b2743dda2e868dc
+SHA256sum: 5452ab05b31c50394f6fee8f4c1db4b930be976fab806a09a5e8e5088ba66c83
+Size: 30412
+Filename: python3-simple-websocket_1.2.2-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-simple-websocket_1.2.2.bb
 Description: Simple WebSocket server and client for Python
 OE: python3-simple-websocket
 HomePage: https://code.miguelgrinberg.com/miguelgrinberg/simple-websocket
@@ -137963,13 +138113,13 @@ Priority: optional
 
 Package: python3-tinycss2-dev
 Version: 1.5.1-r0
-Recommends: python3-core-dev, python3-dev, python3-tinycss2 (= 1.5.1-r0)
+Recommends: python3-core-dev, python3-dev, python3-tinycss2 (= 1.5.1-r0), python3-webencodings-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: a0ab38757f6b545fa5193eb4cda2c043
-SHA256sum: 57adc78ce10f677ec1f4ae9ba22c65854f088bcc5d067e7c9070fea11d29700a
-Size: 742
+MD5Sum: 9b0aea965ae024fc2c6a97afba67241c
+SHA256sum: 3df5b09c7f9af338e36e3f6ad9b6ded05def747ebaf6a57e1062709a3f219c06
+Size: 750
 Filename: python3-tinycss2-dev_1.5.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-tinycss2_1.5.1.bb
 Description: A tiny CSS parser - Development files
@@ -137979,13 +138129,13 @@ Priority: optional
 
 Package: python3-tinycss2
 Version: 1.5.1-r0
-Depends: python3-core
+Depends: python3-core, python3-webencodings
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2d4b08a8e8fe5251c5151115c4a1451c
-SHA256sum: cc895867c01d64d72ffb2198f674edb789729f6b43fa7c1cbefe7ceb140e99d7
-Size: 66274
+MD5Sum: 462698a916dd48be5fcb7f92d045b292
+SHA256sum: 5135fa26cc7c92f9ddb62746a4cc32707d467eb4016da09fcd9bec3058aa4de9
+Size: 66286
 Filename: python3-tinycss2_1.5.1-r0_cortexa15hf-neon-vfpv4.ipk
 Source: python3-tinycss2_1.5.1.bb
 Description: A tiny CSS parser
@@ -139197,63 +139347,63 @@ License: MIT
 Priority: optional
 
 Package: python3-txaio-dbg
-Version: 26.11.1-r0
+Version: 26.12.1-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b547eb3733da1403f4ad027b5af64d1f
-SHA256sum: 8c28007a38b942e5f2964968d68b754999b55bca079798459a2a1be314a324b5
+MD5Sum: e128a97eb105dff7dd64eb33736bfc8e
+SHA256sum: 4c7f2d10bab29ba0536e073742766b8a451206d9d2773c98335b5a9d00333267
 Size: 622
-Filename: python3-txaio-dbg_26.11.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-txaio_26.11.1.bb
-Description: python3-txaio version 26.11.1-r0 - Debugging files
+Filename: python3-txaio-dbg_26.12.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-txaio_26.12.1.bb
+Description: python3-txaio version 26.12.1-r0 - Debugging files
 OE: python3-txaio
 License: MIT
 Priority: optional
 
 Package: python3-txaio-dev
-Version: 26.11.1-r0
-Recommends: python3-core-dev, python3-dev, python3-twisted-dev, python3-txaio (= 26.11.1-r0)
+Version: 26.12.1-r0
+Recommends: python3-core-dev, python3-dev, python3-twisted-dev, python3-txaio (= 26.12.1-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c54c66dd4fadef437f320ee4667af8eb
-SHA256sum: f580327dd1801d757d34ec76eb3273017bcf177009cbffd59167817370df3e0a
+MD5Sum: 09b0d20e5485c09d286d0e73b7ac1d73
+SHA256sum: 3213a94f49c364eb452623a66f625b5784ef73f007893bff01b8a7161e805083
 Size: 670
-Filename: python3-txaio-dev_26.11.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-txaio_26.11.1.bb
-Description: python3-txaio version 26.11.1-r0 - Development files
+Filename: python3-txaio-dev_26.12.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-txaio_26.12.1.bb
+Description: python3-txaio version 26.12.1-r0 - Development files
 OE: python3-txaio
 License: MIT
 Priority: optional
 
 Package: python3-txaio-doc
-Version: 26.11.1-r0
+Version: 26.12.1-r0
 Section: doc
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 1df927c61766b4c2fdf7ce6eaa49c139
-SHA256sum: 23f886cfb2651f00a2cb6a51dcd88001053b311dc183df35ed4d5f6a93ce1cac
-Size: 4590
-Filename: python3-txaio-doc_26.11.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-txaio_26.11.1.bb
-Description: python3-txaio version 26.11.1-r0 - Documentation files
+MD5Sum: 88a5a9290b0467b7afecd8297db62197
+SHA256sum: 062e9eebcd4ee4058ac607fcb0337e90403150c8cccc98bda1be9571d1f59f24
+Size: 4588
+Filename: python3-txaio-doc_26.12.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-txaio_26.12.1.bb
+Description: python3-txaio version 26.12.1-r0 - Documentation files
 OE: python3-txaio
 License: MIT
 Priority: optional
 
 Package: python3-txaio
-Version: 26.11.1-r0
+Version: 26.12.1-r0
 Depends: python3-core, python3-twisted
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e753bf7a0fe5f5af7839409dd8678469
-SHA256sum: 362161ca38c7ef40ad23d8935f62513643ed4c42429096b87aa00ce12bc5bc56
+MD5Sum: cf4a9ad4949b4395f169b61cdffc926e
+SHA256sum: 6f6be27377893035937895a9e6cb34ae7a6235bf31d71b5408881f194f58129a
 Size: 39878
-Filename: python3-txaio_26.11.1-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-txaio_26.11.1.bb
-Description: python3-txaio version 26.11.1-r0
+Filename: python3-txaio_26.12.1-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-txaio_26.12.1.bb
+Description: python3-txaio version 26.12.1-r0
 OE: python3-txaio
 License: MIT
 Priority: optional
@@ -139359,15 +139509,15 @@ License: MIT
 Priority: optional
 
 Package: python3-types-psutil-dbg
-Version: 7.2.2.20261217-r0
+Version: 7.2.2.20261223-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 0c577325f6d9bf1acea5408d038fb339
-SHA256sum: d1404b427cd240e1239b926b39a3d458c0df4419ad7d85fd3f9f75cad5f24171
-Size: 634
-Filename: python3-types-psutil-dbg_7.2.2.20261217-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-types-psutil_7.2.2.20261217.bb
+MD5Sum: 01744930b76f8502437e69e7c40f205b
+SHA256sum: e3e75d6fa4c136d9442bd8efc7cf1c882af0ae92f5935de2d0efff56b2edb2bc
+Size: 636
+Filename: python3-types-psutil-dbg_7.2.2.20261223-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-types-psutil_7.2.2.20261223.bb
 Description: Typing stubs for psutil - Debugging files
 OE: python3-types-psutil
 HomePage: https://github.com/python/typeshed
@@ -139375,16 +139525,16 @@ License: Apache-2.0
 Priority: optional
 
 Package: python3-types-psutil-dev
-Version: 7.2.2.20261217-r0
-Recommends: python3-core-dev, python3-dev, python3-psutil-dev, python3-types-psutil (= 7.2.2.20261217-r0)
+Version: 7.2.2.20261223-r0
+Recommends: python3-core-dev, python3-dev, python3-psutil-dev, python3-types-psutil (= 7.2.2.20261223-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c18e3d400885d1f710022f19637ec1a6
-SHA256sum: b06ca134db0d2e1cd76cf9dc39f383c1a79442da2acf5137a8811a78b05d277e
+MD5Sum: 1e396387c7cda0686faa1f062005b222
+SHA256sum: 15e8b5ddf4c671e99257458d72ac444df8ff4d3283ef2eaaca069fdc2f2636e3
 Size: 684
-Filename: python3-types-psutil-dev_7.2.2.20261217-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-types-psutil_7.2.2.20261217.bb
+Filename: python3-types-psutil-dev_7.2.2.20261223-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-types-psutil_7.2.2.20261223.bb
 Description: Typing stubs for psutil - Development files
 OE: python3-types-psutil
 HomePage: https://github.com/python/typeshed
@@ -139392,16 +139542,16 @@ License: Apache-2.0
 Priority: optional
 
 Package: python3-types-psutil
-Version: 7.2.2.20261217-r0
+Version: 7.2.2.20261223-r0
 Depends: python3-core, python3-psutil
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 829ebc916a3387cd1c36e0b864458dc2
-SHA256sum: c922451f6c9c2cc59eb0fed3444bc6ed68ddbe32526398efb1dfa8d95be3f1dd
-Size: 22992
-Filename: python3-types-psutil_7.2.2.20261217-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-types-psutil_7.2.2.20261217.bb
+MD5Sum: 913b209228b6cf7b3490780755ff5e3a
+SHA256sum: da396cd2af09d3649b5fcc6af7d80887a28b133d66a782dc695ba6b77a1131ad
+Size: 23006
+Filename: python3-types-psutil_7.2.2.20261223-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-types-psutil_7.2.2.20261223.bb
 Description: Typing stubs for psutil
 OE: python3-types-psutil
 HomePage: https://github.com/python/typeshed
@@ -139409,15 +139559,15 @@ License: Apache-2.0
 Priority: optional
 
 Package: python3-types-python-dateutil-dbg
-Version: 2.9.0.20261218-r0
+Version: 2.9.0.20261223-r0
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: b62cd8fbb7d125b286cab5cecbdf8cfc
-SHA256sum: 4483b38d9d55ccc54dd72cda9b15929dcd279464a128dab20c390fbdb04914b5
+MD5Sum: 1bf4fcd844082cd23b32e14de2087068
+SHA256sum: f3b95dd873f0278f06b9ce3ff161320534004d960377d04c6fab6981f23e28f2
 Size: 640
-Filename: python3-types-python-dateutil-dbg_2.9.0.20261218-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-types-python-dateutil_2.9.0.20261218.bb
+Filename: python3-types-python-dateutil-dbg_2.9.0.20261223-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-types-python-dateutil_2.9.0.20261223.bb
 Description: Typing stubs for python-dateutil - Debugging files
 OE: python3-types-python-dateutil
 HomePage: https://github.com/python/typeshed
@@ -139425,16 +139575,16 @@ License: Apache-2.0
 Priority: optional
 
 Package: python3-types-python-dateutil-dev
-Version: 2.9.0.20261218-r0
-Recommends: python3-core-dev, python3-dev, python3-types-python-dateutil (= 2.9.0.20261218-r0)
+Version: 2.9.0.20261223-r0
+Recommends: python3-core-dev, python3-dev, python3-types-python-dateutil (= 2.9.0.20261223-r0)
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 14e24b05e707940bdb27e660b8057ebd
-SHA256sum: 53345a479d8fbf2546fbfdf9ae9927039b4b52e592af1e2d60c0c954b70d0ead
-Size: 684
-Filename: python3-types-python-dateutil-dev_2.9.0.20261218-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-types-python-dateutil_2.9.0.20261218.bb
+MD5Sum: e58fa7c835022a3f9fe09b652a6e00e8
+SHA256sum: bfa7e88dda57930afd87192f1b9a9b1571d6fe6d0b33d84f4a9d7f34dc49ea40
+Size: 686
+Filename: python3-types-python-dateutil-dev_2.9.0.20261223-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-types-python-dateutil_2.9.0.20261223.bb
 Description: Typing stubs for python-dateutil - Development files
 OE: python3-types-python-dateutil
 HomePage: https://github.com/python/typeshed
@@ -139442,16 +139592,16 @@ License: Apache-2.0
 Priority: optional
 
 Package: python3-types-python-dateutil
-Version: 2.9.0.20261218-r0
+Version: 2.9.0.20261223-r0
 Depends: python3-core
 Section: devel/python
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 912cbe604908105755c60223348bfe4e
-SHA256sum: d982c164e7fcf6f74f436561374b63059a8ac302136d38b958924e0e144478a5
-Size: 13622
-Filename: python3-types-python-dateutil_2.9.0.20261218-r0_cortexa15hf-neon-vfpv4.ipk
-Source: python3-types-python-dateutil_2.9.0.20261218.bb
+MD5Sum: c76191e5a044a64901c7628fa5303f93
+SHA256sum: cfb5309e982a3e2dbf9dbc091ea7669ff6ab08a59e4076104d63c6517c06293e
+Size: 13628
+Filename: python3-types-python-dateutil_2.9.0.20261223-r0_cortexa15hf-neon-vfpv4.ipk
+Source: python3-types-python-dateutil_2.9.0.20261223.bb
 Description: Typing stubs for python-dateutil
 OE: python3-types-python-dateutil
 HomePage: https://github.com/python/typeshed
@@ -145864,16 +146014,16 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: tailscale-dbg
-Version: 1.106.7-r0
+Version: 1.106.8-r0
 Recommends: glibc-dbg
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: e30e9f8e1498456de7cab745923df5f4
-SHA256sum: 7f606b510f8ff9967f4e337a66c385f5d82181aff40d85d1bf57d30c934fb20d
-Size: 12899094
-Filename: tailscale-dbg_1.106.7-r0_cortexa15hf-neon-vfpv4.ipk
-Source: tailscale_1.106.7.bb
+MD5Sum: aa4a0baf4349cdb1032fa2b4a5e397f9
+SHA256sum: d143bd48a6bb2a1c1602064f14e646a42af8432dd3c9d7b53dfb70b9e0a36bb8
+Size: 12933724
+Filename: tailscale-dbg_1.106.8-r0_cortexa15hf-neon-vfpv4.ipk
+Source: tailscale_1.106.8.bb
 Description: Tailscale client and daemon - Debugging files
 OE: tailscale
 HomePage: https://github.com/tailscale/tailscale
@@ -145881,16 +146031,16 @@ License: BSD-3-Clause AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC A
 Priority: optional
 
 Package: tailscale-dev
-Version: 1.106.7-r0
-Recommends: glibc-dev, initscripts-dev, iptables-dev, tailscale (= 1.106.7-r0), update-rc.d-dev
+Version: 1.106.8-r0
+Recommends: glibc-dev, initscripts-dev, iptables-dev, tailscale (= 1.106.8-r0), update-rc.d-dev
 Section: devel
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 7cb1cd64b3bc2eb55dd8fe7dcf8f4b3f
-SHA256sum: 39a5799819e17ed852585ff02ec19dd6927efcdb817610c02054c8cb2cbbe878
-Size: 750
-Filename: tailscale-dev_1.106.7-r0_cortexa15hf-neon-vfpv4.ipk
-Source: tailscale_1.106.7.bb
+MD5Sum: 40c5c61d552fd154e0a4b0de2536ff90
+SHA256sum: 63ebeb36e977d382ef89568e069754bac3448c0eea9bfea4f5d1676880635afc
+Size: 748
+Filename: tailscale-dev_1.106.8-r0_cortexa15hf-neon-vfpv4.ipk
+Source: tailscale_1.106.8.bb
 Description: Tailscale client and daemon - Development files
 OE: tailscale
 HomePage: https://github.com/tailscale/tailscale
@@ -145898,16 +146048,16 @@ License: BSD-3-Clause AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC A
 Priority: optional
 
 Package: tailscale
-Version: 1.106.7-r0
+Version: 1.106.8-r0
 Depends: libc6 (>= 2.44+git0+21db70be62)
 Section: networking
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6d7ec9622f88ec736e67c063e5afb6aa
-SHA256sum: 8e2a54ff3a60aae0e68c5741ff96502bad14af7707df09c02dbef01b18506bf4
-Size: 10824572
-Filename: tailscale_1.106.7-r0_cortexa15hf-neon-vfpv4.ipk
-Source: tailscale_1.106.7.bb
+MD5Sum: 606a00420d4c20cf6d55edfdff6c1ffc
+SHA256sum: c0c23ca2adb757ac9250bc4656ba3daf61bb54b98e40250bea009533bb8394bd
+Size: 10834194
+Filename: tailscale_1.106.8-r0_cortexa15hf-neon-vfpv4.ipk
+Source: tailscale_1.106.8.bb
 Description: Tailscale client and daemon
 OE: tailscale
 HomePage: https://github.com/tailscale/tailscale
@@ -145915,17 +146065,17 @@ License: BSD-3-Clause AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC A
 Priority: optional
 
 Package: tailscaled
-Version: 1.106.7-r0
+Version: 1.106.8-r0
 Depends: iptables
 Recommends: kernel-module-tun, kernel-module-wireguard, kernel-module-xt-mark, kernel-module-xt-masquerade, kernel-module-xt-tcpudp, update-rc.d
 Section: networking
 Architecture: cortexa15hf-neon-vfpv4
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 2dcb07aec276be80dd80722b232e13ca
-SHA256sum: 5bf1affadad02b071672c3c252ef9358ce6409c35f2fb29418d95fe7f685ed09
+MD5Sum: f2f9b5ac60351fe261e0f8f73aae9de0
+SHA256sum: 2f74566796bd9b246322c603a95743f24049319dce8ab2e0a54e4febf4c24959
 Size: 1796
-Filename: tailscaled_1.106.7-r0_cortexa15hf-neon-vfpv4.ipk
-Source: tailscale_1.106.7.bb
+Filename: tailscaled_1.106.8-r0_cortexa15hf-neon-vfpv4.ipk
+Source: tailscale_1.106.8.bb
 Description: Tailscale client and daemon
 OE: tailscale
 HomePage: https://github.com/tailscale/tailscale
