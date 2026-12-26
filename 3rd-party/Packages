@@ -675,6 +675,21 @@ OE: enigma2-plugin-extensions-vpnmanager
 License: free
 Priority: optional
 
+Package: enigma2-plugin-extensions-wireflow
+Version: 0.20.1-r1
+Section: extra
+Architecture: all
+Maintainer: keggy6893
+MD5Sum: 121b482da021d63f84ce6370080673fc
+SHA256sum: 3b5192c5b59d8eb3b29d73d512284004ef1f1951be2b1e81d90d064b0b963b71
+Size: 8244330
+Filename: enigma2-plugin-extensions-wireflow_0.20.1-r1_all.ipk
+Source: https://github.com/keggy6893
+Description: WireFlow – Set up a WireGuard VPN via mobile, without FTP and without typing
+OE: enigma2-plugin-extensions-wireflow
+License: open
+Priority: optional
+
 Package: enigma2-plugin-extensions-wireguard-vpn
 Version: 16.3
 Depends: wireguard-tools, wireguard-tools-bash-completion, kernel-module-wireguard, openresolv, alsa-utils-aplay, iptables, python3-pillow
@@ -936,14 +951,14 @@ License: open
 Priority: optional
 
 Package: enigma2-plugin-skins-obsidian-fhd
-Version: 1.8.2
+Version: 1.8.3
 Recommends: enigma2-plugin-extensions-oaweather, enigma2-plugin-skincomponents-obsidian-fhd-cast, enigma2-plugin-skincomponents-obsidian-fhd-dock, enigma2-plugin-skincomponents-obsidian-fhd-edge, enigma2-plugin-skincomponents-obsidian-fhd-flare, enigma2-plugin-skincomponents-obsidian-fhd-k7, enigma2-plugin-skincomponents-obsidian-fhd-matchday, enigma2-plugin-skincomponents-obsidian-fhd-mawaqit, enigma2-plugin-skincomponents-obsidian-fhd-nova, enigma2-plugin-skincomponents-obsidian-fhd-pluginlogos, enigma2-plugin-skincomponents-obsidian-fhd-posters, enigma2-plugin-skincomponents-obsidian-fhd-slate, enigma2-plugin-skincomponents-obsidian-fhd-stream, enigma2-plugin-skincomponents-obsidian-fhd-subtitles, enigma2-plugin-skincomponents-obsidian-fhd-synthwave
 Section: skins
 Architecture: all
 Maintainer: obsidian
-MD5Sum: f5e0e678ed832cbfa102456e79a5e3dd
-SHA256sum: b9f6911d94a72cc982b6b825102e2a71ec782b2d0a3d64d222a75ff3ef1c2ffa
-Size: 3468592
+MD5Sum: 9492f57f1693a8e9956ce1ea9bd2528c
+SHA256sum: 037ae38c2a630e7d55855e6ca8686a967f792b7b5131e04dfdbde44a6a1c1aa9
+Size: 3468576
 Filename: enigma2-plugin-skins-obsidian-fhd_all.ipk
 Source: enigma2-plugin-skins-obsidian-fhd.bb
 Description: Skin - Obsidian FHD
