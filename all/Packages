@@ -657,9 +657,9 @@ Version: 2.5.0-git636+514dfd70+514dfd7c0c-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 6ec1afd961b8bcbc2e8c8bf2b548ddd3
-SHA256sum: 6e1b5f597d9eb2afaa75331ebbaaa9f414becbd9ff64fb373c50859b5f92f343
-Size: 690
+MD5Sum: fc062603974058be339f48734809c66b
+SHA256sum: 5d0898bd9e991b53105b55d64ce775fa18896ebf9319222c76b655b5111e2142
+Size: 692
 Filename: enigma2-plugin-extensions-archivczsk-dbg_2.5.0-git636+514dfd70+514dfd7c0c-r0_all.ipk
 Source: enigma2-plugin-extensions-archivczsk.bb
 Description: ArchivCZSK stream Czech and Slovak video archives, TV and internet media - Debugging files
@@ -673,9 +673,9 @@ Recommends: bash-dev, enigma2-plugin-extensions-archivczsk (= 2.5.0-git636+514df
 Section: devel
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: 5ee6ed55784fa903d8cf8f8deb62b474
-SHA256sum: c6cfca9caabfbefe912f48bcebccf2076eed2add755d9f0437f324d10f7e0543
-Size: 804
+MD5Sum: 6b87935bdaf446a41ada3a2793fd3272
+SHA256sum: d82e9efa907d42f344479eebc3c80c4699bcfae8b5e7b0a3dcc79be345d5224b
+Size: 806
 Filename: enigma2-plugin-extensions-archivczsk-dev_2.5.0-git636+514dfd70+514dfd7c0c-r0_all.ipk
 Source: enigma2-plugin-extensions-archivczsk.bb
 Description: ArchivCZSK stream Czech and Slovak video archives, TV and internet media - Development files
@@ -689,9 +689,9 @@ Depends: bash, enigma2-plugin-systemplugins-serviceapp, exteplayer3, python3-bea
 Section: base
 Architecture: all
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-MD5Sum: c151c8a1af8b5c3404ad668be25ff549
-SHA256sum: eeb3a63169a31d83493e837b5302ad9e8a35cb51e62fa73ff1a4c1dd9dfdf41a
-Size: 378228
+MD5Sum: 63b91d9136515ecc6b894a708d4c6e96
+SHA256sum: b422b73d5c356a3123091032aa5151623753315229c5408b86aac8e176fabc7f
+Size: 378222
 Filename: enigma2-plugin-extensions-archivczsk_2.5.0-git636+514dfd70+514dfd7c0c-r0_all.ipk
 Source: enigma2-plugin-extensions-archivczsk.bb
 Description: ArchivCZSK stream Czech and Slovak video archives, TV and internet media
@@ -1177,14 +1177,14 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-dmxcsamonitor-dbg
-Version: 1.3.0+git387+52a629c0+52a629c2a1-r0
+Version: 1.3.0+git388+57b83310+57b8331805-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Alliance Team
-MD5Sum: 6c76026efbfd79f58ff36a2e290fe374
-SHA256sum: 847d1bdff34b074719a922472d1ffc1d2b0fec2b37be4e69f6696eb44259e2d9
+MD5Sum: 8d1c3b4e2cff0402afea0e4b6937c6a3
+SHA256sum: 972e5f628a99537de598ac1a62805c3323194ce4ec809da1070aafc5771ca5ed
 Size: 662
-Filename: enigma2-plugin-extensions-dmxcsamonitor-dbg_1.3.0+git387+52a629c0+52a629c2a1-r0_all.ipk
+Filename: enigma2-plugin-extensions-dmxcsamonitor-dbg_1.3.0+git388+57b83310+57b8331805-r0_all.ipk
 Source: enigma2-plugin-extensions-dmxcsamonitor.bb
 Description: dmxcsa Monitor: live status and settings of the dmxcsa module - Debugging files
 OE: enigma2-plugin-extensions-dmxcsamonitor
@@ -1192,15 +1192,15 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-dmxcsamonitor-dev
-Version: 1.3.0+git387+52a629c0+52a629c2a1-r0
-Recommends: enigma2-plugin-extensions-dmxcsamonitor (= 1.3.0+git387+52a629c0+52a629c2a1-r0)
+Version: 1.3.0+git388+57b83310+57b8331805-r0
+Recommends: enigma2-plugin-extensions-dmxcsamonitor (= 1.3.0+git388+57b83310+57b8331805-r0)
 Section: devel
 Architecture: all
 Maintainer: OE-Alliance Team
-MD5Sum: acd8231a1287b80d988e9c635635b30a
-SHA256sum: d8dafbb6e85bbc85f45f1526498877a7a23dc4491ff2669c809bcea7d535f191
+MD5Sum: 3adad9a955fd375b0bd2475cd38a11df
+SHA256sum: ce16f838ead0d61394025696cbaf1bb288c666318f341c3ca598a8bae05c9acc
 Size: 700
-Filename: enigma2-plugin-extensions-dmxcsamonitor-dev_1.3.0+git387+52a629c0+52a629c2a1-r0_all.ipk
+Filename: enigma2-plugin-extensions-dmxcsamonitor-dev_1.3.0+git388+57b83310+57b8331805-r0_all.ipk
 Source: enigma2-plugin-extensions-dmxcsamonitor.bb
 Description: dmxcsa Monitor: live status and settings of the dmxcsa module - Development files
 OE: enigma2-plugin-extensions-dmxcsamonitor
@@ -1208,14 +1208,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-dmxcsamonitor-src
-Version: 1.3.0+git387+52a629c0+52a629c2a1-r0
+Version: 1.3.0+git388+57b83310+57b8331805-r0
 Section: devel
 Architecture: all
 Maintainer: OE-Alliance Team
-MD5Sum: a7877e0143762f3b9fe30dbb52fe7eea
-SHA256sum: 9c147221dfa590f3641c0e5c7d66b4f167988cd29eaaad02353c51d61361cca2
-Size: 30560
-Filename: enigma2-plugin-extensions-dmxcsamonitor-src_1.3.0+git387+52a629c0+52a629c2a1-r0_all.ipk
+MD5Sum: 8748fe1e9172be0678f4f0896f2ad0fa
+SHA256sum: 3a19848a5794c0649431e142875425df5b435d4d0ba4b68624ef2dc8fa4597ae
+Size: 30562
+Filename: enigma2-plugin-extensions-dmxcsamonitor-src_1.3.0+git388+57b83310+57b8331805-r0_all.ipk
 Source: enigma2-plugin-extensions-dmxcsamonitor.bb
 Description: dmxcsa Monitor: live status and settings of the dmxcsa module - Source files
 OE: enigma2-plugin-extensions-dmxcsamonitor
@@ -1223,15 +1223,15 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: enigma2-plugin-extensions-dmxcsamonitor
-Version: 1.3.0+git387+52a629c0+52a629c2a1-r0
+Version: 1.3.0+git388+57b83310+57b8331805-r0
 Recommends: dmxcsa
 Section: extra
 Architecture: all
 Maintainer: OE-Alliance Team
-MD5Sum: e4e975d46dabeb6a8855a4761af3e8fd
-SHA256sum: 0f7b3155051555c1edf68a9c25d5a7371718d4ee67e08983ecc0b22d1b53cf46
-Size: 193746
-Filename: enigma2-plugin-extensions-dmxcsamonitor_1.3.0+git387+52a629c0+52a629c2a1-r0_all.ipk
+MD5Sum: 0607596b806b3c979d6a68ea7b43b88a
+SHA256sum: 799be4cae3592e959da7fc7a1d578f638627308d74ab7e5e354cba427fb58332
+Size: 193740
+Filename: enigma2-plugin-extensions-dmxcsamonitor_1.3.0+git388+57b83310+57b8331805-r0_all.ipk
 Source: enigma2-plugin-extensions-dmxcsamonitor.bb
 Description: dmxcsa Monitor: live status and settings of the dmxcsa module
 OE: enigma2-plugin-extensions-dmxcsamonitor
@@ -1728,14 +1728,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-extensions-heade2-dbg
-Version: 0.1.4-git58+dc16f690+dc16f69f19-r0
+Version: 0.1.5-git62+94d1a350+94d1a35a60-r0
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: b7015e3cd004bd8e47d5de0dd30b8678
-SHA256sum: 18cc58cf6a3fbbb81631451c8d123372e1bce9d46e1f202e6761b68f1c3bf821
+MD5Sum: 1ed017287d730103cbcc02b14ea99889
+SHA256sum: f760a01d89f421aedbd2f4a0069ae6b5d73d70ff45657f8ce041b9c5d0c7ac09
 Size: 594
-Filename: enigma2-plugin-extensions-heade2-dbg_0.1.4-git58+dc16f690+dc16f69f19-r0_all.ipk
+Filename: enigma2-plugin-extensions-heade2-dbg_0.1.5-git62+94d1a350+94d1a35a60-r0_all.ipk
 Source: enigma2-plugin-extensions-heade2.bb
 Description: HeadE2 - Smart TV Interface for Enigma2 - Debugging files
 OE: enigma2-plugin-extensions-heade2
@@ -1743,15 +1743,15 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-heade2-dev
-Version: 0.1.4-git58+dc16f690+dc16f69f19-r0
-Recommends: enigma2-dev, enigma2-plugin-extensions-heade2 (= 0.1.4-git58+dc16f690+dc16f69f19-r0), python3-core-dev, python3-json-dev, python3-requests-dev
+Version: 0.1.5-git62+94d1a350+94d1a35a60-r0
+Recommends: enigma2-dev, enigma2-plugin-extensions-heade2 (= 0.1.5-git62+94d1a350+94d1a35a60-r0), python3-core-dev, python3-json-dev, python3-requests-dev
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 34034348e7a1e6382f29146bea9eb277
-SHA256sum: 18736abbda364f5784d39269fdeb0c31db5e4517b84bc72f1046629abedc2e95
-Size: 660
-Filename: enigma2-plugin-extensions-heade2-dev_0.1.4-git58+dc16f690+dc16f69f19-r0_all.ipk
+MD5Sum: 083155bc999997b2ed620371f2ba80d1
+SHA256sum: 60690642d1f5ad043ec468c5ccb8919b2a87f9810930f9a93bf2cbc95d2aede9
+Size: 658
+Filename: enigma2-plugin-extensions-heade2-dev_0.1.5-git62+94d1a350+94d1a35a60-r0_all.ipk
 Source: enigma2-plugin-extensions-heade2.bb
 Description: HeadE2 - Smart TV Interface for Enigma2 - Development files
 OE: enigma2-plugin-extensions-heade2
@@ -1759,16 +1759,16 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-plugin-extensions-heade2
-Version: 0.1.4-git58+dc16f690+dc16f69f19-r0
+Version: 0.1.5-git62+94d1a350+94d1a35a60-r0
 Depends: enigma2, python3-core, python3-json, python3-requests
 Recommends: enigma2-plugin-extensions-oaweather
 Section: base
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 6832c74a3e37aee577e7f1dcafb32a07
-SHA256sum: 26ba812c4acec844a520c0276e2780c724098bafb34176671b0cdc09d08aa280
-Size: 3936138
-Filename: enigma2-plugin-extensions-heade2_0.1.4-git58+dc16f690+dc16f69f19-r0_all.ipk
+MD5Sum: 3914b2bbe4052d9e63fd5e78ba60cb00
+SHA256sum: 22a79510a05bde168dc350e270aec94ba10ae4001211d4030ae25ac9b78beb6d
+Size: 3973000
+Filename: enigma2-plugin-extensions-heade2_0.1.5-git62+94d1a350+94d1a35a60-r0_all.ipk
 Source: enigma2-plugin-extensions-heade2.bb
 Description: HeadE2 - Smart TV Interface for Enigma2
 OE: enigma2-plugin-extensions-heade2
@@ -2238,6 +2238,52 @@ OE: enigma2-plugin-extensions-openvpnmanager
 License: GPL-2.0-or-later
 Priority: required
 
+Package: enigma2-plugin-extensions-oscammanager-dbg
+Version: 1.2-git9+9d490920+9d49092dc9-r0
+Section: devel
+Architecture: all
+Maintainer: Lululla
+MD5Sum: 3bf1280147d4500fce992fd9b765dc24
+SHA256sum: a08fe2c3c2fba80de8d208acea335d4cbda1661c9b8ad85cb1251cefb0da5260
+Size: 604
+Filename: enigma2-plugin-extensions-oscammanager-dbg_1.2-git9+9d490920+9d49092dc9-r0_all.ipk
+Source: enigma2-plugin-extensions-oscammanager.bb
+Description: OscamManager - manage OSCam from the TV - Debugging files
+OE: enigma2-plugin-extensions-oscammanager
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-oscammanager-dev
+Version: 1.2-git9+9d490920+9d49092dc9-r0
+Recommends: enigma2-plugin-extensions-oscammanager (= 1.2-git9+9d490920+9d49092dc9-r0)
+Section: devel
+Architecture: all
+Maintainer: Lululla
+MD5Sum: 3e39e061b3013ac055745d5c6204e313
+SHA256sum: b17642586ca657108044120e989094f170b6cc2e03beb2e521b03a7d1ebd4313
+Size: 638
+Filename: enigma2-plugin-extensions-oscammanager-dev_1.2-git9+9d490920+9d49092dc9-r0_all.ipk
+Source: enigma2-plugin-extensions-oscammanager.bb
+Description: OscamManager - manage OSCam from the TV - Development files
+OE: enigma2-plugin-extensions-oscammanager
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: enigma2-plugin-extensions-oscammanager
+Version: 1.2-git9+9d490920+9d49092dc9-r0
+Section: extra
+Architecture: all
+Maintainer: Lululla
+MD5Sum: e84ee2e14fff574b671df528196c312b
+SHA256sum: b311472c2e6d7c75300b9f32d90e24090b4b01550baf6b307039e629dca934f7
+Size: 156958
+Filename: enigma2-plugin-extensions-oscammanager_1.2-git9+9d490920+9d49092dc9-r0_all.ipk
+Source: enigma2-plugin-extensions-oscammanager.bb
+Description: OscamManager - manage OSCam from the TV
+OE: enigma2-plugin-extensions-oscammanager
+License: GPL-2.0-or-later
+Priority: optional
+
 Package: enigma2-plugin-extensions-pdfviewer-dbg
 Version: 1.0-r1
 Section: devel
@@ -2415,8 +2461,8 @@ Version: 2.5-git375+f603b690+f603b694e8-r0
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 6e141f0298f09966b3e5ce7199e05025
-SHA256sum: ce53b4a6d463a7b7de43906876b4956fdb1c7ab98dddf0c0d95d61fd992a6c58
+MD5Sum: 84fc522d3111d2a49c22389325c39cf3
+SHA256sum: d62692d30f55f40a86399a68fbf87d6696c27a98df3fd18b36312dbd39ca7d1c
 Size: 580
 Filename: enigma2-plugin-extensions-raiplay-dbg_2.5-git375+f603b690+f603b694e8-r0_all.ipk
 Source: enigma2-plugin-extensions-raiplay.bb
@@ -2431,9 +2477,9 @@ Recommends: enigma2-plugin-extensions-raiplay (= 2.5-git375+f603b690+f603b694e8-
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: be5fa83031744ab1f7dfb4cd62690440
-SHA256sum: 899d3ee06277c87b1bf32bdd3c86b74d0832b08693e15cb4a31a7eb396042181
-Size: 658
+MD5Sum: 2a017640dd1d9ba6cb9cc680ef3c0c76
+SHA256sum: 58860fac3022d84dc27ac9f3e8fabec52c85b07ffe27330311dce15a49e4cda9
+Size: 656
 Filename: enigma2-plugin-extensions-raiplay-dev_2.5-git375+f603b690+f603b694e8-r0_all.ipk
 Source: enigma2-plugin-extensions-raiplay.bb
 Description: RaiPlay Enigma2 Plugin - Development files
@@ -2447,9 +2493,9 @@ Depends: enigma2-plugin-systemplugins-serviceapp, exteplayer3, ffmpeg, gstplayer
 Section: base
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 7902129a7cae217a764b727672a5550f
-SHA256sum: 3663592be55b3dd36307cf15a0d98deac633951161bdba6ff8bdb2a17674577b
-Size: 5994190
+MD5Sum: 062b00af46349084e2532f61468d6780
+SHA256sum: 92c1f17b658e3e5e0100e995f193edc5e658fcc4edb9122354e0b85512aba16f
+Size: 5994198
 Filename: enigma2-plugin-extensions-raiplay_2.5-git375+f603b690+f603b694e8-r0_all.ipk
 Source: enigma2-plugin-extensions-raiplay.bb
 Description: RaiPlay Enigma2 Plugin
@@ -2986,9 +3032,9 @@ Version: 2.00-git1423+59304140+5930414f8f-r0
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: a5c300f49e918ff4730c3eca9f9dbebc
-SHA256sum: 3dfc31a629753e462da0be6886453157b5060fcb9ee433c6bed83b0a3b8a04ce
-Size: 588
+MD5Sum: 63b715890c13275ee090122353ed1588
+SHA256sum: a58bb6affc49aa103c7047524fd2bf0bc72ef32b5bb87c93260defaf272ce6f5
+Size: 586
 Filename: enigma2-plugin-extensions-vavoo-dbg_2.00-git1423+59304140+5930414f8f-r0_all.ipk
 Source: enigma2-plugin-extensions-vavoo.bb
 Description: Vavoo Stream Live Enigma2 Plugin - Debugging files
@@ -3002,8 +3048,8 @@ Recommends: enigma2-plugin-extensions-vavoo (= 2.00-git1423+59304140+5930414f8f-
 Section: devel
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 0dc99536de349956693f78bf15d7caf0
-SHA256sum: a67b856b13b695c7b03757a11f4b761f8cb847c19b674442e66baad6ec2e9522
+MD5Sum: cd0eebb3a6a579356c3f373803d9153b
+SHA256sum: f62209a1f2fd5bcf8c5059db17c4811ca31a1e056b2f8b0d4f03e44b727833b5
 Size: 664
 Filename: enigma2-plugin-extensions-vavoo-dev_2.00-git1423+59304140+5930414f8f-r0_all.ipk
 Source: enigma2-plugin-extensions-vavoo.bb
@@ -3018,9 +3064,9 @@ Depends: enigma2-plugin-systemplugins-serviceapp, exteplayer3, ffmpeg, gstplayer
 Section: base
 Architecture: all
 Maintainer: Lululla
-MD5Sum: 154cfaf997f36da04f3c675e63b5ec7d
-SHA256sum: e837f46a5d9bd418c4c2a096a51d411fedc8c42f29ebc6b967f81389d5a7088f
-Size: 9904292
+MD5Sum: db5c4abc5118e2156d25a3e016a122c7
+SHA256sum: a252aae9117cff6d24c962fa865f6a90e52ba51c5f2d83353a2a14d490ddd6ab
+Size: 9903240
 Filename: enigma2-plugin-extensions-vavoo_2.00-git1423+59304140+5930414f8f-r0_all.ipk
 Source: enigma2-plugin-extensions-vavoo.bb
 Description: Vavoo Stream Live Enigma2 Plugin
